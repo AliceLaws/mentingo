@@ -1,4 +1,5 @@
 import { SUPPORTED_LANGUAGES, type SupportedLanguages } from "@repo/shared";
+
 import type { IconName } from "~/types/shared";
 
 export type LanguageOption = {

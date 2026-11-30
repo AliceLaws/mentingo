@@ -65,6 +65,7 @@ test("user can choose Traditional Chinese and keep it after reload", async ({
     await page.reload();
 
     await expect(page.locator("html")).toHaveAttribute("lang", "zh-TW");
+    await expect(page).toHaveTitle(/設定/);
     await expect(page.getByTestId(SETTINGS_PAGE_HANDLES.LANGUAGE_SELECT)).toContainText(
       "繁體中文（台灣）",
     );

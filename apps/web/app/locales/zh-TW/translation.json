@@ -1,4 +1,25 @@
 {
+  "courseRepetition": {
+    "lessonProgress": "重修進度：{{completed}}／{{total}} 個單元",
+    "repeat": "重修課程",
+    "setting": "允許重修課程",
+    "settingDescription": "學員可以重新修習已完成的課程，並從頭記錄進度。",
+    "completedOn": "完成於 {{date}}",
+    "progress": "重修進度：{{completed}}／{{total}} 個章節",
+    "errors": {
+      "staleState": "請重新整理課程再繼續。",
+      "unavailable": "目前無法重修這門課程。",
+      "accessDenied": "你沒有重修這門課程的權限。"
+    }
+  },
+  "automationWorkspace": {
+    "title": "自動化與電子郵件",
+    "templates": "自動化流程範本",
+    "templatesDescription": "以現成流程開始。副本會儲存為尚未啟用的草稿，可以先檢查再自訂。",
+    "searchTemplates": "搜尋自動化流程範本…",
+    "readyWorkflow": "包含觸發條件、電子郵件範本及代入標記",
+    "useTemplate": "使用範本"
+  },
   "loginMethods": {
     "title": "登入方式",
     "google": "Google",
@@ -18,9 +39,63 @@
     }
   },
   "mcpConnection": {
+    "platformLogo": "平台標誌",
+    "title": "要將 {{clientName}} 連接到 Mentingo 嗎？",
+    "description": "這個助理可透過你目前的權限使用 Mentingo。",
+    "searchDescription": "允許此助理搜尋可存取的課程基本資料、知識文章、消息及問答，並傳回 Mentingo 連結。它無法變更資料、擷取單元內容或使用管理工具。",
+    "studentDescription": "以學員權限唯讀存取：搜尋課程和單元、瀏覽章節，以及閱讀免費公開課程或此帳號已報名的公開、私人課程的單元文字。仍可查看付費公開課程的清單。管理員適用相同規則。草稿、封存課程、變更、測驗答案、AI 提示和檔案網址皆不可存取。已發布的文章、最新消息和問答也可存取。所有 Slack 使用者共用已連線帳號的學員權限。",
+    "accountDescription": "允許此助理使用你的帳號可使用的 Mentingo 工具，包括讀取及變更資料。你目前的權限和組織設定仍適用。允許存取前，請確認帳號與重新導向網址。",
+    "explicitDescription": "請確認下方要求的權限。這些範圍會在你的帳號權限內限制助理可存取的資料，管理工具的讀取權限可能包含草稿與管理資料。",
+    "requestedScopes": "要求的權限",
+    "signedInAs": "目前登入的帳號：{{email}}",
+    "redirectUri": "存取授權將傳送至：{{redirectUri}}",
     "allow": "允許",
     "deny": "拒絕",
+    "loading": "正在載入連線資訊…",
+    "unavailableTitle": "無法連線",
+    "unavailable": "請返回助理並重新連線。",
+    "signInRequired": "請登入 Mentingo 後重新連線。",
     "signIn": "登入"
+  },
+  "nativeArchive": {
+    "importNotice": "已有相同識別碼的課程和學習路徑會略過。新內容會建立為草稿。",
+    "uploadPrompt": "選擇或拖曳 Mentingo ZIP 套件",
+    "dropPrompt": "將 Mentingo 套件拖曳到這裡",
+    "fileReady": "可以匯入",
+    "replaceFile": "取代套件",
+    "removeFile": "移除套件",
+    "exportTitle": "Mentingo 套件",
+    "exportDescription": {
+      "course": "將這門課程及其架構、設定與素材匯出為可匯入 Mentingo 的套件。",
+      "learning-path": "將這條學習路徑及其課程、設定與素材匯出為可匯入 Mentingo 的套件。"
+    },
+    "exportButton": "匯出 Mentingo 套件",
+    "preparing": "正在準備 Mentingo 套件…",
+    "exportReady": "已下載 Mentingo 套件",
+    "importTitle": "匯入 Mentingo 套件",
+    "selectFile": "選擇 Mentingo ZIP 套件",
+    "importButton": "匯入 Mentingo 套件",
+    "uploading": "正在上傳…",
+    "importing": "正在匯入 Mentingo 套件…",
+    "alreadyExists": "這個項目已存在，沒有變更。",
+    "importComplete": "匯入完成：建立了 {{count}} 門課程，沿用 {{reused}} 門課程。",
+    "liveTrainingReview": "使用前請檢查匯入的直播培訓時程和教材。",
+    "dismissReview": "標為已檢查",
+    "error": "無法處理 Mentingo 套件。",
+    "errors": {
+      "storageUnavailable": "目前無法使用檔案儲存服務。設定完成後再試。",
+      "liveTrainingUnavailable": "請啟用直播培訓，才能匯入這個 Mentingo 套件。",
+      "embeddingUnavailable": "目前無法使用 AI 文件處理功能。設定完成後再試。",
+      "unsupportedVersion": "不支援此 Mentingo 套件版本。",
+      "missingAsset": "Mentingo 套件缺少必要檔案。",
+      "invalidArchive": "這個 ZIP 檔案不是有效的 Mentingo 套件。",
+      "courseNotSyncable": "這門課程以可編輯的副本加入，無法同步。請刪除後從教材市集重新加入。",
+      "pathNotFound": "找不到要匯出的學習路徑。",
+      "accessDenied": "你沒有匯出這項內容的權限。",
+      "liveTrainingIncomplete": "連結到這門課程的直播培訓不完整，無法匯出。",
+      "courseNotFound": "找不到要匯出的課程。",
+      "categoryNotFound": "找不到課程類別。"
+    }
   },
   "aiConversations": {
     "session": "場次",
@@ -81,26 +156,206 @@
   },
   "emailTemplates": {
     "ui": {
+      "placeholders": "代入標記",
+      "placeholdersHint": "自動化流程寄出電子郵件時，會將標記換成實際資料。",
+      "tagMappingHint": "在自動化流程的「寄送電子郵件」步驟中，選擇各標記要代入的資料。",
+      "placeholdersHelp": {
+        "title": "什麼是代入標記？",
+        "description": "標記代表信件中會變動的內容，例如使用者姓名或課程名稱。寄出時會換成實際資料。",
+        "nameExample": "{{token}}，你好！→ 小安，你好！",
+        "courseExample": "課程：{{token}} → 課程：領導力入門",
+        "setup": "先在這裡新增標記，再把標記名稱放在雙大括號內，插入郵件主旨或內文。在自動化流程的「寄送電子郵件」步驟中，選擇要代入事件資料或自行輸入的文字。",
+        "preview": "預覽和測試郵件使用自動產生的範例資料。實際寄送時使用自動化流程提供的資料。"
+      },
+      "placeholderName": "標記名稱",
+      "placeholderLabel": "標記標籤",
+      "placeholderType": "值類型",
+      "sampleValue": "範例值",
       "placeholderRequired": "必填",
+      "removePlaceholder": "移除標記",
+      "addPlaceholder": "新增標記",
+      "dividerHeight": "分隔線高度（像素）",
       "tableOfContents": "目錄",
+      "delete": "刪除範本",
+      "deleted": "已刪除範本",
+      "deleteHint": "確定要永久刪除這份範本嗎？此操作無法復原。啟用中的自動化流程所用的範本無法刪除。",
+      "blockPalette": "區塊",
+      "searchVariables": "搜尋標記…",
+      "noVariables": "找不到符合的標記",
+      "blockSettings": "區塊設定",
+      "dragBlock": "拖曳區塊",
+      "editBlock": "編輯區塊",
+      "title": "電子郵件範本",
+      "description": "使用具名代入標記建立可重複使用的郵件範本。內建範本僅供檢視。",
       "create": "建立",
+      "name": "範本名稱",
+      "event": "通知事件",
+      "lastUpdated": "最近更新",
       "status": "狀態",
+      "languages": "翻譯完成的語言",
       "actions": "操作",
       "system": "系統",
       "draft": "草稿",
       "published": "已發布",
       "archived": "已封存",
       "copyDefault": "複製",
+      "duplicate": "複製",
       "archive": "封存",
+      "restore": "還原為草稿",
       "preview": "預覽",
+      "sendTest": "寄送測試郵件",
       "publish": "發布",
       "save": "儲存",
+      "saveDraft": "儲存草稿",
+      "back": "返回範本清單",
+      "editor": "電子郵件編輯器",
+      "loading": "正在載入範本…",
       "retry": "再試一次",
+      "requestFailed": "無法完成要求。請再試一次。",
+      "emptyList": "此頁沒有範本。",
+      "language": "編輯語言",
       "baseLanguage": "預設語言",
+      "setBaseLanguage": "設為預設語言",
+      "subject": "主旨",
+      "content": "郵件內容",
+      "translations": "翻譯",
       "complete": "完成",
+      "fallback": "使用預設語言",
+      "variables": "可用標記",
+      "insertVariable": "插入標記",
+      "requiredLink": "必要的操作連結",
+      "collectionSample": "資料集合・可在預覽查看所有項目。",
+      "variablesHint": "將標記插入主旨或內文。寄送時由自動化流程填入對應資料。",
+      "defaultHint": "內建範本僅供檢視。建立副本即可編輯。",
+      "editHint": "請手動儲存變更。預覽和測試郵件會使用尚未儲存的內容及範例資料，測試信只會寄到你的電子郵件地址。",
+      "publishedHint": "儲存時會更新草稿。發布後，使用此範本的自動化流程才會套用變更。",
+      "languageHint": "收件者的語言若翻譯不完整，將使用預設語言。請先完成並儲存翻譯，再將該語言設為預設。",
+      "publishDeactivateTitle": "要發布範本並停用自動化流程嗎？",
+      "publishDeactivateHint": "發布後，下列自動化流程的郵件標記會因為不再相符而停用，並停止寄送郵件。請先更新資料代入設定，再重新啟用流程。",
+      "publishAndDeactivate": "發布並停用流程",
+      "publishHint": "要發布這份範本嗎？系統會先儲存變更，再取消使用此範本且仍待寄送的郵件。其他範本仍保持發布。",
+      "archiveHint": "要封存這份範本嗎？請先為使用此範本的自動化流程改用其他範本，或停用這些流程。",
+      "unsavedTitle": "尚未儲存的變更",
+      "unsavedHint": "離開後，未儲存的變更將被捨棄。",
+      "leave": "捨棄並離開",
+      "addBlock": "在選取區塊後新增區塊",
+      "emptyContent": "新增區塊以開始翻譯。",
+      "emptyCanvasTitle": "你的郵件沒有內容",
+      "emptyCanvasDescription": "新增第一個區塊，開始編寫郵件。",
+      "addFirstBlock": "新增第一個區塊",
+      "moveUp": "上移",
+      "moveDown": "下移",
+      "duplicateBlock": "複製區塊",
+      "removeBlock": "移除區塊",
+      "brandingHint": "郵件頁首會使用組織的標誌和公司名稱。",
+      "buttonLink": "按鈕連結",
+      "customButtonLink": "輸入網址",
+      "buttonLabel": "按鈕文字",
+      "url": "連結網址（HTTPS 或標記）",
+      "imageSource": "圖片網址或已上傳素材的參考",
+      "uploadImage": "上傳圖片",
+      "imageHint": "請使用公開的 HTTPS 圖片網址，或上傳圖片（上限 5 MiB）。上傳的圖片會在寄送時嵌入郵件。",
+      "altText": "替代文字",
+      "width": "寬度（像素，選填）",
+      "height": "間距高度（像素）",
+      "richText": "格式化文字內容",
+      "bold": "粗體",
+      "italic": "斜體",
+      "link": "編輯連結",
+      "unlink": "移除連結",
+      "applyLink": "套用連結",
+      "desktop": "電腦版",
+      "mobile": "行動版",
+      "copied": "已建立新草稿。",
+      "saved": "已儲存變更。",
+      "restored": "範本已還原為草稿。",
+      "languageRemoved": "已從範本移除語言。",
+      "testQueued": "已將寄給你的測試郵件排入佇列。",
+      "uploaded": "已上傳圖片。",
       "blocks": {
-        "image": "圖片"
-      }
+        "header": "頁首",
+        "heading": "標題",
+        "text": "文字",
+        "button": "按鈕",
+        "image": "圖片",
+        "divider": "分隔線",
+        "spacer": "留白",
+        "footer": "頁尾"
+      },
+      "chooseEventLater": "稍後再選擇事件",
+      "creationTitle": "建立電子郵件範本",
+      "creationDescription": "為電子郵件範本命名。你可以現在選擇事件，也可以稍後在編輯器中加入。",
+      "intendedEvent": "事件",
+      "selectEvent": "選擇事件",
+      "populateEventTags": "新增可用的事件標記",
+      "populateEventTagsHint": "將姓名、課程名稱等標記加入清單，編輯時即可插入郵件。",
+      "changeEventTitle": "要更新郵件的代入標記嗎？",
+      "changeEventHint": "現有標記不適用於新事件。取代時會移除所有語言版本中的標記，請將新標記加入郵件主旨、內文及連結。",
+      "keepEventTags": "保留現有標記",
+      "replaceEventTags": "取代標記",
+      "clearEvent": "清除事件",
+      "createAutomation": "建立自動化流程",
+      "eventSettingsHint": "選擇這封郵件的事件。變更或清除事件時會保留既有標記和自動化流程。",
+      "publishBeforeAutomation": "請先發布這份電子郵件範本，發布後才能使用。",
+      "automationDraftHint": "使用此事件與郵件建立尚未啟用的自動化草稿。啟用前請檢查收件者和代入標記。",
+      "intendedEventHint": "此範本已設定對應的事件。建立自動化流程後即可寄送。",
+      "searchTemplates": "依名稱或主旨搜尋…"
+    },
+    "events": {
+      "welcome": "已建立使用者帳號",
+      "password_recovery": "已要求重設密碼",
+      "password_reminder": "帳號設定提醒",
+      "user_invite": "使用者已受邀使用平台",
+      "user_first_login": "使用者首次登入",
+      "user_assigned_to_group": "已將使用者加入群組",
+      "user_assigned_to_course": "已指派課程給學員",
+      "user_short_inactivity": "學員已 14 天未使用平台",
+      "user_long_inactivity": "學員已 30 天未使用平台",
+      "user_finished_chapter": "學員已完成章節",
+      "user_finished_course": "學員已完成課程",
+      "certificate_expiration_warning": "證書將於 7 天內到期",
+      "certificate_expired": "證書已到期",
+      "admin_new_user": "新使用者已註冊",
+      "admin_finished_course": "學員已完成課程",
+      "admin_overdue_courses": "課程已逾期",
+      "course_due_date_reminder": "課程將在 7 天或 1 天後到期",
+      "magic_link": "已要求登入連結",
+      "course_chat_mention": "在課程討論中提及使用者",
+      "announcement": "公告已發布",
+      "live_training_started": "直播培訓已開始",
+      "live_training_reminder": "直播培訓將在 15 分鐘後開始",
+      "live_training_ended": "直播培訓已結束"
+    },
+    "errors": {
+      "incompleteButton": "請輸入按鈕文字和網址。",
+      "incompleteBlocks": "請先填寫按鈕和圖片的必填欄位。",
+      "emptyBlock": "此區塊沒有內容。",
+      "incompleteBaseLanguage": "請填寫預設語言的範本名稱、主旨和內容。",
+      "unsupportedEvent": "不支援此郵件事件。",
+      "restrictedAuthVariables": "帳號存取標記只能單獨設為按鈕或文字連結的目的地。",
+      "unsupportedVariables": "範本包含不支援的標記。",
+      "missingTagValue": "這封郵件使用的某個標記沒有值。",
+      "missingMandatoryVariables": "每個翻譯完成的語言版本都必須包含必要的操作連結。",
+      "malformedVariables": "標記語法無效。",
+      "invalidContent": "郵件內容無效。",
+      "invalidUrl": "郵件連結無效。",
+      "httpsRequired": "郵件連結必須使用 HTTPS。",
+      "privateImageHost": "圖片網址不得使用本機或私人網路的主機。",
+      "publicationConflict": "這個事件已有其他範本發布。請再試一次。",
+      "notFound": "找不到電子郵件範本。",
+      "createFailed": "無法建立電子郵件範本。",
+      "invalidCollection": "集合資料無效。",
+      "cannotRemoveBaseLanguage": "無法移除預設語言。",
+      "archivedReadOnly": "請先還原這份範本，再變更它的語言。",
+      "restoreRequiresArchived": "只能還原已封存的電子郵件範本。",
+      "notPublished": "請先發布這份電子郵件範本，再用於自動化流程。",
+      "incompatiblePublication": "部分啟用中的自動化流程無法為這封郵件代入資料。你可以發布範本並停用這些流程，也可以取消發布後更新代入標記設定。",
+      "usedByAutomations": "有自動化流程正在使用這份範本。請先變更相關的郵件步驟，再移除此範本。"
+    },
+    "warnings": {
+      "translationFallback": "翻譯未完成時會使用預設語言。",
+      "missingHeader": "有一個語言版本缺少頁首。",
+      "missingFooter": "有一個語言版本缺少頁尾。"
     }
   },
   "dashboardHome": {
@@ -342,13 +597,81 @@
       }
     }
   },
+  "todoTasks": {
+    "limitReached": "最多可新增 100 個待辦事項。",
+    "notFound": "這個待辦事項已不存在。",
+    "invalidOrder": "待辦順序已有變更，請重新整理後再試。"
+  },
   "aiMentorPractice": {
-    "viewFeedback": "查看回饋",
-    "feedback": {
-      "criterionFallback": "評分項目 {{number}}"
+    "form": {
+      "title": "練習真實情境中的對話。",
+      "promptEyebrow": "設定情境",
+      "mentorPrompt": "說說你想練習的對話：對方是誰、發生了什麼事，以及你想改進哪些地方？",
+      "scenario": "你想練習什麼？",
+      "scenarioPlaceholder": "例如：我想練習用有建設性的方式，向沒在期限內完成工作的同事提供回饋。",
+      "scenarioHint": "補充有助於模擬實際情況的資訊，例如事情經過、相關人員或你的目標。",
+      "privateHint": "只有你能看到這次練習。",
+      "submit": "建立練習",
+      "suggestions": {
+        "title": "從範例開始",
+        "delayedOrder": {
+          "label": "客戶因訂單延遲要求退款",
+          "value": "客戶買了一台咖啡機當生日禮物。原本承諾 2 至 3 天送達，但已經過了 6 天，包裹仍未送達。客戶很生氣，要求立即退款、額外折扣，還說要留下負評。包裹目前在物流業者手上，可能明天到貨，但我無法保證送達時間，也不能提供超過 10% 的折扣。我想安撫客戶、避免過度承諾，並提出合理的解決辦法。"
+        },
+        "orderMistake": {
+          "label": "我把客戶的訂單輸入錯了",
+          "value": "我把 20 包空調濾網輸入成 120 包。倉庫已經完成揀貨、打包和上棧板，今天就會取貨。若照常出貨，客戶會多收到 100 包，還得安排退貨。我不確定要先攔下出貨、聯絡倉庫、告知主管，還是通知客戶。"
+        },
+        "sensitiveData": {
+          "label": "客戶要求提供不應公開的資料",
+          "value": "一位常往來的企業客戶提供了公司名稱和訂單編號，接著詢問下單者的送貨地址和電話。他表示急需聯絡對方，但聯絡人名單上沒有他的資料，我也無法確認他是否在這家公司工作。他堅稱大家都是同事，現在就需要這些資訊。我希望能提供協助，同時妥善保護個人資料。"
+        }
+      },
+      "steps": {
+        "setScene": {
+          "title": "設定情境",
+          "description": "用自己的話描述當時發生的事。"
+        },
+        "rehearse": {
+          "title": "實際演練",
+          "description": "說話或打字，由 AI 導師扮演對方。"
+        },
+        "reflect": {
+          "title": "了解哪些做法有效",
+          "description": "準備好時就結束練習，查看具體回饋。"
+        }
+      }
     },
+    "backToDashboard": "返回儀表板",
+    "rehearsalEyebrow": "今天的演練",
+    "successGoal": "你的目標",
+    "successGoalFallback": "清楚表達，並談出有建設性的下一步。",
+    "viewFeedback": "查看回饋",
+    "practiceAgain": "再練習一次",
+    "replayLoadingTitle": "正在準備下一次演練",
+    "yourRole": "你的角色",
+    "mentorRole": "AI 導師的角色",
+    "feedback": {
+      "title": "練習回饋",
+      "summaryTitle": "下一次練習的重點",
+      "summaryDescription": "運用這些觀察來加強下一次的表現。",
+      "scoreLabel": "練習分數",
+      "criteriaTitle": "任務評量",
+      "criterionFallback": "評分項目 {{number}}",
+      "importantFeedbackTitle": "重要回饋"
+    },
+    "startHint": "準備好就開始對話。",
+    "checkHint": "想了解自己表現如何時，可以隨時結束。",
+    "checkPractice": "結束並反思",
+    "practiceComplete": "演練已完成。你可以隨時回來查看回饋。",
+    "generating": "AI 導師正在準備你的情境。",
+    "preparingBackgroundDescription": "練習正在背景準備中。你可以先回到儀表板，完成後再回來。",
+    "failed": "無法產生這個練習情境。",
+    "error": "無法載入這個練習。",
+    "retry": "重新產生",
     "conversationTitle": "AI 導師練習",
     "mentorName": "AI 導師",
+    "message": "傳訊息給 AI 導師",
     "send": "傳送"
   },
   "common": {
@@ -460,6 +783,16 @@
       "messageRequired": "請輸入訊息。"
     }
   },
+  "lessons": {
+    "sequenceUpdatedSuccessfully": "已更新單元順序設定",
+    "sequenceUpdateFailed": "無法更新單元順序設定",
+    "quizFeedbackUpdatedSuccessfully": "已更新「測驗回饋」設定",
+    "quizFeedbackUpdateFailed": "無法更新「測驗回饋」設定",
+    "videoCompletionTrackingUpdatedSuccessfully": "已更新「追蹤影片觀看進度」設定",
+    "videoCompletionTrackingUpdateFailed": "無法更新「追蹤影片觀看進度」設定",
+    "settingsUpdatedSuccessfully": "已更新設定",
+    "settingsUpdateFailed": "無法更新設定"
+  },
   "uploadFile": {
     "header": "點一下上傳",
     "subHeader": "或拖曳檔案到這裡",
@@ -489,6 +822,11 @@
       "presentation": "移除簡報"
     }
   },
+  "deleteFile": {
+    "toast": {
+      "success": "已刪除檔案"
+    }
+  },
   "resourceLibrary": {
     "toast": {
       "assetDeletedSuccessfully": "已刪除素材"
@@ -499,23 +837,42 @@
       "entityNotFound": "找不到項目"
     }
   },
+  "adminCourseDuplication": {
+    "duplicate": "複製課程",
+    "duplicateFailed": "無法開始複製課程。",
+    "processing": "正在複製課程。你可以繼續工作。",
+    "completed": "已完成課程複製。",
+    "failed": "無法複製課程。",
+    "processingTitle": "正在複製課程",
+    "processingDescription": "複製完成後即可編輯大綱和設定。",
+    "failedTitle": "課程複製失敗",
+    "failedDescription": "仍可查看暫存課程，但無法編輯這次複製所產生的大綱和設定。"
+  },
   "adminScorm": {
     "header": "上傳 SCORM",
+    "subHeader": "上傳 SCORM ZIP 檔案。",
     "field": {
       "price": "價格",
       "title": "課程名稱",
       "category": "分類",
-      "description": "說明"
+      "description": "說明",
+      "thumbnail": "上傳縮圖"
     },
     "placeholder": {
       "price": "金額",
+      "title": "輸入名稱…",
       "category": "選擇類別",
       "description": "輸入課程說明…"
     },
     "other": {
+      "setUpCourse": "設定課程",
+      "provideDetails": "填寫資料以建立新課程",
+      "uploadFileHeader": "點一下上傳，或拖曳檔案到這裡",
+      "uploadFileBody": "SCORM ZIP 檔案（上限 500 MB）",
       "pricing": "定價",
       "status": "狀態",
       "setUpPricing": "設定課程價格",
+      "setUpStatus": "設定課程狀態",
       "noDescription": "目前沒有說明。",
       "untitled": "未命名",
       "free": "免費",
@@ -528,27 +885,151 @@
     },
     "button": {
       "back": "返回",
-      "status": "狀態"
+      "status": "狀態",
+      "creatingCourse": "正在建立課程…",
+      "createCourse": "建立課程"
+    },
+    "upload": {
+      "uploading": "正在上傳 SCORM 套件…",
+      "uploadedProcessing": "SCORM 套件已上傳。正在匯入。"
+    },
+    "importFailure": {
+      "courseDescription": "SCORM 套件無法匯入，已移除課程。",
+      "lessonDescription": "SCORM 套件無法匯入，已移除相關單元或套件。"
+    },
+    "importProcessing": {
+      "description": "套件仍在匯入。你可以繼續工作。"
+    },
+    "importSuccess": {
+      "description": "SCORM 套件已可使用。"
+    },
+    "errors": {
+      "packageRequired": "請提供 SCORM 套件。",
+      "emptyPackage": "SCORM 套件是空的。",
+      "tooManyFiles": "SCORM 套件中的檔案太多。",
+      "packageTooLarge": "SCORM 套件解壓縮後超出大小上限。",
+      "manifestMissing": "缺少 SCORM 資訊清單檔案。",
+      "manifestInvalid": "SCORM 資訊清單檔案無效。",
+      "organizationMissing": "SCORM 資訊清單中沒有課程組織結構。",
+      "scoMissing": "SCORM 資訊清單沒有可啟動的 SCO。",
+      "resourceIdentifierMissing": "缺少 SCORM 資源識別碼。",
+      "itemIdentifierMissing": "缺少 SCORM 項目識別碼。",
+      "launchFileMissing": "缺少 SCORM 啟動檔案。",
+      "uploadIdMissing": "缺少 SCORM 上傳工作階段 ID。",
+      "uploadOffsetMissing": "缺少 SCORM 上傳的位移量。",
+      "unsupportedTusVersion": "不支援此 SCORM 上傳協定版本。",
+      "uploadAlreadyCompleted": "SCORM 檔案已上傳完成。",
+      "emptyUploadChunk": "SCORM 上傳區塊是空的。",
+      "uploadExceedsDeclaredLength": "SCORM 上傳量超出宣告的檔案大小。",
+      "uploadChunkTooSmall": "SCORM 上傳區塊太小。",
+      "uploadIncomplete": "SCORM 檔案尚未上傳完成。",
+      "uploadSessionNotFound": "找不到 SCORM 上傳工作階段。",
+      "uploadForbidden": "目前的使用者無權存取這次 SCORM 上傳。",
+      "packageAlreadyAttached": "這個 SCORM 單元已包含所選語言的套件。",
+      "invalidPackagePath": "SCORM 套件包含無效的檔案路徑。",
+      "externalPackagePath": "SCORM 套件包含外部檔案路徑。",
+      "importFailed": "無法匯入 SCORM 套件。",
+      "unknownImportJob": "無法辨識 SCORM 匯入工作。",
+      "unsupportedImportAction": "不支援這項 SCORM 匯入操作。",
+      "runtime": {
+        "launchNotFound": "找不到 SCORM 的啟動內容。",
+        "unsupportedStandard": "不支援這個 SCORM 標準。",
+        "invalidAttempt": "SCORM 學習紀錄無效。",
+        "invalidCmiValue": "SCORM 執行資料無效。",
+        "contentNotFound": "找不到 SCORM 內容。",
+        "contentForbidden": "你沒有存取此 SCORM 內容的權限。"
+      }
+    },
+    "coursePlaceholder": {
+      "back": "返回課程類型",
+      "status": "匯入 SCORM 課程",
+      "title": "SCORM 課程建立功能即將推出",
+      "description": "此入口已可使用，整門 SCORM 課程的匯入功能仍在開發。你可以先建立一般課程，或返回課程清單。",
+      "createStandard": "建立一般課程",
+      "viewCourses": "查看課程"
     },
     "create": {
       "eyebrow": "SCORM 1.2",
+      "title": "建立 SCORM 課程",
+      "subtitle": "輸入課程基本資料，並附加要用作課程內容的 SCORM 套件。",
+      "requirements": {
+        "title": "套件需求",
+        "version": "SCORM 1.2 套件",
+        "archive": "ZIP 壓縮檔（上限 500 MB）",
+        "metadata": "匯入前可以編輯課程基本資料"
+      },
       "packageSection": "SCORM 套件",
-      "metadataSection": "課程詳細資料"
+      "packageSectionDescription": "附加要匯入成課程內容的 SCORM 1.2 套件。",
+      "importNotice": "匯入大型 SCORM 套件可能需要幾分鐘。請保持頁面開啟，直到上傳完成。",
+      "metadataSection": "課程詳細資料",
+      "metadataSectionDescription": "這些欄位與一般課程設定相同，也會用來建立課程基本資料。",
+      "uploadPackage": "上傳 SCORM 套件",
+      "dropPackage": "將 SCORM 套件拖曳到這裡",
+      "uploadPackageDescription": "拖曳 SCORM 1.2 ZIP 檔案至此，或點一下從裝置選取。",
+      "packageReady": "可以匯入",
+      "replacePackage": "取代套件",
+      "removePackage": "移除套件",
+      "uploadThumbnail": "上傳縮圖",
+      "uploadThumbnailDescription": "PNG、JPG 或 JPEG（上限 20 MB）",
+      "thumbnailPreviewAlt": "課程縮圖預覽",
+      "submit": "建立 SCORM 課程",
+      "creating": "正在建立 SCORM 課程…",
+      "toastDraftReady": "SCORM 課程表單已可串接 API"
     },
     "lesson": {
       "packageSection": "SCORM 套件",
+      "packageAttached": "已附加 SCORM 套件",
+      "packageLocked": "建立單元後就無法取代此套件。",
+      "importNotice": "匯入大型 SCORM 套件可能需要幾分鐘。請保持頁面開啟，直到上傳完成。",
+      "replacePackageTooltip": "若要加入不同的 SCORM 套件，請刪除這個單元後重新建立。",
+      "languagePackageTooltip": "上傳所選語言的 SCORM 套件。已有的語言套件無法取代。",
       "validation": {
-        "titleRequired": "請輸入名稱"
+        "titleRequired": "請輸入名稱",
+        "packageRequired": "請提供 SCORM 套件",
+        "packageTooLarge": "SCORM 套件必須小於 500 MB",
+        "packageInvalidType": "SCORM 套件必須是 ZIP 檔案"
       }
     }
   },
   "adminCourseTypeSelector": {
     "back": "返回",
+    "eyebrow": "課程設定",
+    "title": "建立新課程",
+    "subtitle": "選擇內建編輯器、SCORM 套件或 Mentingo 套件。",
     "standard": {
-      "title": "標準"
+      "title": "標準",
+      "description": "使用內建功能建立課程，包含大綱、單元、測驗及設定。",
+      "features": {
+        "authoring": "使用內建課程編輯器建立",
+        "curriculum": "在 Mentingo 管理章節、單元和測驗",
+        "translations": "支援課程語言與翻譯",
+        "settings": "包含定價、狀態及證書設定"
+      }
     },
     "scorm": {
-      "title": "SCORM"
+      "title": "SCORM",
+      "description": "從 SCORM 1.2 套件建立課程。",
+      "features": {
+        "import": "以 SCORM 1.2 ZIP 套件建立",
+        "tracking": "支援追蹤 SCO 完成狀態與執行資料",
+        "structure": "保留匯入套件的架構",
+        "future": "包含定價、狀態及證書設定"
+      }
+    },
+    "mentingoPackage": {
+      "title": "Mentingo 套件",
+      "description": "從 Mentingo 套件還原課程或學習路徑。",
+      "features": {
+        "structure": "還原課程架構及翻譯",
+        "settings": "還原設定及基本資料",
+        "assets": "包含相關檔案",
+        "learningPath": "支援學習路徑及其包含的課程"
+      }
+    }
+  },
+  "studentChapterCardView": {
+    "other": {
+      "chapterProgress": "章節進度："
     }
   },
   "navigationSideBar": {
@@ -586,6 +1067,68 @@
     "tenants": "組織",
     "activityLogs": "活動紀錄",
     "reports": "報表"
+  },
+  "microsoftCalendar": {
+    "title": "Microsoft 行事曆",
+    "description": "將主要的 Outlook 行事曆帶入 Mentingo，行程以 Outlook 為準。",
+    "account": "已連線的帳號",
+    "lastSync": "上次成功同步",
+    "status": {
+      "disconnected": "已中斷連線",
+      "syncing": "同步中",
+      "connected": "已連線",
+      "error": "需要處理",
+      "reconnect_required": "需要重新連線"
+    },
+    "action": {
+      "connect": "連接 Microsoft 行事曆",
+      "sync": "立即同步",
+      "reconnect": "重新連線",
+      "replace": "使用其他帳號",
+      "disconnect": "中斷連線",
+      "continue": "前往 Microsoft"
+    },
+    "errors": {
+      "syncCooldown": "請稍候再開始同步。"
+    },
+    "stale": {
+      "title": "行事曆資料可能已過時",
+      "description": "先前匯入的活動仍會顯示。請再次同步，或重新連接你的 Microsoft 帳號。"
+    },
+    "adminApproval": {
+      "title": "需要 Microsoft 管理員核准",
+      "description": "你的組織須先核准行事曆存取權，Mentingo 才能同步 Outlook 活動。"
+    },
+    "disconnect": {
+      "title": "要中斷 Microsoft 行事曆的連線嗎？",
+      "description": "Mentingo 將移除匯入的 Outlook 活動，你的 Outlook 行事曆將保留原有內容。"
+    },
+    "replace": {
+      "title": "要連接其他 Microsoft 帳號嗎？",
+      "description": "同步新帳號前，會移除 {{email}} 的連線及匯入的活動。"
+    },
+    "outbound": {
+      "title": "同步 Mentingo 活動",
+      "description": "將直播培訓和課程期限匯出到 Outlook 的獨立 Mentingo 行事曆。",
+      "reauthorize": "啟用此功能需要取得寫入 Microsoft 行事曆活動的權限。",
+      "enable": "啟用匯出",
+      "disable": "停用匯出"
+    },
+    "toast": {
+      "syncQueued": "已開始同步 Microsoft 行事曆。",
+      "syncFailed": "無法同步 Microsoft 行事曆。",
+      "disconnected": "已中斷 Microsoft 行事曆的連線。",
+      "disconnectFailed": "無法中斷 Microsoft 行事曆的連線。",
+      "outboundEnabled": "Mentingo 活動將匯出至 Outlook。",
+      "outboundDisabled": "已停用 Mentingo 活動匯出。",
+      "outboundFailed": "無法匯出 Mentingo 活動。"
+    },
+    "oauth": {
+      "connected": "正在連接 Microsoft 行事曆，且已開始第一次同步。",
+      "replacement_required": "請先確認要更換帳號，再連接其他 Microsoft 帳號。",
+      "admin_approval_required": "存取行事曆需要 Microsoft 管理員核准。",
+      "authorization_failed": "Microsoft 行事曆授權失敗。請再試一次。"
+    }
   },
   "calendarView": {
     "title": "行事曆",
@@ -1043,6 +1586,32 @@
       "qa": "問答"
     }
   },
+  "providerInformation": {
+    "title": "服務提供者資訊",
+    "description": "使用者可以看到的公司資訊",
+    "editTitle": "編輯服務提供者資訊",
+    "companyName": "公司名稱",
+    "companyShortName": "公司簡稱",
+    "registeredAddress": "登記地址",
+    "taxNumber": "稅籍編號（NIP）",
+    "emailAddress": "電子郵件地址",
+    "courtRegisterNumber": "法院登記編號（KRS）",
+    "noDataAvailable": "沒有服務提供者資訊",
+    "createSuccess": "已建立服務提供者資訊",
+    "updateSuccess": "已更新服務提供者資訊",
+    "createError": "無法建立服務提供者資訊",
+    "updateError": "無法更新服務提供者資訊",
+    "saveError": "無法儲存服務提供者資訊",
+    "validation": {
+      "nipMustBe10Digits": "NIP 必須是 10 位數",
+      "krsMustBe10Digits": "KRS 必須是 10 位數",
+      "invalidEmailFormat": "電子郵件格式不符"
+    },
+    "noCompanyInformationAvailable": "沒有公司資訊",
+    "breadcrumbs": {
+      "providerInformation": "服務提供者資訊"
+    }
+  },
   "changeUserLanguageView": {
     "header": "變更語言",
     "subHeader": "選擇你偏好的介面語言",
@@ -1059,21 +1628,65 @@
       "french": "法文"
     }
   },
+  "resetOnboarding": {
+    "header": "重設新手導覽",
+    "subHeader": "在這裡重設應用程式的新手導覽",
+    "button": {
+      "reset": "重設新手導覽"
+    },
+    "toast": {
+      "success": "已重設新手導覽",
+      "error": "無法重設新手導覽"
+    }
+  },
   "changeUserEmailView": {
+    "header": "變更使用者資料",
+    "subHeader": "在這裡更新你的使用者資料。",
     "field": {
       "email": "電子郵件"
+    },
+    "validation": {
+      "email": "請輸入電子郵件"
     }
   },
   "ssoEnforcementView": {
+    "header": "強制使用單一登入（SSO）",
+    "subHeader": "要求所有使用者使用單一登入",
+    "description": "啟用後，所有使用者都須透過 Google 或 Microsoft 登入。停用後，可使用一般登入表單。",
     "switch": {
       "enabled": "已啟用",
       "disabled": "已停用"
+    },
+    "toast": {
+      "ssoEnforcementUpdatedSuccessfully": "已更新單一登入設定",
+      "ssoEnforcementUpdateFailed": "無法更新單一登入設定",
+      "registerRedirect": "已強制使用單一登入，因此無法使用電子郵件註冊。"
     }
   },
   "userEmailTriggers": {
+    "header": "使用者郵件通知觸發條件",
+    "subHeader": "管理寄給使用者的自動電子郵件通知",
+    "settings": {
+      "userFirstLogin": "首次登入",
+      "userFirstLoginDescription": "使用者首次登入系統後，寄送電子郵件給該使用者。",
+      "userCourseAssignment": "課程報名",
+      "userCourseAssignmentDescription": "管理員為使用者報名課程後，寄送電子郵件給該使用者。",
+      "userShortInactivity": "短期未使用（14 天）",
+      "userShortInactivityDescription": "使用者 14 天未使用平台時，寄送提醒郵件。",
+      "userLongInactivity": "長期未使用（30 天）",
+      "userLongInactivityDescription": "使用者 30 天未使用平台時，寄送提醒郵件。",
+      "userChapterFinished": "完成章節",
+      "userChapterFinishedDescription": "使用者完成章節後，寄送電子郵件給該使用者。",
+      "userCourseFinished": "完成課程",
+      "userCourseFinishedDescription": "使用者完成課程後，寄送電子郵件給該使用者。"
+    },
     "switch": {
       "enabled": "已啟用",
       "disabled": "已停用"
+    },
+    "toast": {
+      "userEmailTriggersUpdatedSuccessfully": "已更新郵件通知觸發條件",
+      "userEmailTriggersUpdateFailed": "無法更新郵件通知觸發條件"
     }
   },
   "inviteOnlyRegistrationView": {
@@ -1091,34 +1704,95 @@
     }
   },
   "environmentConfigurationView": {
+    "header": "環境設定",
+    "description": "查看各項服務已完成或尚未完成的設定，以及缺少的環境變數。",
     "button": {
-      "loading": "載入中…"
+      "viewStatus": "查看狀態",
+      "loading": "載入中…",
+      "dismissWarning": "關閉警告"
     },
     "dialog": {
+      "title": "環境設定狀態",
+      "fullyConfigured": "設定完整",
+      "partiallyConfigured": "設定不完整",
+      "youMightWantToSetThisUp": "可考慮設定",
+      "noFullyConfigured": "沒有設定完整的服務。",
+      "noPartiallyConfigured": "沒有設定不完整的服務。",
+      "allConfigured": "所有環境金鑰都已正確設定。",
       "dismissWarning": "關閉",
       "aiCapabilities": {
+        "title": "AI 功能",
         "names": {
-          "aiMentor": "AI 導師"
+          "phishing": "網路釣魚演練",
+          "aiMentor": "AI 導師",
+          "voiceMentor": "語音導師",
+          "courseGeneration": "課程產生",
+          "assetGeneration": "素材產生"
         },
         "status": {
           "enabled": "已啟用",
           "disabled": "已停用"
         }
+      },
+      "serviceNames": {
+        "phishing": "網路釣魚演練",
+        "stripe": "Stripe 付款",
+        "bunny": "Bunny CDN",
+        "google_authorization": "Google OAuth",
+        "microsoft_authorization": "Microsoft OAuth",
+        "microsoft_calendar": "Microsoft 行事曆",
+        "contentMarketplace": "教材市集",
+        "slack_authorization": "Slack OAuth",
+        "openAI": "OpenAI",
+        "luma": "Luma",
+        "livekit": "LiveKit"
+      },
+      "serviceDescriptions": {
+        "phishing": "執行受控演練，並在有風險的操作後指派學習內容。",
+        "stripe": "處理課程付款及管理訂閱",
+        "bunny": "串流影片並快速傳送內容",
+        "google_authorization": "允許使用者以 Google 帳號登入",
+        "microsoft_authorization": "允許使用者以 Microsoft 帳號登入",
+        "microsoft_calendar": "將直播培訓場次同步至 Microsoft Outlook 行事曆。",
+        "contentMarketplace": "探索並匯入教材市集的現成課程。",
+        "slack_authorization": "允許使用者以 Slack 帳號登入",
+        "openAI": "啟用 AI 導師",
+        "luma": "啟用 AI 課程產生功能",
+        "livekit": "設定 LiveKit 後即可使用線上直播培訓的視訊功能。未設定時只能建立實體培訓。"
       }
     }
   },
   "mostPopularCoursesView": {
+    "header": "最熱門",
+    "subHeader": "前 5 門熱門課程",
     "other": {
+      "noData": "目前沒有資料",
       "students": "學員"
     }
   },
+  "enrollmentChartView": {
+    "header": "報名",
+    "subHeader": "報名人數",
+    "other": {
+      "noData": "目前沒有資料",
+      "enrollments": "報名"
+    }
+  },
   "createPasswordView": {
+    "header": "設定新密碼",
+    "subHeader": "輸入新密碼",
     "field": {
       "password": "密碼",
       "confirmPassword": "確認密碼"
     },
     "validation": {
       "passwordsDontMatch": "兩次輸入的密碼不一致"
+    },
+    "button": {
+      "changePassword": "設定密碼"
+    },
+    "error": {
+      "invalidToken": "這個密碼設定連結無效或已過期。"
     }
   },
   "changePasswordView": {
@@ -1146,24 +1820,55 @@
     "subHeader": "基於安全考量，請先設定新密碼再繼續。",
     "submit": "變更密碼"
   },
+  "passwordValidationDisplay": {
+    "title": "密碼要求",
+    "header": "密碼必須包含：",
+    "passwordMinLength": "至少 8 個字元",
+    "passwordUppercase": "至少一個大寫英文字母",
+    "passwordLowercase": "至少一個小寫英文字母",
+    "passwordNumber": "至少一個數字",
+    "passwordSpecial": "至少一個特殊字元",
+    "passwordsMatch": "兩次輸入的密碼相同"
+  },
   "contentCreatorView": {
     "button": {
       "collapse": "收合",
+      "showMore": "顯示更多",
       "edit": "編輯",
+      "share": "分享個人資料",
       "cancel": "取消",
-      "confirm": "確認"
+      "confirm": "確認",
+      "deleteProfilePicture": "刪除個人頭像"
     },
     "field": {
       "firstName": "名字",
+      "firstNamePlaceholder": "輸入你的名字",
       "lastName": "姓氏",
+      "lastNamePlaceholder": "輸入你的姓氏",
       "contactEmail": "電子郵件地址",
+      "contactEmailPlaceholder": "輸入你的電子郵件地址",
       "contactPhone": "電話號碼",
-      "jobTitle": "標題"
+      "contactPhonePlaceholder": "輸入你的電話號碼",
+      "jobTitle": "標題",
+      "jobTitlePlaceholder": "輸入你的職稱",
+      "description": "個人簡介",
+      "descriptionPlaceholder": "簡短介紹自己",
+      "uploadThumbnailLabel": "上傳縮圖"
+    },
+    "toast": {
+      "profileLinkCopied": "已複製個人資料連結！",
+      "profileLinkCopyError": "無法複製個人資料連結！"
     },
     "other": {
+      "personalInfoTitle": "基本資料",
+      "personalInfoDescription": "管理帳號基本資料",
       "aboutTitle": "關於",
+      "aboutDescription": "補充個人介紹",
+      "appearanceTitle": "外觀",
+      "appearanceDescription": "上傳你的個人頭像",
       "pageTitle": "個人資料",
       "about": "關於",
+      "contact": "聯絡資訊",
       "courses": "課程",
       "title": "標題"
     }
@@ -1198,6 +1903,7 @@
     }
   },
   "clientStatisticsView": {
+    "header": "歡迎回來，",
     "button": {
       "enroll": "選修",
       "searchCourses": "搜尋課程",
@@ -1208,43 +1914,105 @@
       "view": "檢視"
     },
     "other": {
+      "completedCourses": "已完成的課程",
+      "startedCourses": "已開始的課程",
+      "correctAnswers": "答對的題目",
+      "wrongAnswers": "答錯的題目",
+      "avgQuizScorePercentage": "測驗平均得分率",
+      "avgQuizCompletionPercentage": "課程平均完成率",
       "noData": "沒有資料",
       "courses": "課程",
       "lessons": "單元",
       "completed": "已完成",
-      "started": "已開始"
+      "started": "已開始",
+      "noDataAvailable": "目前沒有資料",
+      "rates": "比率",
+      "numberOf": "數量",
+      "noLessonsToContinue": "目前沒有可繼續的單元。",
+      "continueLearning": "繼續學習："
     }
   },
   "profileWithCalendarView": {
+    "header": "我的個人資料",
     "button": {
       "settings": "設定"
+    },
+    "other": {
+      "dailyStreak": "天連續學習"
     }
   },
   "adminStatisticsView": {
+    "header": "歡迎回來，",
     "other": {
+      "courseCompletionPercentage": "課程完成率",
+      "conversionsAfterFreemiumLesson": "免費單元後的購買轉換",
+      "avgQuizScore": "所有測驗的平均分數",
+      "purchasedCourse": "已購買課程",
+      "remainedOnFreemium": "仍使用免費內容",
       "correct": "正確",
+      "incorrect": "錯誤",
       "completed": "已完成",
       "enrolled": "已報名",
-      "noData": "沒有資料"
+      "noData": "沒有資料",
+      "downloadReport": "下載報表",
+      "downloadingReport": "正在下載報表…"
+    },
+    "toast": {
+      "reportDownloadSuccess": "已下載報表",
+      "reportDownloadError": "無法下載報表。請再試一次。"
     }
   },
   "adminPromotionCodesView": {
+    "notifications": {
+      "createdSuccessfully": "已建立優惠碼",
+      "updatedSuccessfully": "已更新優惠碼"
+    },
+    "headers": {
+      "create": "建立優惠碼",
+      "update": "更新優惠碼"
+    },
     "status": {
       "active": "已啟用",
-      "expired": "已到期"
+      "deactivated": "已停用",
+      "expired": "已到期",
+      "usageLimitReached": "已達使用次數上限"
     },
     "field": {
+      "code": "代碼",
       "status": "狀態",
+      "uses": "使用次數",
+      "associatedCourses": "適用課程",
+      "discountType": "折扣類型",
+      "discountTypePercent": "百分比",
+      "discountTypeFixed": "固定金額",
+      "discountValue": "折扣金額或比例",
+      "maxRedemptions": "兌換次數上限",
+      "expiresAt": "到期時間",
+      "assignedCourses": "指定課程",
       "type": "類型",
+      "associateCourse": {
+        "checkAll": "適用於所有課程"
+      },
+      "discount": "折扣",
       "createdAt": "建立時間"
     },
     "breadcrumbs": {
       "promotionCodes": "優惠代碼",
       "createNew": "建立新的項目",
+      "update": "更新",
       "back": "返回"
     },
     "button": {
-      "createNew": "建立新的項目"
+      "createNew": "建立新的項目",
+      "createCoupon": "建立優惠碼",
+      "deactivatePromotionCode": "此優惠碼已啟用",
+      "activatePromotionCode": "此優惠碼目前停用"
+    },
+    "other": {
+      "noCourses": "沒有課程",
+      "usageInfo": "使用資訊",
+      "usageAmount": "使用數量",
+      "baseInfo": "基本資料"
     }
   },
   "adminCoursesView": {
@@ -1757,27 +2525,161 @@
   },
   "adminEnvsView": {
     "overview": {
+      "show": "顯示密鑰",
+      "hide": "隱藏密鑰",
+      "saveError": "無法儲存變更。請再試一次。",
+      "platformSettings": "平台設定",
+      "description": "連接平台與外部服務。選擇一項整合服務以新增或更換金鑰。",
+      "filters": "篩選整合服務",
       "status": {
         "all": "全部",
-        "configured": "已設定"
+        "configured": "已設定",
+        "attention": "需要處理",
+        "notConfigured": "尚未設定",
+        "unknown": "無法取得狀態"
       },
+      "attention": "有 {{count}} 項整合服務需要處理：",
+      "showIssues": "顯示問題",
+      "missingKeys": "缺少設定：{{keys}}",
+      "close": "關閉編輯器",
       "cancel": "取消",
       "saveChanges": "儲存變更",
+      "empty": "沒有整合服務符合此篩選條件。",
+      "statusError": "無法載入設定狀態。",
       "retry": "再試一次",
+      "secretError": "無法載入密鑰。請再試著顯示一次。",
+      "legend": "綠色表示所有金鑰都已設定。橘色表示缺少部分金鑰。灰色虛線表示尚未設定金鑰。這裡顯示設定的完整程度，連線狀況須另行確認。",
       "categories": {
+        "signIn": "登入",
         "calendar": "行事曆",
+        "payments": "付款",
         "video": "影片",
         "ai": "AI",
-        "liveTraining": "直播培訓"
+        "liveTraining": "直播培訓",
+        "security": "安全性"
       }
     },
     "groups": {
+      "googleSignIn": {
+        "title": "Google 登入",
+        "description": "讓使用者以 Google 帳號登入。"
+      },
+      "microsoftSignIn": {
+        "title": "Microsoft 登入",
+        "description": "讓使用者以 Microsoft 帳號登入。"
+      },
+      "slackSignIn": {
+        "title": "Slack 登入",
+        "description": "讓使用者以 Slack 帳號登入。"
+      },
+      "microsoftCalendar": {
+        "title": "Microsoft 行事曆",
+        "description": "將直播培訓場次同步至 Microsoft Outlook 行事曆。"
+      },
+      "payments": {
+        "title": "付款",
+        "description": "用於銷售課程和驗證付款 Webhook 的 Stripe 金鑰。"
+      },
+      "videoStreaming": {
+        "title": "影片串流",
+        "description": "用於上傳、編碼和播放影片的 Bunny Stream 媒體庫。"
+      },
+      "artificialIntelligence": {
+        "title": "人工智慧",
+        "description": "AI 導師、內容產生與 Luma 課程助理的金鑰。"
+      },
       "liveTraining": {
-        "title": "直播培訓"
+        "title": "直播培訓",
+        "description": "供直播培訓使用的 LiveKit 伺服器。"
+      },
+      "competencies": {
+        "title": "職能",
+        "description": "連接職能評量服務。"
+      },
+      "phishingSimulations": {
+        "title": "網路釣魚演練",
+        "description": "連接網路釣魚演練服務。"
       }
     },
+    "name": "環境變數",
+    "keysTitle": "金鑰",
+    "updateSuccessful": "已更新密鑰",
     "form": {
+      "COMPETENCIES_BASE_URL": {
+        "label": "職能服務網址"
+      },
+      "COMPETENCIES_API_KEY": {
+        "label": "職能 API 金鑰"
+      },
+      "placeholder": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "MICROSOFT_CLIENT_ID": {
+        "label": "Microsoft 用戶端 ID"
+      },
+      "MICROSOFT_CLIENT_SECRET": {
+        "label": "Microsoft 用戶端密鑰"
+      },
+      "MICROSOFT_CALENDAR_CLIENT_ID": {
+        "label": "Microsoft 行事曆用戶端 ID"
+      },
+      "MICROSOFT_CALENDAR_CLIENT_SECRET": {
+        "label": "Microsoft 行事曆用戶端密鑰"
+      },
+      "OPENAI_API_KEY": {
+        "label": "OpenAI API 金鑰"
+      },
+      "BUNNY_STREAM_API_KEY": {
+        "label": "Bunny Stream API 金鑰"
+      },
+      "BUNNY_STREAM_READ_ONLY_API_KEY": {
+        "label": "Bunny Stream 唯讀 API 金鑰",
+        "description": "用於驗證 Bunny Stream Webhook 的媒體庫唯讀金鑰。"
+      },
+      "BUNNY_STREAM_LIBRARY_ID": {
+        "label": "Bunny Stream 媒體庫 ID"
+      },
+      "BUNNY_STREAM_TOKEN_SIGNING_KEY": {
+        "label": "Bunny Stream 權杖簽署金鑰"
+      },
+      "BUNNY_STREAM_CDN_URL": {
+        "label": "Bunny Stream CDN 網址"
+      },
+      "GOOGLE_CLIENT_ID": {
+        "label": "Google 用戶端 ID"
+      },
+      "GOOGLE_CLIENT_SECRET": {
+        "label": "Google 用戶端密鑰"
+      },
+      "STRIPE_WEBHOOK_SECRET": {
+        "label": "Stripe Webhook 密鑰"
+      },
+      "STRIPE_SECRET_KEY": {
+        "label": "Stripe 私密金鑰"
+      },
+      "VITE_STRIPE_PUBLISHABLE_KEY": {
+        "label": "Vite Stripe 公開金鑰"
+      },
+      "SLACK_CLIENT_ID": {
+        "label": "Slack 用戶端 ID"
+      },
+      "SLACK_CLIENT_SECRET": {
+        "label": "Slack 用戶端密鑰"
+      },
+      "LUMA_API_KEY": {
+        "label": "Luma API 金鑰"
+      },
+      "LIVEKIT_URL": {
+        "label": "LiveKit 網址"
+      },
+      "LIVEKIT_API_KEY": {
+        "label": "LiveKit API 金鑰"
+      },
+      "LIVEKIT_API_SECRET": {
+        "label": "LiveKit API 密鑰"
+      },
       "save": "儲存"
+    },
+    "breadcrumbs": {
+      "envs": "環境變數"
     }
   },
   "adminGroupsView": {
@@ -1836,11 +2738,19 @@
       "back": "返回"
     }
   },
+  "enrollCourseView": {
+    "toast": {
+      "unenrollCourseSuccessfully": "已取消課程報名"
+    }
+  },
   "paymentView": {
     "toast": {
+      "successful": "付款成功",
+      "failed": "無法建立付款請求",
       "somethingWentWrong": "發生錯誤"
     },
     "other": {
+      "buyFor": "購買，金額",
       "enrollCourse": "加入課程"
     }
   },
@@ -3183,6 +4093,7 @@
       "lesson": "單元",
       "lessons": "單元",
       "quiz": "測驗",
+      "quizzes": "測驗",
       "free": "免費",
       "public": "公開"
     }
@@ -3248,6 +4159,18 @@
     },
     "toast": {
       "sent": "登入連結已寄到你的電子郵件信箱。"
+    }
+  },
+  "magicLink": {
+    "error": {
+      "createToken": "無法產生登入連結。請再試一次。",
+      "invalidToken": "登入連結無效。",
+      "expiredToken": "登入連結已過期。"
+    }
+  },
+  "user": {
+    "error": {
+      "archived": "你的帳號已封存。"
     }
   },
   "studentCoursesView": {
@@ -3719,11 +4642,22 @@
     }
   },
   "certificateBackgroundUpload": {
+    "title": "上傳證書背景",
+    "description": "上傳證書的背景圖片。",
     "button": {
+      "removeCertificateBackgroundImage": "刪除證書背景",
       "preview": "預覽"
     },
+    "field": {
+      "imageRequirements": "PNG、JPG 或 JPEG（上限 20 MB）"
+    },
     "other": {
-      "uploading": "上傳中…"
+      "uploading": "上傳中…",
+      "removing": "正在移除…"
+    },
+    "toast": {
+      "success": "已更換證書背景圖片",
+      "error": "無法更換證書背景圖片"
     }
   },
   "adminPreferences": {
@@ -3781,10 +4715,38 @@
     }
   },
   "registrationFormBuilder": {
+    "title": "註冊表單編輯器",
+    "description": "管理註冊時顯示的額外勾選欄位。",
+    "badge": "註冊",
+    "loading": "正在載入註冊表單的勾選欄位…",
+    "empty": "尚未新增額外的勾選欄位。",
+    "addFieldTitle": "新增同意勾選欄位",
+    "addFieldDescription": "建立註冊時選填或必填的勾選欄位。",
+    "summaryLabel": "勾選欄位",
+    "addField": "新增勾選欄位",
+    "save": "儲存註冊表單",
+    "validation": {
+      "labelRequired": "請輸入標籤內容。",
+      "toastLabelRequired": "儲存前請填寫英文及波蘭文的勾選欄位文字。",
+      "toastGeneric": "儲存前請修正標示的勾選欄位文字。"
+    },
+    "toast": {
+      "saved": "已儲存註冊表單。"
+    },
     "field": {
+      "heading": "勾選欄位 {{index}}",
+      "typeCheckbox": "勾選欄位",
+      "cardDescription": "設定此同意欄位的文字、是否必填及顯示順序。",
+      "required": "必須勾選",
+      "requiredDescription": "使用者必須勾選此欄位才能建立帳號。",
       "requiredBadge": "必填",
       "optionalBadge": "選填",
       "archivedBadge": "已封存",
+      "languageLabel": "{{language}} 標籤",
+      "languageDescription": "以此語言註冊的使用者會看到這段內容。",
+      "labelPlaceholder": "輸入同意文字，必要時加入連結。",
+      "linkOnlyHint": "僅支援純文字和連結。",
+      "addLink": "新增連結",
       "archive": "封存",
       "restore": "還原"
     }
@@ -3815,18 +4777,29 @@
     }
   },
   "MFAEnforcementView": {
+    "header": "依角色強制使用多重要素驗證",
+    "subHeader": "要求特定角色使用多重要素驗證",
+    "description": "指定組織中哪些角色必須使用多重要素驗證（MFA）。",
     "roles": {
+      "admin": "管理員",
       "student": "學員",
+      "content_creator": "教材編輯者",
       "trainer": "講師",
       "group_manager": "群組管理員"
     },
     "switch": {
       "enabled": "已啟用",
       "disabled": "已停用"
+    },
+    "toast": {
+      "mfaEnforcementUpdatedSuccessfully": "已更新多重要素驗證設定。",
+      "mfaEnforcementUpdateFailed": "無法更新多重要素驗證設定。"
     }
   },
   "progressBadge": {
     "completed": "已完成",
+    "inProgress": "進行中",
+    "notStarted": "尚未開始",
     "blocked": "已封鎖"
   },
   "studentCertificateView": {
@@ -3970,9 +4943,61 @@
       "description": "刪除後，所有人都將看不到這則公告。"
     }
   },
+  "platformLogo": {
+    "header": "平台標誌",
+    "subHeader": "上傳自訂平台標誌。支援 PNG 和 SVG。",
+    "field": {
+      "uploadLabel": "標誌圖片",
+      "imageRequirements": "PNG 或 SVG（上限 10 MB）"
+    },
+    "button": {
+      "removeLogo": "刪除平台標誌"
+    },
+    "toast": {
+      "logoUploadedSuccessfully": "已上傳平台標誌",
+      "logoRemovedSuccessfully": "已移除平台標誌",
+      "logoFetchError": "無法取得平台標誌"
+    }
+  },
+  "platformSimpleLogo": {
+    "header": "平台簡式標誌（圖示）",
+    "subHeader": "上傳用作簡式標誌和網站圖示的自訂圖樣。支援 PNG 和 SVG。",
+    "field": {
+      "uploadLabel": "標誌圖片",
+      "imageRequirements": "PNG 或 SVG（上限 10 MB）"
+    },
+    "button": {
+      "removeLogo": "刪除平台圖示"
+    },
+    "toast": {
+      "logoUploadedSuccessfully": "已上傳平台簡式標誌",
+      "logoRemovedSuccessfully": "已移除平台簡式標誌",
+      "logoFetchError": "無法取得平台簡式標誌"
+    }
+  },
   "organizationTheme": {
     "title": "組織佈景主題",
     "description": "選擇符合組織品牌的主題色，調整平台外觀。"
+  },
+  "organizationLoginBackgroundImageUpload": {
+    "title": "上傳登入背景圖片",
+    "description": "上傳組織登入頁面的自訂背景圖片。",
+    "field": {
+      "imageRequirements": "PNG、JPG 或 JPEG（上限 20 MB）"
+    },
+    "button": {
+      "removeBackgroundImage": "刪除登入背景圖片"
+    },
+    "toast": {
+      "success": "已更換登入背景圖片",
+      "error": "無法更換登入背景圖片"
+    }
+  },
+  "ingestion": {
+    "error": {
+      "jobFailed": "無法處理檔案。請重傳或改用其他檔案。",
+      "noExtractableText": "無法從這個檔案擷取可讀的文字。"
+    }
   },
   "files": {
     "toast": {
@@ -4001,15 +5026,70 @@
       }
     }
   },
+  "defaultCourseCurrencyView": {
+    "header": "預設課程幣別",
+    "subHeader": "設定所有新課程的預設幣別",
+    "toast": {
+      "defaultCourseCurrencyChangeSuccess": "已更新預設課程幣別",
+      "defaultCourseCurrencyChangeError": "無法更新預設課程幣別"
+    },
+    "select": {
+      "pln": {
+        "label": "波蘭茲羅提",
+        "sign": "zł"
+      },
+      "eur": {
+        "label": "歐元",
+        "sign": "€"
+      },
+      "usd": {
+        "label": "美元",
+        "sign": "$"
+      },
+      "gbp": {
+        "label": "英鎊",
+        "sign": "£"
+      }
+    }
+  },
+  "ageLimitView": {
+    "header": "設定年齡限制",
+    "subHeader": "設定新使用者的年齡限制",
+    "select": {
+      "placeholder": "選擇年齡限制",
+      "null": {
+        "label": "無限制"
+      }
+    }
+  },
   "loginFilesUpload": {
+    "header": "登入頁面檔案",
+    "subHeader": "最多新增 {{count}} 個檔案，並逐一命名。",
+    "emptyState": "尚未新增檔案。",
+    "selectedFile": "選取的檔案",
+    "unnamedFile": "未命名檔案",
+    "deleteDialog": {
+      "title": "要移除檔案嗎？",
+      "description": "這會從登入頁面移除「{{name}}」。",
+      "confirm": "刪除檔案"
+    },
+    "previewDialog": {
+      "subtitle": "登入頁面檔案預覽",
+      "loading": "正在載入預覽…",
+      "error": "無法載入檔案預覽。"
+    },
     "fileName": {
-      "label": "名字"
+      "label": "名字",
+      "placeholder": "輸入名稱"
     },
     "toast": {
       "invalidFileType": "檔案格式不符。請上傳支援的檔案。",
       "successfullyUploadedFile": "已上傳檔案",
-      "resourceNotFound": "找不到資源"
-    }
+      "maxResourceCount": "已達資源數量上限（{{count}}）",
+      "resourceNotFound": "找不到資源",
+      "successfullyDeletedFile": "已刪除檔案"
+    },
+    "addButton": "新增檔案"
   },
   "richTextEditor": {
     "placeholder": {
@@ -4055,80 +5135,228 @@
         "tooltip": "分隔線：插入水平分隔線"
       },
       "table": {
-        "tooltip": "表格：插入或編輯表格"
+        "tooltip": "表格：插入或編輯表格",
+        "groups": {
+          "columns": "欄",
+          "rows": "列",
+          "cells": "儲存格",
+          "headers": "標題"
+        },
+        "actions": {
+          "insert": "插入表格",
+          "addColumnBefore": "向左插入欄",
+          "addColumnAfter": "向右插入欄",
+          "deleteColumn": "刪除欄",
+          "addRowBefore": "向上插入列",
+          "addRowAfter": "向下插入列",
+          "deleteRow": "刪除列",
+          "mergeCells": "合併儲存格",
+          "splitCell": "分割儲存格",
+          "mergeOrSplit": "合併或分割",
+          "toggleHeaderRow": "切換標題列",
+          "toggleHeaderColumn": "切換標題欄",
+          "toggleHeaderCell": "切換標題儲存格",
+          "fixTables": "修正表格結構",
+          "deleteTable": "刪除表格"
+        }
+      },
+      "undo": {
+        "tooltip": "復原：撤銷上一個變更"
+      },
+      "redo": {
+        "tooltip": "重做：重新套用上次撤銷的變更"
+      },
+      "link": {
+        "tooltip": "連結：將選取的文字設為超連結",
+        "dialog": {
+          "title": "插入連結",
+          "urlLabel": "輸入連結網址",
+          "linkTextLabel": "輸入連結文字",
+          "linkTextPlaceholder": "連結文字…",
+          "urlRequired": "請輸入網址",
+          "urlInvalid": "網址格式不符",
+          "linkTextRequired": "請輸入連結文字"
+        }
+      },
+      "upload": {
+        "uploadFailed": "無法上傳檔案",
+        "tooltip": "上傳：上傳檔案"
+      },
+      "assetLibrary": {
+        "tooltip": "素材庫：插入先前上傳的檔案"
       }
     }
   },
   "richText": {
+    "dropVisibilityDialog": {
+      "title": "選擇素材的可見範圍",
+      "description": "選擇所有拖曳進來的 {{count}} 個素材的可見範圍。",
+      "privateInfo": "在素材庫中，只有你和管理員能看到私人素材。學員仍可在單元內容查看這些素材。"
+    },
     "uploadDisplayModeDialog": {
+      "title": "選擇此檔案的顯示方式",
+      "description": "選擇學員看到「{{name}}」的方式。",
       "options": {
         "preview": {
-          "title": "預覽"
+          "title": "預覽",
+          "description": "將檔案嵌入頁面，供學員直接檢視。"
         },
         "download": {
-          "title": "下載"
+          "title": "下載",
+          "description": "以可下載檔案的連結插入。"
         }
       }
     },
+    "video": {
+      "processing": {
+        "title": "正在處理這部影片",
+        "body": "影片即將可播放。請幾分鐘後再查看。"
+      },
+      "processingFailed": {
+        "title": "無法處理這部影片",
+        "body": "請聯絡你的管理員。"
+      },
+      "tooltip": {
+        "bunnyMissing": "影片無法使用，請檢查 Bunny CDN 設定。"
+      },
+      "ariaLabel": {
+        "drag": "拖曳嵌入影片",
+        "remove": "移除嵌入影片"
+      }
+    },
     "presentation": {
-      "title": "簡報"
+      "title": "簡報",
+      "ariaLabel": {
+        "drag": "拖曳嵌入簡報",
+        "remove": "移除嵌入簡報"
+      }
     },
     "image": {
       "ariaLabel": {
+        "drag": "拖曳圖片",
         "remove": "移除圖片"
       }
     },
+    "downloadableFile": {
+      "ariaLabel": {
+        "drag": "拖曳檔案",
+        "remove": "移除可下載檔案"
+      }
+    },
     "pdfPreview": {
+      "ariaLabel": {
+        "drag": "拖曳 PDF 預覽",
+        "remove": "移除 PDF 預覽"
+      },
+      "loading": "正在載入預覽…",
+      "openFile": "開啟檔案",
+      "showingPage": "第 {{page}}／{{total}} 頁",
       "previous": "上一個",
       "next": "下一個"
     },
+    "loadingAiAsset": {
+      "processing": "正在處理資源"
+    },
     "assetLibrary": {
+      "title": "素材庫",
+      "description": "搜尋、上傳、插入或刪除格式化文字內容中使用的檔案。",
+      "searchPlaceholder": "依檔案名稱或標題搜尋…",
+      "upload": "上傳素材",
+      "insert": "插入",
       "delete": "刪除",
       "columns": {
+        "asset": "素材",
         "actions": "操作"
       },
       "visibility": {
         "public": "公開",
         "private": "私人",
+        "toggle": "切換素材可見範圍",
+        "select": "選取素材",
+        "selectAll": "全選",
+        "deselectAll": "取消全選",
         "new": "新增",
-        "selected": "已選取 {{count}} 項"
+        "selected": "已選取 {{count}} 項",
+        "makePublic": "設為公開",
+        "makePrivate": "設為私人",
+        "confirmationTitle": "要將素材設為私人嗎？",
+        "usedWarning": "此素材已用在內容中。設為私人後，仍可從原本的內容查看，其他編寫者將無法在素材庫或直接開啟此素材。要繼續嗎？",
+        "bulkUsedWarning": "選取的素材中，有 {{count}} 個已用在內容中。設為私人後，仍可從原本的內容查看，其他編寫者將無法在素材庫或直接開啟這些素材。要繼續嗎？",
+        "bulkSkipped": "已略過可見範圍符合設定的素材。"
+      },
+      "loading": "正在載入素材…",
+      "loadingUsages": "正在載入使用位置…",
+      "disabledUntilSaved": "請先儲存此內容，再插入或刪除既有素材。你仍可上傳新素材。",
+      "empty": {
+        "title": "找不到素材",
+        "description": "你可以上傳檔案，或調整搜尋條件以尋找既有素材。"
       },
       "types": {
         "image": "圖片",
         "video": "影片",
-        "presentation": "簡報"
+        "pdf": "PDF",
+        "presentation": "簡報",
+        "document": "文件",
+        "other": "其他"
       },
       "entities": {
         "lesson": "單元",
         "articles": "文章",
         "news": "最新消息"
-      }
+      },
+      "deleteConfirmation": {
+        "title": "要刪除 {{name}} 嗎？",
+        "description": "這會移除清單中所有內容的相關嵌入項目和連結，並封存素材。",
+        "usages": "已知的使用位置",
+        "noUsages": "找不到使用位置。"
+      },
+      "usageCount_one": "{{count}} 處使用位置",
+      "usageCount_other": "{{count}} 處使用位置"
     }
   },
   "pages": {
     "dashboard": "儀表板",
     "settings": "設定",
+    "providerInformation": "服務提供者資訊",
     "courses": "課程",
     "profile": "個人資料",
     "lesson": "單元",
+    "lessonPreview": "單元預覽",
+    "register": "註冊",
+    "passwordRecovery": "重設密碼",
     "login": "登入",
+    "magicLink": "登入連結",
+    "createNewPassword": "設定新密碼",
+    "createAnnouncement": "建立公告",
     "announcements": "公告",
     "notifications": "通知",
     "users": "使用者",
+    "userDetails": "使用者詳細資料",
     "createNewUser": "建立新使用者",
     "promotionCodes": "優惠代碼",
+    "promotionCodeDetails": "優惠碼詳細資料",
+    "createPromotionCode": "建立優惠碼",
     "groups": "群組",
+    "editGroup": "編輯群組",
+    "createGroup": "建立群組",
+    "editCourse": "編輯課程",
+    "createNewCategory": "建立新類別",
+    "categoryDetails": "類別詳細資料",
     "categories": "分類",
     "createNewCourse": "建立新課程",
     "admin": "管理員",
     "qa": "問答",
+    "createQA": "建立新問答",
     "analytics": "分析",
     "progress": "進度",
     "calendar": "行事曆",
     "activityLogs": "活動紀錄",
+    "tenant": "組織詳細資料",
+    "createTenant": "建立組織",
     "tenants": "組織",
     "learningPaths": "學習路徑",
-    "adminLearningPaths": "學習路徑"
+    "adminLearningPaths": "學習路徑",
+    "adminLearningPathEditor": "學習路徑編輯器"
   },
   "learningPathsView": {
     "hero": {
@@ -4381,23 +5609,154 @@
   },
   "lessonPreview": {
     "breadcrumbs": {
+      "browseCourses": "瀏覽課程",
       "lessonPreview": "預覽"
     },
     "button": {
       "back": "返回"
     }
   },
+  "studentOnboarding": {
+    "dashboard": {
+      "clientStatistics": "這是你的儀表板，可以查看進度、統計和最近活動。",
+      "dailyStreak": "在這裡查看連續登入天數，維持你的學習習慣。"
+    },
+    "courses": {
+      "yourList": "這裡可以看到你的課程…",
+      "availableListFilters": "這裡可以瀏覽並報名目前開放的課程。"
+    },
+    "announcements": {
+      "stayInformed": "在這裡查看講師或課程協調人員發布的公告。"
+    },
+    "settings": {
+      "welcome": "在這裡管理個人資料、調整偏好和變更密碼。",
+      "language": "在這裡選擇偏好的介面語言。",
+      "password": "定期變更密碼，保護帳號安全。"
+    },
+    "profile": {
+      "info": "在這裡查看和編輯個人資料。",
+      "certificates": "在這裡查看課程的完訓證書。"
+    },
+    "providerInformation": {
+      "welcome": "了解服務提供者及其聯絡方式。"
+    }
+  },
   "pagination": {
+    "showing": "顯示第 {{startItem}} 至 {{endItem}} 筆，共 {{totalItems}} 筆結果",
     "previous": "上一個",
-    "next": "下一個"
+    "next": "下一個",
+    "noData": "找不到資料"
+  },
+  "QA": {
+    "header": "常見問題",
+    "subHeader": "查看平台常見問題的解答"
+  },
+  "qaPreferences": {
+    "subHeader": "調整問答設定",
+    "header": "問答設定",
+    "settings": {
+      "qaEnabled": {
+        "label": "啟用問答區",
+        "description": "啟用問答區。停用後，所有使用者都看不到問答區。"
+      },
+      "qaPublic": {
+        "label": "向訪客顯示問答區",
+        "description": "允許尚未註冊的訪客查看問答區。須先啟用問答區才能調整此設定。"
+      }
+    },
+    "toast": {
+      "QANotEnabled": "問答區尚未啟用"
+    },
+    "tooltip": {
+      "disabled": "請先啟用問答區，再調整這項設定。"
+    }
+  },
+  "newsPreferences": {
+    "subHeader": "調整最新消息設定",
+    "header": "最新消息設定",
+    "settings": {
+      "newsEnabled": {
+        "label": "啟用最新消息區",
+        "description": "啟用最新消息區。停用後，所有使用者都看不到最新消息區。"
+      },
+      "newsPublic": {
+        "label": "向訪客顯示最新消息區",
+        "description": "允許尚未註冊的訪客查看最新消息區。須先啟用最新消息區才能調整此設定。"
+      }
+    },
+    "toast": {
+      "newsNotEnabled": "最新消息區尚未啟用"
+    },
+    "tooltip": {
+      "disabled": "請先啟用最新消息區，再調整這項設定。"
+    }
+  },
+  "articlesPreferences": {
+    "subHeader": "調整知識庫設定",
+    "header": "知識庫設定",
+    "settings": {
+      "articlesEnabled": {
+        "label": "啟用知識庫",
+        "description": "啟用知識庫。停用後，所有使用者都看不到知識庫。"
+      },
+      "articlesPublic": {
+        "label": "向訪客顯示知識庫",
+        "description": "允許尚未註冊的訪客查看知識庫。須先啟用知識庫才能調整此設定。"
+      }
+    },
+    "toast": {
+      "articlesNotEnabled": "知識庫尚未啟用"
+    },
+    "tooltip": {
+      "disabled": "請先啟用知識庫，再調整這項設定。"
+    }
+  },
+  "learningPathsPreferences": {
+    "subHeader": "調整學習路徑設定",
+    "header": "學習路徑設定",
+    "settings": {
+      "learningPathsEnabled": {
+        "label": "啟用學習路徑",
+        "description": "啟用學習路徑。停用後，所有使用者都無法查看或存取學習路徑。"
+      }
+    }
   },
   "qaView": {
+    "button": {
+      "createNew": "建立新問答"
+    },
+    "toast": {
+      "qaCreatedSuccessfully": "已建立問答",
+      "qaUpdatedSuccessfully": "已更新問答",
+      "languageCreatedSuccessfully": "已新增語言",
+      "languageDeletedSuccessfully": "已刪除語言",
+      "qaDeletedSuccessfully": "已刪除問答",
+      "cannotDeleteLanguage": "無法刪除此語言",
+      "languageNotSupported": "不支援此語言",
+      "languageAlreadyExists": "此語言已存在",
+      "notFound": "找不到問答",
+      "noDataToUpdate": "沒有可更新的資料"
+    },
+    "aria": {
+      "editQuestion": "編輯問題"
+    },
     "edit": {
+      "header": "編輯問答",
+      "subheader": "在下方編輯問答內容",
       "language": "語言"
     },
     "fields": {
       "title": "題目",
       "description": "答案"
+    },
+    "create": {
+      "header": "建立問答",
+      "subheader": "新增提供給學員的問題與答案。",
+      "baseLanguageTooltip": "這是問答的預設語言，無法變更或移除。"
+    },
+    "delete": {
+      "title": "刪除問答",
+      "confirm": "確定要刪除這則問答嗎？"
     }
   },
   "adminArticleView": {
@@ -4405,28 +5764,64 @@
       "title": "知識庫",
       "actions": {
         "add": "新增",
-        "newLabel": "新增"
+        "newLabel": "新增",
+        "newSection": "新區段",
+        "newArticle": "新增知識庫條目"
       }
     },
     "dialog": {
       "createArticle": {
+        "title": "建立知識庫條目",
+        "sectionLabel": "區段",
+        "sectionPlaceholder": "選擇區段",
         "create": "建立"
       }
     },
+    "toast": {
+      "createSectionError": "無法建立區段",
+      "updateError": "無法更新",
+      "languageAlreadyExists": "此語言已存在",
+      "createLanguageError": "無法新增語言",
+      "minimumLanguageError": "請至少保留一種語言",
+      "cannotRemoveBaseLanguage": "無法移除預設語言",
+      "removeLanguageError": "無法移除語言",
+      "sectionHasAssignedArticles": "無法刪除已有知識庫條目的區段",
+      "deleteSectionError": "無法刪除區段",
+      "createError": "無法建立知識庫條目",
+      "deleteError": "無法刪除知識庫條目",
+      "notFoundError": "找不到知識庫條目",
+      "invalidCoverType": "封面類型無效",
+      "invalidLanguageError": "語言無效"
+    },
     "section": {
+      "editTitle": "編輯區段",
+      "editDescription": "更新區段名稱並管理翻譯。",
+      "sectionId": "區段 ID：{{id}}",
+      "cannotDeleteWithArticles": "無法刪除已有知識庫條目的區段。",
       "languageLabel": "語言",
+      "languageHelp": "切換語言可編輯名稱。若該語言尚未新增，系統會提示你建立。",
       "fields": {
         "title": "標題",
         "titleError": "請輸入名稱"
+      },
+      "delete": {
+        "title": "刪除區段",
+        "description": "確定要刪除這個區段嗎？此操作無法復原。"
       },
       "language": {
         "label": "語言",
         "baseLanguage": "預設",
         "notAddedLanguages": "尚未新增",
-        "deleteTitle": "刪除語言"
+        "createTitle": "新增語言",
+        "createDescription": "要為此區段新增 {{language}} 版本嗎？",
+        "deleteTitle": "刪除語言",
+        "deleteDescription": "要刪除此區段的 {{language}} 版本嗎？"
       }
     },
     "form": {
+      "createTitle": "建立知識庫條目",
+      "editTitle": "編輯知識庫條目",
+      "createButton": "建立並編輯",
       "saveButton": "儲存",
       "fields": {
         "title": "標題",
@@ -4437,47 +5832,155 @@
         "cover": "封面圖片"
       },
       "placeholders": {
-        "title": "輸入名稱"
+        "title": "輸入名稱",
+        "summary": "輸入前言"
       },
       "status": {
         "draft": "草稿",
         "published": "已發布"
       },
+      "isPublicDescription": "所有使用者皆可查看",
       "preview": "預覽",
       "editor": "編輯器"
     }
   },
+  "articlesView": {
+    "notFound": "找不到知識庫條目",
+    "resourceNotFound": "找不到知識庫資源",
+    "previousArticle": "上一則知識庫條目",
+    "nextArticle": "下一則知識庫條目",
+    "deleteModal": {
+      "title": "刪除知識庫條目",
+      "description": "確定要刪除此知識庫條目嗎？此操作無法復原。"
+    }
+  },
+  "supportMode": {
+    "banner": {
+      "message": "你目前使用支援模式",
+      "timeLeft": "還剩 {{minutes}} 分鐘",
+      "exit": "離開支援模式"
+    },
+    "errors": {
+      "generic": "無法啟動支援模式",
+      "targetUserRequired": "請從選取的組織選擇一位有效的使用者",
+      "invalidSession": "支援工作階段無效",
+      "sessionExpired": "支援工作階段已過期。請開始新的支援工作階段。"
+    }
+  },
   "superAdminTenantsView": {
     "title": "組織",
+    "description": "管理組織名稱、網域、狀態及管理資格。",
+    "actions": {
+      "create": "建立組織"
+    },
+    "search": {
+      "placeholder": "搜尋組織…"
+    },
     "table": {
       "name": "名字",
       "host": "主持人",
       "status": "狀態",
+      "managing": "管理組織",
       "lastActivity": "最近活動",
+      "activityCountLast14Days": "活動\n（近 14 天）",
+      "activeUsersLast14Days": "活躍使用者\n（近 14 天）",
+      "activeUsersValue": "{{active}}／{{total}} 位使用者",
+      "recentActivities": "最近活動",
+      "loading": "正在載入組織…",
+      "empty": "找不到組織。",
       "yes": "是",
       "no": "否",
       "edit": "編輯",
       "delete": "刪除",
       "actions": {
-        "title": "操作"
+        "title": "操作",
+        "enterSupportMode": "進入支援模式",
+        "impersonateUser": "以使用者身分操作"
       }
+    },
+    "activityTrend": {
+      "noActivity": "沒有活動",
+      "increase": "活動量增加 {{percentage}}%",
+      "decrease": "活動量減少 {{percentage}}%",
+      "unchanged": "活動量沒有變化"
     },
     "supportModePopover": {
+      "searchPlaceholder": "依姓名或電子郵件搜尋…",
       "tabs": {
+        "admins": "管理員",
         "allUsers": "所有使用者"
-      }
+      },
+      "loading": "正在載入使用者…",
+      "emptyAdmins": "找不到已啟用的管理員。",
+      "emptyAdminsSearch": "找不到符合「{{search}}」且已啟用的管理員。",
+      "emptyAllUsers": "找不到已啟用的使用者。",
+      "searchAllUsers": "搜尋所有使用者",
+      "loadMore": "載入更多使用者"
     },
     "status": {
-      "active": "已啟用"
+      "active": "已啟用",
+      "inactive": "未啟用"
+    },
+    "deleteDialog": {
+      "title": "要刪除 {{name}} 嗎？",
+      "description": "這會永久刪除此組織及其所有使用者、學習內容、活動與設定。此操作無法復原。"
+    },
+    "create": {
+      "title": "建立組織",
+      "description": "建立新組織並邀請第一位管理員。",
+      "submit": "建立組織"
+    },
+    "edit": {
+      "title": "編輯組織",
+      "description": "更新組織資料和狀態。",
+      "submit": "儲存變更"
     },
     "form": {
-      "status": "狀態"
+      "tenantName": "組織名稱",
+      "tenantHost": "組織主機（完整網址）",
+      "tenantHostPlaceholder": "https://organization.example.com",
+      "status": "狀態",
+      "statusPlaceholder": "選擇狀態",
+      "adminFirstName": "管理員名字",
+      "adminLastName": "管理員姓氏",
+      "adminEmail": "管理員電子郵件"
+    },
+    "validation": {
+      "nameRequired": "請輸入名稱",
+      "hostInvalid": "主機必須是有效的網址",
+      "adminEmailRequired": "請輸入管理員的電子郵件",
+      "adminFirstNameRequired": "請輸入管理員的名字",
+      "adminLastNameRequired": "請輸入管理員的姓氏"
+    },
+    "toast": {
+      "tenantCreatedSuccessfully": "已建立組織",
+      "tenantUpdatedSuccessfully": "已更新組織",
+      "tenantDeletedSuccessfully": "已永久刪除組織"
+    }
+  },
+  "superAdminTenants": {
+    "error": {
+      "hostAlreadyExists": "組織主機已存在",
+      "notFound": "找不到組織",
+      "invalidHost": "組織主機的網址無效",
+      "managingTenantRequired": "必須具有管理組織的管理員權限",
+      "currentTenantSupportNotAllowed": "目前的組織無法使用支援模式",
+      "currentTenantDeleteNotAllowed": "無法刪除目前的管理組織"
     }
   },
   "auth": {
     "error": {
-      "missingPermission": "你沒有權限存取這項資源"
+      "unauthenticated": "使用者尚未登入",
+      "invalidEmailOrPassword": "電子郵件或密碼不正確",
+      "invalidRefreshToken": "更新權杖無效",
+      "adminRoleRequired": "必須具有管理員角色",
+      "missingPermission": "你沒有權限存取這項資源",
+      "sessionRevoked": "你的登入工作階段已撤銷。請重新整理工作階段。"
     }
+  },
+  "sessionRevocation": {
+    "permissionsUpdated": "你的權限已更新。正在重新整理工作階段以套用新權限。",
+    "refreshFailed": "你的權限已變更，但無法重新整理工作階段。請重新登入。"
   },
   "errorPage": {
     "sessionExpired": {
@@ -4510,18 +6013,71 @@
     "description": "這個工作區目前已停用。如果你認為有誤，請聯絡管理員恢復存取。"
   },
   "integrationApiKey": {
+    "title": "整合 API 金鑰",
+    "description": "產生供外部整合使用的長效金鑰。更換金鑰時會立即撤銷舊金鑰。",
     "status": "狀態",
-    "active": "已啟用"
+    "active": "已啟用",
+    "inactive": "尚未產生",
+    "prefix": "金鑰前綴",
+    "createdAt": "建立時間",
+    "lastUsedAt": "上次使用時間",
+    "loading": "正在載入金鑰資訊…",
+    "generate": "產生金鑰",
+    "override": "更換金鑰",
+    "copy": "複製金鑰",
+    "generated": {
+      "title": "請立即複製這把金鑰，之後將無法再次查看。"
+    },
+    "confirm": {
+      "title": "要更換目前的 API 金鑰嗎？",
+      "description": "此操作會立即撤銷目前的金鑰。使用該金鑰的整合服務將無法運作。",
+      "action": "更換金鑰"
+    },
+    "toast": {
+      "fetchSuccess": "已載入整合 API 金鑰",
+      "rotateSuccess": "已更新整合 API 金鑰",
+      "rotateError": "無法更新整合 API 金鑰",
+      "copySuccess": "已複製整合 API 金鑰",
+      "copyError": "無法複製整合 API 金鑰"
+    },
+    "errors": {
+      "rotateFailed": "無法輪替整合 API 金鑰",
+      "invalidApiKey": "整合 API 金鑰無效",
+      "ownerInactive": "API 金鑰的擁有者帳號已停用",
+      "ownerNotAdmin": "API 金鑰的擁有者已無管理員權限",
+      "missingApiKeyHeader": "缺少 X-API-Key 標頭",
+      "missingTenantIdHeader": "缺少 X-Tenant-Id 標頭",
+      "invalidPluginOrigin": "請使用不含路徑的 HTTPS 外掛來源。開發環境可使用 HTTP localhost。",
+      "pluginAddressUnavailable": "無法驗證外掛網址。請再試一次。"
+    }
+  },
+  "courseDuplication": {
+    "error": {
+      "manageAccessRequired": "須有管理這門課程的權限才能複製",
+      "sourceCourseNotFound": "找不到要複製的課程",
+      "sourceCategoryMissing": "要複製的課程尚未設定類別",
+      "targetCourseNotFound": "找不到已複製的課程",
+      "tenantMissing": "找不到這門課程的組織",
+      "foreignSourceAsset": "這門課程使用其他組織的檔案，因此無法複製",
+      "jobNotFound": "找不到課程複製作業",
+      "createFailed": "無法建立課程副本"
+    }
   },
   "tenantSharing": {
+    "selectAllOnPage": "選取此頁的所有組織",
+    "selectOrganization": "選取 {{name}}",
     "columns": {
       "organization": "組織",
       "status": "狀態"
     },
+    "searchPlaceholder": "搜尋組織",
     "selectedCount": "已選取 {{count}} 項",
     "clearSelection": "清除",
     "shareButton": "分享",
+    "shareWithCountButton": "分享給 {{count}} 個組織",
     "sharingButton": "正在分享…",
+    "emptySearch": "找不到符合搜尋條件的組織",
+    "emptyList": "沒有其他可分享的組織",
     "status": {
       "shared": "已分享",
       "inProgress": "進行中",
@@ -4531,27 +6087,136 @@
   },
   "masterCourse": {
     "error": {
-      "courseNotFound": "找不到課程"
+      "exportPaused": "與此組織的分享已暫停",
+      "transferFailed": "移轉失敗。重新分享即可繼續。",
+      "sourceCourseNotFound": "找不到來源課程",
+      "sourceAuthorNotFound": "找不到來源課程的作者",
+      "sourceCategoryNotFound": "找不到來源課程的類別",
+      "courseNotFound": "找不到課程",
+      "chapterNotFound": "找不到章節",
+      "lessonNotFound": "找不到單元",
+      "noTargetTenants": "請至少選擇一個目標組織",
+      "sourceTenantMissing": "找不到來源組織",
+      "exportedCourseCannotBeSource": "已匯出的課程無法當作來源",
+      "exportLinkMissing": "找不到課程匯出連結",
+      "jobNotFound": "找不到課程匯出作業",
+      "targetTenantMissing": "找不到目標組織",
+      "targetCategoryMissing": "找不到目標課程的類別",
+      "targetAuthorMissing": "找不到目標組織的作者",
+      "targetCourseMissing": "找不到目標課程",
+      "videoStorageNotConfigured": "此組織尚未設定影片儲存服務",
+      "sourceVideoMissing": "找不到來源影片",
+      "exportedCourseReadonly": "已匯出的課程僅供檢視",
+      "foreignSourceAsset": "這門課程使用其他組織的檔案，因此無法分享"
+    }
+  },
+  "learningPathExport": {
+    "error": {
+      "sourceNotFound": "找不到要匯出的學習路徑",
+      "noTargetTenants": "請至少選擇一個目標組織",
+      "exportLinkMissing": "找不到學習路徑匯出連結",
+      "noCourses": "學習路徑必須包含至少一門課程才能匯出",
+      "courseExportFailed": "無法匯出學習路徑中的一門課程",
+      "targetAuthorMissing": "找不到目標組織的作者",
+      "jobNotFound": "找不到學習路徑匯出作業",
+      "invalidJobData": "學習路徑匯出作業資料無效",
+      "invalidExportId": "學習路徑匯出 ID 無效",
+      "invalidExportLink": "學習路徑匯出連結無效"
+    }
+  },
+  "learningPathCertificate": {
+    "error": {
+      "disabled": "學習路徑證書已停用"
     }
   },
   "activityLogsView": {
+    "filters": {
+      "placeholder": {
+        "search": "搜尋活動…",
+        "searchByEmail": "依電子郵件搜尋…",
+        "action": "所有操作",
+        "resource": "所有資源",
+        "from": "起始日期",
+        "to": "結束日期"
+      },
+      "search": {
+        "action": "搜尋操作…",
+        "resource": "搜尋資源…"
+      },
+      "empty": {
+        "action": "找不到操作。",
+        "resource": "找不到資源。"
+      },
+      "selectedActions": "{{count}} 項操作"
+    },
+    "description": "依時間順序顯示平台各處的變更，可展開查看詳細資料。",
     "breadcrumbs": {
       "activityLogs": "活動紀錄"
+    },
+    "emptyState": {
+      "title": "找不到活動紀錄。",
+      "description": "平台上發生的操作會顯示在這裡。"
     },
     "details": {
       "before": "課前",
       "after": "課後",
-      "context": "背景資訊"
+      "context": "背景資訊",
+      "resourceName": "資源名稱",
+      "resourceId": "資源 ID",
+      "noMetadata": "沒有中繼資料。"
     },
     "fallbacks": {
-      "unknown": "未知"
+      "unknown": "未知",
+      "nameUnavailable": "無法取得名稱",
+      "notAvailable": "不適用"
+    },
+    "labels": {
+      "action": "操作：",
+      "entity": "資源：",
+      "resource": "資源："
     },
     "actions": {
+      "save_automation_draft": "儲存自動化流程草稿",
+      "simulate_automation": "模擬自動化流程",
+      "apply_automation": "套用自動化流程",
+      "enable_automation": "啟用自動化流程",
+      "disable_automation": "停用自動化流程",
+      "duplicate_automation": "複製自動化流程",
+      "archive_automation": "封存自動化流程",
       "create": "建立時間",
+      "update": "已更新",
+      "bulk_course_category_update": "已批次更新課程類別",
+      "bulk_course_status_update": "已批次更新課程狀態",
+      "delete": "已刪除",
+      "login": "已登入",
+      "login_failed": "登入失敗",
+      "logout": "已登出",
       "enroll_course": "已報名",
-      "start_course": "已開始"
+      "unenroll_course": "已取消報名",
+      "start_course": "已開始",
+      "group_assignment": "已指派",
+      "users_import": "已匯入使用者",
+      "publish_email_template": "已發布電子郵件範本",
+      "archive_email_template": "已封存電子郵件範本",
+      "restore_email_template": "已還原電子郵件範本",
+      "add_email_template_language": "已新增電子郵件範本語言",
+      "remove_email_template_language": "已移除電子郵件範本語言",
+      "send_password_reset_email": "已寄出密碼重設郵件",
+      "resend_password_creation_email": "已重新寄出密碼設定郵件",
+      "complete_lesson": "已完成單元",
+      "complete_course": "已完成課程",
+      "complete_chapter": "已完成章節",
+      "expire_certificate": "證書已到期",
+      "reset_certificate": "已重設證書",
+      "view_announcement": "已查看",
+      "enroll_learning_path": "已報名學習路徑",
+      "start_learning_path": "已開始學習路徑",
+      "complete_learning_path": "已完成學習路徑",
+      "play_scorm": "已播放 SCORM",
+      "complete_scorm": "已完成 SCORM"
     },
     "entity": {
+      "automation": "自動化流程",
       "course": "課程",
       "chapter": "章節",
       "lesson": "單元",
@@ -4559,24 +6224,74 @@
       "news": "最新消息",
       "article": "文章",
       "articles": "文章",
+      "articleSection": "文章區段",
       "user": "使用者",
       "group": "群組",
       "category": "分類",
       "settings": "設定",
+      "integration": "整合服務",
       "qa": "問答",
+      "announcement": "公告",
       "live_training": "直播培訓",
+      "learning_path": "學習路徑",
       "scorm": "SCORM",
+      "email_template": "電子郵件範本",
       "global_settings": "設定"
     },
     "table": {
+      "datetime": "日期與時間",
       "email": "電子郵件",
+      "action": "操作",
       "resource": "資源",
-      "details": "詳細資料"
+      "resourceName": "資源名稱",
+      "details": "詳細資料",
+      "showDetails": "顯示詳細資料",
+      "loading": "正在載入活動紀錄…",
+      "empty": "找不到活動紀錄。"
+    }
+  },
+  "luma": {
+    "errors": {
+      "invalidBlankAnswerId": "產生的測驗含有無效的填空答案 ID。請重新產生課程。",
+      "invalidAiMentorConfiguration": "產生的 AI 導師單元含有無效的導師設定。請重新產生課程。",
+      "invalidAiJudgeConfiguration": "產生的 AI 導師單元含有無效的評量設定。請重新產生課程。"
     }
   },
   "liveTraining": {
     "errors": {
-      "invalidSchedule": "結束時間必須晚於開始時間。"
+      "invalidLocalizedField": "請為選取的語言填寫有效的文字。",
+      "notFound": "找不到直播培訓。",
+      "sessionNotFound": "找不到直播培訓場次。",
+      "invalidDateRange": "請同時填寫開始及結束日期，或兩者都留空。",
+      "invalidSchedule": "結束時間必須晚於開始時間。",
+      "invalidTrainer": "找不到部分選取的講師。",
+      "invalidCourse": "找不到部分連結的課程。",
+      "invalidResource": "找不到部分選取的資源。",
+      "resourceNotFound": "找不到檔案。",
+      "invalidResourceRelationshipType": "選取的檔案區段無效。",
+      "hostAssignmentForbidden": "你沒有指派主持人的權限。",
+      "hostMustHaveTrainerRole": "指派的主持人必須具有講師角色。",
+      "trainerAssignmentForbidden": "你沒有指派講師的權限。",
+      "linkNotCreated": "無法建立直播培訓連結。",
+      "lessonAlreadyLinked": "這個單元已連結一項直播培訓。",
+      "invalidLessonLinkMode": "選擇要建立新直播培訓，或連結既有的直播培訓。",
+      "onlyScheduledCanBeLinked": "只能將已排定的直播培訓連結到單元。",
+      "trainingAlreadyLinkedToLesson": "這項直播培訓已連結到這門課程的一個單元。",
+      "lessonOnlyTitleEditable": "這裡只能編輯單元名稱。請開啟直播培訓以調整場次詳細資料。",
+      "unsupportedLessonLanguage": "這門課程不支援選取的語言。",
+      "baseLanguageAssignmentRequired": "請先以課程的預設語言建立直播培訓單元。",
+      "invalidLessonType": "只有直播培訓單元能指定直播培訓。",
+      "deleteAssignedToLesson": "這項直播培訓已連結至單元。請先刪除單元，再刪除直播培訓。",
+      "liveKitNotConfigured": "尚未設定 LiveKit。",
+      "liveKitRoomNotAvailable": "無法使用這場直播的 LiveKit 房間。",
+      "activeSessionUpdateForbidden": "直播場次進行中，無法變更此直播培訓。",
+      "maxParticipantsReached": "已達參與人數上限。",
+      "maxParallelSessionsReached": "已達同時進行的直播培訓場次上限。",
+      "onlyScheduledCanBeStarted": "只能開始已排定或已結束的直播培訓。",
+      "sessionAlreadyActive": "這項直播培訓已有一場直播正在進行。",
+      "onlineSessionRequired": "只有線上直播培訓可以使用這項功能。",
+      "userNotFound": "找不到使用者。",
+      "sessionAlreadyFinished": "這場直播培訓已結束。"
     }
   },
   "modernCourseView": {
@@ -4595,25 +6310,119 @@
     },
     "draftCourseTooltip": "這門課程仍為草稿，目前無法報名或繼續學習。",
     "overview": {
+      "courseSettings": "課程設定",
+      "manageCategories": "管理類別",
+      "settingsDescription": "管理這門課程的設定。",
+      "titlePlaceholder": "輸入課程名稱…",
+      "editMedia": "編輯媒體",
       "continueLearning": "繼續學習",
       "courseDetails": "課程詳細資料",
+      "closeDetails": "關閉課程詳細資料",
+      "aboutCourse": "關於這門課程",
       "description": "說明",
-      "removeLearningOutcome": "移除學習成果"
+      "descriptionPlaceholder": "輸入課程說明…",
+      "whatYouWillMaster": "你將學到什麼",
+      "noLearningOutcomes": "尚未新增學習成果。",
+      "learningOutcomePlaceholder": "輸入一項學習成果…",
+      "addLearningOutcome": "新增學習成果",
+      "removeLearningOutcome": "移除學習成果",
+      "closeSettings": "關閉課程設定",
+      "settingsComingSoon": "設定功能即將推出",
+      "settingsIntro": "你將能在這裡設定：",
+      "settingsStatus": "課程狀態（草稿／已發布）",
+      "settingsPricing": "定價與付款選項",
+      "settingsAssignments": "指派的學員與群組",
+      "settingsSequential": "強制依序完成",
+      "settingsVisibility": "課程可見範圍設定",
+      "settingsPermissions": "存取權限"
+    },
+    "media": {
+      "title": "編輯課程媒體",
+      "currentImage": "調整目前主圖的位置",
+      "previewAlt": "課程主圖預覽",
+      "previewPosition": "預覽目前位置",
+      "verticalPosition": "垂直位置",
+      "uploadImage": "上傳新主圖",
+      "dropImage": "將主圖拖曳到這裡",
+      "browse": "或點一下瀏覽",
+      "imageLimit": "PNG、JPG（上限 10 MB）",
+      "imageRecommendation": "建議尺寸：1920 × 820 像素（21:9）",
+      "trailer": "課程預告片（選填）",
+      "dropVideo": "將預告片拖曳到這裡",
+      "videoLimit": "MP4、MOV（上限 50 MB）",
+      "videoRecommendation": "建議長度：30 至 90 秒",
+      "save": "上傳媒體"
     },
     "stats": {
+      "yourProgress": "你的進度",
+      "remaining": "剩餘",
+      "courseFinished": "已完成課程",
+      "chapterProgress_one": "{{completed}}／{{total}} 個章節",
+      "chapterProgress_other": "{{completed}}／{{total}} 個章節",
+      "duration": {
+        "minutes": "{{minutes}} 分鐘",
+        "hours": "{{hours}} 小時",
+        "hoursAndMinutes": "{{hours}} 小時 {{minutes}} 分鐘"
+      },
+      "trackProgress": "以追蹤你的進度。",
       "deadline": "截止期限",
-      "certificate": "證書"
+      "daysLeft_one": "剩下 {{count}} 天",
+      "daysLeft_other": "剩下 {{count}} 天",
+      "certificate": "證書",
+      "uponCompletion": "完成後",
+      "notIssuedYet": "尚未核發",
+      "certificateDate": "已核發",
+      "certificateExpiry": "到期",
+      "aboutAuthor": "關於作者"
     },
     "certificate": {
+      "close": "關閉證書設定",
+      "title": "證書設定",
+      "previewTitle": "完訓證書",
+      "certifies": "茲證明",
+      "completed": "已順利完成",
+      "signaturePlaceholder": "簽名預留位置",
       "enable": "啟用證書",
-      "fontColor": "文字顏色"
+      "enableDescription": "學員完成課程後會取得證書",
+      "fontColor": "文字顏色",
+      "uploadSignature": "上傳簽名",
+      "uploadSignatureHint": "點一下上傳簽名圖片",
+      "signatureLimit": "PNG、JPG（上限 2 MB）",
+      "save": "儲存證書"
+    },
+    "deadline": {
+      "close": "關閉期限設定",
+      "title": "期限設定",
+      "enable": "啟用期限",
+      "enableDescription": "為不同群組設定各自的期限",
+      "current": "目前的期限：{{deadline}}"
+    },
+    "author": {
+      "close": "關閉作者設定",
+      "pictureAlt": "作者照片",
+      "showSection": "顯示作者區塊",
+      "showSectionDescription": "在課程頁面顯示作者資訊",
+      "otherCourses": "其他課程"
     },
     "contents": {
       "title": "目錄",
       "statistics": "統計",
+      "edit": "編輯內容",
+      "missingTranslationsTitle": "缺少翻譯",
+      "missingTranslationsDescription": "部分課程內容尚未有選取語言的翻譯。",
+      "completedChapters_one": "已完成 {{count}} 個章節",
+      "completedChapters_other": "已完成 {{count}} 個章節",
       "lessons_one": "{{count}} 個單元",
       "lessons_other": "{{count}} 個單元",
+      "showAllChapters": "顯示所有章節（另有 {{count}} 個）",
+      "courseStatistics": "課程統計",
+      "statisticsDescription": "學員進度與參與情形總覽",
+      "totalStudents": "學員總數",
       "completionRate": "完課率",
+      "averageTime": "平均學習時長",
+      "averageRating": "平均評價",
+      "detailedStatisticsSoon": "詳細統計即將推出",
+      "detailedStatisticsDescription": "這個區塊將顯示完整的分析資料，包括學員進度變化、章節完成率、參與指標等。",
       "status": {
         "started": "已開始",
         "completed": "已完成",
@@ -5216,15 +7025,64 @@
       "invalidMentorMaterial": "AI 導師的資料不完整，或已無存取權限。",
       "invalidOperations": "部分提議的變更無效。",
       "invalidReorder": "提議的順序與目前課程不符。",
+      "invalidServiceResponse": "課程編寫服務傳回了不支援的回應。",
+      "invalidSignatureType": "不支援提議的證書簽名類型。",
+      "lessonTypeChangeUnsupported": "無法變更既有單元的類型。",
+      "mentorJudgeRequired": "新增 AI 導師單元時，必須設定評量。",
+      "mentorPreparationRequired": "必要的 AI 導師資源仍在準備中。",
+      "missingDependency": "請選取所有相依的必要變更，再套用。",
+      "outboxUnavailable": "無法確實記錄課程變更。請再試一次。",
+      "proposalNotReady": "部分提案仍在檢查或準備中。",
+      "revisionChanged": "你檢查時，這份草稿有變更。已恢復最新版本。",
+      "selectionAlreadyApplied": "選取的這組變更已套用。",
+      "sessionNotFound": "此課程編寫工作階段已無法使用。",
+      "targetAlreadyExists": "提議的課程項目已存在。",
+      "targetOutsideCourse": "選取的目標不屬於這門課程。",
+      "sourceUploadFailed": "無法上傳資料來源。請檢查檔案類型和大小後再試。",
+      "sourceReplacementNotReady": "請等替代檔案處理完成。",
+      "sourceRefreshSelectionChanged": "資料來源的選取項目已變更。請檢查目前的來源後再試。",
+      "mediaOutsideCourse": "這門課程無權使用此圖片或嵌入內容。請上傳檔案或要求產生圖片，再重新產生這項變更。",
+      "previewBuildFailed": "發生未預期的錯誤，無法開啟預覽。已儲存的變更仍在，請再試一次或聯絡支援人員。",
+      "previewUnavailable": "預覽缺少必要變更或順序不一致。請重新整理此工作階段，納入必要變更後再試。",
+      "applicationInProgress": "目前正在套用另一組變更。如果排入佇列失敗，請重新選取原本的提案以繼續。",
+      "receiptSynchronizationPending": "正在將先前的變更儲存到 AI 工作區。請稍後重新套用相同的項目。",
+      "appliedRefreshPending": "已套用變更。如果還沒看到變更，請重新整理課程。",
+      "deepResearchPreferenceNotSaved": "此要求已啟用深入研究，但未能將這項偏好儲存供後續訊息使用。",
+      "webSearchPreferenceNotSaved": "此要求已允許網頁搜尋，但未能將這項偏好儲存供後續訊息使用。",
       "unsupportedLanguage": "AI 課程編寫服務不支援所選的課程語言。"
     },
     "review": {
+      "generatedImage": "產生的圖片",
+      "openImageFile": "開啟圖片檔",
+      "mediaPreviewBlocked": "選取的課程和已核准的素材皆未包含這項媒體。",
+      "imagePreviewUnavailable": "目前無法預覽圖片。",
+      "imagePreviewFailed": "部分圖片預覽無法載入。",
+      "retryImagePreviews": "重新載入預覽",
+      "questions": "{{count}} 道題目",
+      "passScore": "及格分數 {{score}}%",
+      "attempts": "{{count}} 次作答機會",
+      "unlimitedAttempts": "不限作答次數",
+      "questionNumber": "第 {{number}} 題",
       "question": "題目",
       "mentor": "導師",
+      "mode": "模式",
+      "task": "任務",
+      "configuredScenario": "已設定的情境",
+      "assessment": "評量",
+      "criteria": "{{count}} 項標準",
+      "needsJudgeConfiguration": "需要設定評分規則",
       "mentorModes": {
         "teacher": "教師",
         "roleplay": "角色扮演"
       },
+      "impacts": {
+        "lessonSequence": "學員可能需要調整完成單元的順序。",
+        "videoCompletion": "含影片的單元可能必須觀看至少 90% 才會算完成。",
+        "certificateValidity": "新證書會採用提議的效期。既有證書僅在明確選擇時才會變更。",
+        "existingCertificates": "效期變更可能影響既有的有效證書和課程進度。"
+      },
+      "selectProposal": "選取 {{title}}",
+      "structuredChangesReady": "有 {{count}} 項結構化變更可供檢查。",
       "decision": {
         "accepted": "已接受",
         "applied": "已套用",
@@ -5232,58 +7090,286 @@
         "pending": "等待中"
       },
       "sources": "{{count}} 個來源",
+      "changes": "{{count}} 項變更",
+      "editedDraft": "已編輯的草稿",
+      "preservedEdits": "保留了 {{count}} 項編寫者的修改",
+      "acceptEducationalConcerns": "確認教學方面的疑慮",
+      "educationalConcernsBody": "我已檢查以上疑慮，仍要核准這份草稿。",
+      "proposedOutlineApproval": "建議大綱・需要核准",
+      "editProposedTitle": "編輯建議的名稱",
+      "editProposedContent": "編輯建議的單元內容",
+      "saveAsNewDraft": "另存為新草稿",
+      "operationTypes": {
+        "lessonCreate": "建立單元",
+        "lessonUpdate": "更新單元",
+        "lessonDelete": "刪除單元",
+        "lessonReorder": "調整單元順序",
+        "chapterCreate": "建立章節",
+        "chapterUpdate": "更新章節",
+        "chapterDelete": "刪除章節",
+        "chapterReorder": "調整章節順序",
+        "metadataUpdate": "更新課程詳細資料",
+        "settingsUpdate": "更新課程設定",
+        "blockReplace": "替換單元內容"
+      },
+      "unknownChange": "課程變更",
+      "visualAssets": "圖像素材",
+      "visualAssetsDescription": "套用前請逐一檢查所要求的圖像。選用圖片可指定略過，必要素材則需核准或調整範圍。",
       "selected": "已選取 {{count}} 項",
       "ready": "已就緒",
+      "omitted": "已略過",
       "waiting": "等待中",
+      "purpose": "用途：{{value}}",
+      "unknownPurpose": "未指定",
       "purposes": {
         "thumbnail": "縮圖",
-        "lesson": "單元"
+        "lesson": "單元",
+        "diagram": "圖表",
+        "avatar": "頭像",
+        "signature": "簽名"
       },
+      "license": "授權：{{name}}（{{status}}）",
       "licenseStatus": {
+        "identified": "已辨識",
         "unknown": "未知"
       },
+      "omitOptionalAsset": "略過選用素材 {{title}}",
+      "omit": "略過",
+      "requiredAssetNotReady": "必要素材尚未準備好。請在活動面板核准或重試，或調整提案範圍。",
+      "incompletePreview": "此版本缺少部分必要變更。你可以檢查目前的內容，處理相依項目後才能套用。受影響的變更和缺少的相依項目如下：",
+      "optionalAssetOmitHint": "選擇「略過」即可套用文字，略過這張選用的圖像。",
+      "savingPreviousChanges": "正在將先前的變更儲存至 AI 工作區",
+      "safeApplyRetry": "課程更新已安全儲存。請稍候，再重試相同的套用要求。",
+      "retryApply": "重新套用",
+      "acknowledgeAssessmentImpact": "確認對既有測驗作答紀錄的影響",
+      "assessmentImpactTitle": "既有的測驗作答紀錄與分數會受到影響",
+      "assessmentImpactBody": "這項更新的影響與手動修改測驗相同。我已檢查對學員的影響。",
+      "acceptedDraftsSelected": "已選取 {{count}} 份已接受的草稿",
+      "missingDependencies": "這組變更缺少 {{count}} 項必要變更。",
+      "validatedAtomic": "選取的變更將整批驗證，驗證通過後才會一起套用。",
+      "applySelected": "套用選取的變更",
       "applyState": {
+        "preparing": "準備中",
+        "synchronizing": "正在儲存先前的變更",
+        "applying": "正在套用",
         "applied": "已套用",
         "conflict": "需要更新",
         "failed": "失敗"
       },
+      "accept": "接受",
+      "applyProposal": "套用",
+      "reject": "拒絕",
+      "regenerate": "重新產生",
+      "courseChangesReady": "課程變更已準備好",
+      "outlineReady": "大綱已備妥，可開始檢查",
       "reviewChanges": "檢查變更",
       "reviewOutline": "檢查大綱",
+      "items": "{{count}} 個項目",
+      "groupReviewDescription": "檢查變更並在課程大綱中預覽，再套用至課程。",
+      "previewChanges": "預覽變更",
+      "applyAll": "全部套用",
+      "rejectAll": "全部拒絕",
+      "itemsNeedIndividualReview": "有 {{count}} 個項目需要逐一確認品質問題後才能納入。",
+      "applyGroupHint": "選取的 {{count}} 項變更將一併準備和套用。",
       "selectGroupForApply": "選擇群組",
+      "clearGroupSelection": "清除選取項目",
+      "reviewItems": "檢查 {{count}} 個項目",
+      "refreshItem": "更新提案",
+      "askForChanges": "要求修改",
+      "changeFeedbackLabel": "修改要求",
+      "changeFeedbackPlaceholder": "這份提案應調整哪些內容？",
+      "feedbackCount": "{{count}}／2000",
       "cancelFeedback": "取消",
       "sendFeedback": "傳送",
-      "addFeedbackButtonLabel": "新增"
+      "stageFeedback": "加入待送出的回饋",
+      "submitFeedbackBatch": "送出回饋（{{count}}）",
+      "removeStagedFeedback": "移除「{{title}}」待送出的回饋",
+      "stagedFeedbackHeading": "已加入待送出的回饋，尚未送出",
+      "addFeedbackButtonLabel": "新增",
+      "requiredForSelection": "選取的變更需要此項目",
+      "warningSummary": "警告（{{count}}）",
+      "targetFallback": "目標 {{id}}",
+      "targetChapter": "第 {{number}} 章：{{title}}",
+      "targetLesson": "單元 {{chapter}}.{{lesson}}：{{title}}",
+      "targetBlock": "{{lesson}}・第 {{number}} 個區塊",
+      "decisionSummary": {
+        "accepted": "已接受套用。套用成功後才會更新課程。",
+        "rejected": "已拒絕，這份提案將略過。",
+        "applying": "已接受，正在套用。",
+        "applied": "已套用至課程。",
+        "applicationFailed": "已接受，但課程更新失敗。請檢查課程最新狀態後再試。",
+        "applicationConflict": "已接受，但套用前課程已變更。請檢查最新狀態。"
+      }
     },
     "editors": {
       "scenario": "情境",
       "courseDescription": "課程說明",
+      "editCourseDescription": "編輯建議的課程說明",
+      "learningOutcomes": "學習成果",
+      "addOutcome": "新增學習成果",
+      "learningOutcome": "第 {{number}} 項學習成果",
       "removeLearningOutcome": "移除學習成果",
+      "preparedThumbnailRetained": "已保留備妥的縮圖",
+      "remove": "移除",
+      "requireLessonsInSequence": "要求依序完成單元",
+      "showQuizFeedback": "顯示測驗回饋",
+      "requireVideoCompletion": "要求完成影片觀看",
+      "applyValidityToExistingCertificates": "將效期套用至既有證書",
       "certificateFontColor": "證書文字顏色",
       "certificateValidity": "證書效期",
+      "noExpiration": "永不過期",
+      "validForPeriod": "在指定期間內有效",
+      "fixedExpirationDate": "固定到期日",
+      "preparedCertificateSignatureRetained": "已保留備妥的證書簽名",
+      "photoSingleChoice": "圖片題・單選",
+      "photoMultipleChoice": "圖片題・複選",
       "lessonTitle": "單元名稱",
+      "lessonDescription": "單元說明",
+      "quizLessonDescription": "測驗單元說明",
+      "passScore": "及格分數（%）",
+      "attemptLimit": "作答次數上限",
+      "cooldownHours": "再次作答等待時間（小時）",
+      "addCanonicalQuestion": "新增標準題目",
       "addQuestion": "新增題目",
+      "questionNumber": "第 {{number}} 題",
+      "moveQuestionUp": "上移題目",
+      "moveQuestionDown": "下移題目",
+      "removeQuestion": "移除題目",
       "title": "標題",
+      "points": "分數",
+      "grading": "評分",
+      "automatic": "自動",
+      "manual": "手動",
+      "participation": "參與",
+      "questionPrompt": "題目",
+      "questionPromptAria": "第 {{number}} 題的題目",
+      "explanationOrReviewerContext": "解說或供評閱者參考的資訊",
+      "questionDescriptionAria": "第 {{number}} 題的說明",
+      "preparedQuestionImageRetained": "此草稿已保留準備好的題目圖片。",
+      "answerOptions": "答案選項",
       "addOption": "新增選項",
+      "optionCorrect": "第 {{number}} 個選項是正確答案",
+      "option": "選項 {{number}}",
+      "moveOptionUp": "上移選項",
+      "moveOptionDown": "下移選項",
+      "removeOption": "移除選項",
+      "trueFalseStatements": "是非題敘述",
+      "addStatement": "新增敘述",
       "true": "是",
-      "false": "否"
+      "false": "否",
+      "removeStatement": "移除敘述",
+      "scaleValue": "量表分值",
+      "label": "標籤",
+      "minimumCharacters": "最少字元數",
+      "maximumCharacters": "最多字元數",
+      "reviewerGuidance": "評閱指引",
+      "blankAnswerSets": "填空答案組合",
+      "addBlank": "新增空格",
+      "normalizedMatch": "正規化後比對",
+      "exactMatch": "完全相符",
+      "answerSet": "答案組合",
+      "removeBlank": "移除空格",
+      "preferredAnswer": "首選答案",
+      "acceptedAnswers": "可接受的答案",
+      "removeAnswerSet": "移除答案組合",
+      "dragOptions": "拖曳式選項",
+      "unassigned": "未指派",
+      "blankNumber": "空格 {{number}}",
+      "removeDragOption": "移除拖曳式選項",
+      "mentorName": "導師名稱",
+      "learnerFacingDescription": "給學員看的說明",
+      "aiMentorDescription": "AI 導師說明",
+      "voiceMode": "語音模式",
+      "voicePreset": "語音預設",
+      "customVoiceReference": "自訂語音參考",
+      "approvedSources": "{{count}} 個已核准的來源",
+      "preparedResources": "{{count}} 個已備妥的資源",
+      "removePreparedAvatar": "移除備妥的頭像",
+      "noGeneratedVoice": "沒有產生語音"
     },
     "outline": {
-      "lessonTitlePlaceholder": "單元名稱"
+      "chapterTitle": "第 {{number}} 章的名稱",
+      "chapterTitlePlaceholder": "章節名稱",
+      "moveChapterUp": "上移章節",
+      "moveChapterDown": "下移章節",
+      "removeChapter": "移除章節",
+      "lessonTitle": "第 {{number}} 個單元的名稱",
+      "lessonTitlePlaceholder": "單元名稱",
+      "lessonType": "單元類型",
+      "removeLesson": "移除單元"
     }
   },
   "phishing": {
+    "title": "網路釣魚演練",
+    "description": "執行受控演練，並在有風險的操作後指派學習內容。",
+    "newCampaign": "新增演練活動",
+    "details": "演練活動詳細資料",
+    "detailsDescription": "為演練活動命名，選擇模擬郵件，並指定在出現風險操作後要指派的課程。",
+    "sending": "寄送",
+    "sendingDescription": "立即寄出，或在指定的時間內隨機寄送。",
+    "audience": "演練對象",
     "loading": "載入中…",
     "retry": "再試一次",
+    "unavailable": "此組織尚未啟用網路釣魚演練。請聯絡你的管理員。",
+    "serviceError": "演練服務目前無法使用。請再試一次。",
+    "empty": "目前沒有演練活動。",
+    "report": "演練活動報表",
+    "back": "返回演練活動清單",
+    "name": "演練活動名稱",
     "scenario": "情境",
+    "choose": "選擇一個選項",
+    "course": "後續學習課程",
+    "courseHelp": "任何點擊連結或送出資料的人都會自動獲派此課程。僅列出已發布的免費課程。",
     "people": "人員",
     "groups": "群組",
+    "noOptions": "目前沒有符合條件的選項。",
+    "selectionHelp": "搜尋並選取人員或群組。重複的收件者只會收到一封郵件。",
+    "removeSelection": "移除 {{label}}",
+    "schedule": "在指定時段內隨機寄送",
     "start": "開始",
+    "end": "結束",
+    "startTooltip": "以你所在的時區顯示演練郵件最早可寄送的時間。",
+    "endTooltip": "以你所在的時區顯示演練郵件最晚可寄送的時間。寄送時段最長為 30 天。",
+    "review": "檢查演練活動",
+    "reviewDescription": "寄出郵件前請檢查詳細資料。",
+    "audienceCount_one": "{{count}} 位收件者",
+    "audienceCount_other": "{{count}} 位收件者",
+    "audienceRecheck": "重複的群組成員只會計算一次。啟動時會再次確認成員資格。",
+    "authorization": "啟動代表你確認組織已授權這項演練。啟動後無法變更演練對象或課程。",
+    "launch": "啟動演練活動",
     "edit": "編輯",
+    "invalidRecipients": "請至少選擇一位符合條件的人員或一個群組。",
+    "invalidCampaign": "請檢查活動名稱及寄送時段（最長 30 天）。",
+    "invalidCourse": "請選擇已發布的免費課程。",
+    "createSuccess": "已建立演練活動。",
+    "cancelSuccess": "已取消待寄送的郵件。",
     "refresh": "重新整理",
+    "cancel": "取消待寄送的郵件",
+    "cancelConfirm": "已開始寄送的郵件仍可能送達。要取消其他待寄送的郵件嗎？",
+    "educationalOnly": "本報表僅供內部教育使用。請以結果協助學習，避免以此自動作出人事決定。",
+    "noResults": "未記錄到有風險的操作。",
     "pending": "等待中",
+    "notFound": "找不到演練活動。",
+    "conflict": "此要求已用於其他演練活動。",
+    "metrics": {
+      "recipients": "收件者",
+      "sent": "已寄送",
+      "clicked": "已點擊",
+      "submitted": "已送出",
+      "riskRate": "有風險"
+    },
     "columns": {
+      "person": "人員",
+      "sent": "已寄送",
+      "clicked": "已點擊",
+      "submitted": "已送出",
+      "courseStatus": "課程狀態",
+      "name": "演練活動",
       "status": "狀態",
-      "group": "群組"
+      "sendWindow": "寄送時段",
+      "group": "群組",
+      "atRisk": "有風險",
+      "riskRate": "風險比率"
     },
     "status": {
       "scheduled": "已排程",
@@ -5296,68 +7382,243 @@
       "in_progress": "進行中",
       "completed": "已完成"
     },
+    "PHISHING_API_KEY": "網路釣魚演練 API 金鑰",
+    "PHISHING_BASE_URL": "網路釣魚演練基礎網址",
+    "PHISHING_WEBHOOK_SECRET": "網路釣魚演練 Webhook 密鑰",
+    "searchPeople": "依姓名或電子郵件搜尋",
     "filters": {
+      "all": "所有人員",
+      "atRisk": "只顯示有風險者",
       "allGroups": "所有群組"
+    },
+    "noMatches": "沒有符合篩選條件的人員。",
+    "sortBy": "依 {{column}} 排序",
+    "outcomes": {
+      "title": "結果",
+      "submitted": "已送出資料",
+      "clickedOnly": "僅點擊連結",
+      "noAction": "未採取操作"
+    },
+    "recentActivity": "最近活動",
+    "activityEmpty": "目前沒有點擊或送出紀錄。",
+    "activity": {
+      "clicked": "已點擊連結",
+      "submitted": "已送出資料"
     }
   },
   "reports": {
+    "errors": {
+      "invalidQuery": "報表條件無效。",
+      "invalidConfigurationQuery": "已儲存的報表設定無效。",
+      "accessDenied": "你沒有查看這些報表的權限。",
+      "scopeDenied": "你無權存取選取的報表範圍。",
+      "groupOutsideScope": "選取的群組超出你的報表權限範圍。",
+      "courseOutsideScope": "選取的課程超出你的報表權限範圍。",
+      "pathOutsideScope": "選取的學習路徑超出你的報表權限範圍。",
+      "learnerOutsideScope": "選取的學員超出你的報表權限範圍。",
+      "subjectOutsideScope": "選取的報表對象超出你的報表權限範圍。",
+      "invalidTimezone": "請為這份報表選擇有效的時區。",
+      "unsupportedOperator": "此條件不支援選取的運算子。",
+      "unexpectedValue": "此條件無須輸入值。",
+      "requiredValue": "請輸入這個條件的值。",
+      "invalidRange": "請為此條件輸入有效的範圍。",
+      "expectedList": "請為此條件選擇一或多個值。",
+      "expectedSingleValue": "請為此條件選擇一個值。",
+      "invalidIdentifier": "選取的值無效，請重新選擇。",
+      "invalidDate": "請輸入有效的日期。",
+      "invalidStatus": "請選擇有效的完成狀態。",
+      "invalidCertificateStatus": "請選擇有效的證書狀態。",
+      "numberOutOfRange": "請輸入範圍內的數字。",
+      "reversedRange": "範圍終點必須在起點之後。",
+      "unexpectedSubject": "此報表檢視無須指定對象。",
+      "subjectRequired": "請選擇此報表檢視的對象。",
+      "tooManyConditions": "每份報表最多可設定 30 個條件。",
+      "configurationNotFound": "找不到這份已儲存的報表設定。",
+      "configurationSharedManagementForbidden": "你沒有管理共享報表設定的權限。",
+      "configurationNameRequired": "請輸入報表設定名稱。",
+      "exportStorageUnavailable": "目前無法匯出報表。",
+      "exportNotFound": "找不到這份報表匯出檔。",
+      "exportUnavailable": "這份報表匯出檔尚未準備好。",
+      "exportExpired": "這份報表匯出檔已過期。請重新匯出。",
+      "exportAccessChanged": "你的報表存取權已變更。請重新匯出。",
+      "exportActorUnavailable": "要求匯出的帳號已無法使用。",
+      "exportQueueUnavailable": "無法將報表匯出排入佇列。請稍後再試。",
+      "exportGenerationFailed": "無法產生報表匯出檔。請再試一次。",
+      "exportScopeInvalid": "報表匯出的範圍已失效。請檢查報表後再試。"
+    },
+    "views": {
+      "title": "報表檢視",
+      "organisation": "組織總覽",
+      "developmentPaths": "學習路徑",
+      "course": "課程成效",
+      "learner": "學員進度"
+    },
     "subject": {
       "course": "課程",
       "path": "學習路徑",
-      "learner": "學員"
+      "learner": "學員",
+      "chooseCourse": "選擇課程",
+      "choosePath": "選擇學習路徑",
+      "chooseLearner": "選擇學員"
     },
     "scope": {
       "groupLabel": "群組",
-      "allGroups": "所有群組"
+      "boundaryNote": "顯示與匯出的結果皆依你的報表權限和目前的篩選條件而定。",
+      "allGroups": "所有群組",
+      "groupsCount": "{{count}} 個群組"
     },
     "filters": {
+      "title": "條件",
+      "description": "已使用 {{count}}／{{max}} 個條件",
+      "field": "欄位",
+      "operator": "運算子",
       "value": "數值",
+      "from": "起點",
+      "to": "終點",
+      "noValue": "無須填值",
+      "selectValue": "選擇值",
+      "matching": "條件比對",
+      "nestedGroup": "巢狀條件群組",
+      "addCondition": "新增條件",
+      "addGroup": "新增巢狀群組",
+      "removeCondition": "移除條件",
+      "removeGroup": "移除條件群組",
+      "resetAll": "重設所有篩選條件",
+      "apply": "套用",
+      "discardChanges": "捨棄未套用的變更",
+      "incompatible": "有 {{count}} 個條件不適用於這份報表。請先調整或移除這些條件，再套用。",
+      "adaptedNotice": "有 {{count}} 個條件需要調整，才能用於這份報表。",
       "toggle": "篩選條件",
+      "emptyHint": "目前沒有條件。新增條件可縮小報表涵蓋的學員及學習內容範圍。",
       "selectedValues": "已選取 {{count}} 項",
-      "selectDate": "選擇日期"
+      "selectDate": "選擇日期",
+      "matchPrefix": "符合",
+      "matchSuffix": "個條件",
+      "join": {
+        "and": "全部",
+        "or": "任一"
+      }
     },
     "fields": {
       "groupId": "群組",
+      "learner": "學員姓名或電子郵件",
       "courseId": "課程",
       "pathId": "學習路徑",
+      "status": "完成狀態",
+      "progress": "進度（%）",
+      "enrolledAt": "報名日期",
+      "completedAt": "完成日期",
       "score": "測驗平均分數",
+      "attempts": "測驗總作答次數",
       "certificate": "證書",
       "lastActivity": "最近活動"
+    },
+    "operators": {
+      "eq": "等於",
+      "neq": "不等於",
+      "in": "等於其中一項",
+      "contains": "包含",
+      "gte": "至少",
+      "lte": "至多",
+      "between": "介於",
+      "isEmpty": "沒有值",
+      "isNotEmpty": "有值"
     },
     "values": {
       "notStarted": "尚未開始",
       "inProgress": "進行中",
       "completed": "已完成",
+      "issued": "已核發",
+      "available": "可用",
+      "unavailable": "無法使用",
       "active": "已啟用",
       "expired": "已到期",
       "revoked": "已撤銷",
       "notEarned": "尚未取得"
     },
     "saved": {
+      "title": "已儲存的設定",
+      "empty": "目前沒有已儲存的設定。",
       "saveConfiguration": "儲存設定",
+      "name": "設定名稱",
       "visibility": "可見範圍",
+      "personal": "個人",
+      "shared": "與組織共享",
       "save": "儲存",
-      "toastCreated": "已儲存設定。"
+      "update": "更新設定",
+      "delete": "刪除 {{name}}",
+      "inaccessibleSubject": "對象已無法使用，請改選其他對象",
+      "toastCreated": "已儲存設定。",
+      "toastUpdated": "已更新設定。",
+      "toastDeleted": "已刪除設定。",
+      "toastError": "無法儲存設定。",
+      "inaccessibleConfiguration": "此設定使用了你已無權存取的報表對象或群組。請先變更對象或群組篩選條件，再套用。",
+      "unavailable": "無法使用",
+      "dialogDescription": "儲存這份報表和篩選條件，方便日後重新開啟。"
     },
     "results": {
-      "retry": "再試一次"
+      "activeConditions": "{{count}} 個條件・{{groups}} 個群組",
+      "tableTitle": "符合條件的學習紀錄",
+      "recordCount": "{{count}} 筆紀錄",
+      "generatedAt": "更新於 {{date}}",
+      "page": "第 {{page}}／{{pages}} 頁",
+      "emptyTitle": "沒有符合條件的學習紀錄",
+      "emptyDescription": "請調整篩選條件後再套用。",
+      "errorTitle": "無法載入報表",
+      "errorDescription": "請再試一次。先前套用的設定仍可使用。",
+      "retry": "再試一次",
+      "chooseSubject": "請選擇報表對象以查看結果。",
+      "noBreakdown": "這個分類沒有結果。",
+      "invalidConfiguration": "網址中的報表設定無效。請重設所有篩選條件後重新開始。"
     },
     "metrics": {
+      "title": "指標摘要",
       "learners": "學員",
+      "people": "符合目前的篩選條件",
+      "completionRate": "課程完成率",
+      "ofMatchingEnrollments": "已完成／符合條件的報名數",
+      "activeLearners": "近 30 天活躍學員",
+      "last30Days": "近 30 天內有學習活動",
       "averageProgress": "平均進度",
+      "matchingLearning": "計入符合條件的學習紀錄",
       "averageScore": "測驗平均分數",
+      "quizScores": "只計入有評分的報名紀錄",
+      "certificates": "已核發的證書",
+      "issued": "課程及學習路徑證書",
+      "pathsCompleted": "已完成的學習路徑",
+      "allActivePaths": "計入啟用中的學習路徑",
       "activeCertificates": "有效的證書",
-      "platformCourses": "課程"
+      "activeCertificateContext": "目前有效的證書",
+      "outcomesTitle": "學習成果",
+      "platformCourses": "課程",
+      "platformCoursesContext": "計入全平台課程，草稿與封存課程除外"
     },
     "breakdowns": {
+      "learnersAndEnrollments": "{{learners}} 位學員・{{enrollments}} 筆報名",
       "title": "完課率",
+      "subtitle": "已完成的報名占符合條件報名數的比例",
+      "showingTop": "依學員人數顯示前 {{shown}} 筆，共 {{count}} 筆",
+      "chartLabel": "依{{breakdown}}統計完成率",
       "tabs": {
         "courses": "課程",
-        "groups": "群組"
+        "groups": "群組",
+        "paths": "學習路徑"
       }
     },
     "exports": {
+      "spreadsheet": "試算表",
+      "pdf": "PDF 報表",
+      "processing": "正在準備完整報表…",
+      "ready": "{{format}} 報表已準備好。",
+      "failed": "無法產生匯出檔。",
       "download": "下載",
+      "status": "匯出狀態",
+      "exportSpreadsheet": "匯出試算表",
+      "exportPdf": "匯出 PDF",
+      "moreOptions": "更多匯出選項",
+      "processingDescription": "大型報表可能需要一些時間。準備完成後會自動開始下載。",
+      "readyDescription": "已開始下載。如果沒有收到檔案，可以再下載一次。",
+      "failedDescription": "請稍後再試著匯出。",
       "dismiss": "關閉"
     },
     "table": {
@@ -5367,282 +7628,1456 @@
       "status": "狀態",
       "progress": "進度",
       "averageQuizScore": "測驗平均分數",
-      "lastActivity": "最近活動"
+      "attempts": "測驗總作答次數",
+      "lastActivity": "最近活動",
+      "pathCourseStatus": "學習路徑課程狀態"
+    },
+    "help": {
+      "title": "關於這份報表",
+      "scope": "選取的群組會限制納入的學員。對符合條件的學員，也會計入他們個人及其他群組的學習紀錄。",
+      "metrics": "所有指標、表格列及匯出結果都使用相同的條件。無法計算的比率和平均值會顯示為「—」。",
+      "timezone": "日期使用 {{timezone}} 時區。"
     },
     "title": "報表",
+    "description": "查看組織整體的學習進度，包含學習路徑、課程和學員。",
     "picker": {
-      "search": "搜尋"
+      "search": "搜尋",
+      "empty": "找不到符合的結果"
     }
   },
   "automations": {
+    "success": {
+      "created": "已建立自動化流程。",
+      "createdFromTemplate": "已套用範本建立自動化流程。",
+      "draftSaved": "已儲存草稿。",
+      "applied": "已套用自動化流程變更。",
+      "activated": "已啟用自動化流程。",
+      "deactivated": "已停用自動化流程。",
+      "duplicated": "已複製自動化流程。",
+      "archived": "已封存自動化流程。",
+      "deleted": "已刪除自動化流程。",
+      "simulationCompleted": "模擬已完成。"
+    },
+    "alsoUsedBy_one": "另有 {{count}} 個自動化流程使用",
+    "alsoUsedBy_other": "另有 {{count}} 個自動化流程使用",
+    "recipientPolicy": "由產生事件的功能選擇符合資格的收件者。帳號操作和站內通知各自獨立處理。",
+    "adminRecipientPolicy": "由產生事件的功能選擇符合資格的管理員，並依個人通知設定寄送。",
+    "moveUp": "上移步驟",
+    "moveDown": "下移步驟",
+    "title": "自動化流程",
+    "description": "建立可依通知事件寄送電子郵件的流程。",
+    "create": "建立自動化流程",
+    "search": "搜尋自動化流程",
     "status": "狀態",
     "allStatuses": "所有狀態",
+    "duplicate": "複製",
+    "unapplied": "尚未套用的變更",
+    "empty": "找不到自動化流程。",
     "loading": "載入中…",
+    "requestFailed": "無法完成這項要求。",
     "retry": "重試",
+    "logs": "自動化紀錄",
     "close": "關閉",
     "attempts": "作答次數",
+    "name": "自動化流程名稱",
+    "nameRequired": "請輸入自動化流程名稱。",
+    "save": "儲存草稿",
     "apply": "套用變更",
+    "simulate": "模擬",
+    "enable": "啟用",
+    "disable": "停用",
     "archive": "封存",
+    "sameEvent": "還有其他啟用中的自動化流程會回應這個事件",
+    "trigger": "觸發事件",
     "sendEmail": "寄送電子郵件",
+    "selectEvent": "選擇事件",
+    "selectTemplate": "選擇已發布的範本",
+    "addStep": "新增步驟",
+    "configuration": "步驟設定",
+    "descriptionLabel": "內部說明",
+    "staticValue": "固定值",
+    "deleteStep": "刪除步驟",
+    "zoomIn": "放大",
+    "zoomOut": "縮小",
+    "resetView": "重設檢視",
+    "fitView": "調整以顯示完整流程",
+    "simulation": "模擬",
+    "sampleOnly": "僅使用範例資料。模擬不會寄出郵件。",
     "statuses": {
       "draft": "草稿",
       "enabled": "已啟用",
+      "disabled": "未啟用",
       "archived": "已封存"
     },
     "executionStatuses": {
       "pending": "等待中",
       "processing": "處理中",
+      "succeeded": "成功",
+      "warnings": "警告",
       "failed": "失敗",
       "cancelled": "已取消",
+      "retrying": "正在重試",
       "skipped": "已略過"
+    },
+    "errors": {
+      "notFound": "找不到自動化流程。",
+      "logNotFound": "找不到這筆自動化執行紀錄。",
+      "archived": "請先還原這個自動化流程，再進行變更。",
+      "invalidWorkflow": "請檢查自動化流程的步驟及連線。",
+      "notReady": "請先完成自動化流程設定，再套用變更。"
     }
   },
   "automationView": {
+    "title": "自動化流程",
+    "description": "選擇郵件的寄送時機、範本及內容。",
+    "createAutomation": "建立自動化流程",
+    "openLogs": "開啟紀錄",
     "filters": {
+      "searchPlaceholder": "依名稱或說明搜尋…",
       "all": "全部",
       "enabled": "已啟用",
+      "disabled": "未啟用",
       "drafts": "草稿",
       "archived": "已封存"
     },
     "status": {
       "enabled": "已啟用",
+      "disabled": "未啟用",
       "draft": "草稿",
       "archived": "已封存"
     },
     "table": {
+      "name": "自動化流程名稱",
       "status": "狀態",
+      "trigger": "觸發條件",
       "actions": "操作",
+      "updatedAt": "已更新",
       "menu": "選單",
-      "manage": "管理"
+      "manage": "管理",
+      "empty": "尚未設定自動化流程。點選「建立自動化流程」新增第一個流程。",
+      "emptyFiltered": "沒有自動化流程符合目前的篩選條件。請調整搜尋或狀態篩選。",
+      "emailCount_one": "{{count}} 封電子郵件",
+      "emailCount_other": "{{count}} 封電子郵件",
+      "runSuccess": "已順利完成",
+      "runFailed": "發生錯誤"
     },
     "drawer": {
+      "title": "自動化流程詳細資料",
+      "description": "編輯選取的自動化流程設定。",
+      "nameLabel": "自動化流程名稱",
       "descriptionLabel": "說明",
       "statusLabel": "狀態",
       "statusDraft": "草稿",
       "statusEnabled": "已啟用",
+      "statusDisabled": "未啟用",
       "statusArchived": "已封存",
+      "flowManagement": "流程管理",
+      "openBuilder": "開啟流程編輯器",
+      "pause": "停用",
+      "activate": "啟用",
+      "simulationRequiredTooltip": "自動化流程須先通過模擬",
       "archive": "封存",
       "save": "儲存變更",
       "cancel": "取消",
       "delete": "刪除"
     },
     "deleteDialog": {
+      "title": "要刪除自動化流程嗎？",
+      "description": "確定要刪除此流程嗎？此操作無法復原。待寄送郵件會取消，執行紀錄會保留。",
       "confirm": "刪除",
       "cancel": "取消"
     },
+    "actionMenu": {
+      "openMenu": "開啟選單",
+      "settingsAndEdit": "設定與編輯",
+      "disable": "停用",
+      "enable": "啟用",
+      "delete": "刪除自動化流程"
+    },
+    "newAutomation": {
+      "name": "新自動化流程（草稿）",
+      "description": "設定自動化流程的目的及說明，再前往流程編輯器。",
+      "triggerPlaceholder": "尚待設定…"
+    },
+    "toasts": {
+      "created": "已建立自動化流程。",
+      "createError": "無法建立自動化流程。",
+      "updated": "已儲存自動化流程。",
+      "updateError": "無法儲存自動化流程。",
+      "deleted": "已刪除自動化流程。",
+      "deleteError": "無法刪除自動化流程。"
+    },
     "seedDefaults": {
+      "button": "產生預設流程",
       "dialog": {
+        "title": "要產生預設自動化流程嗎？",
+        "description": "系統會使用預設電子郵件範本建立標準流程，例如使用者邀請、歡迎郵件和密碼提醒。既有流程會保留。",
+        "warning": "新流程建立後會立即啟用。請確認電子郵件範本已正確設定。",
+        "confirm": "產生",
         "cancel": "取消"
+      },
+      "toasts": {
+        "success": "已產生 {{created}} 個自動化流程（略過 {{skipped}} 個既有流程）。",
+        "error": "無法產生預設自動化流程。"
       }
     }
   },
   "automationBuilder": {
     "recipients": {
-      "everyone": "所有人"
+      "title": "收件者",
+      "event": "與事件相關的使用者",
+      "user": "選取的使用者",
+      "group": "選取群組的成員",
+      "role": "具有選取角色的使用者",
+      "everyone": "所有人",
+      "selectUser": "選擇使用者",
+      "selectGroup": "選擇群組",
+      "selectRole": "選擇角色",
+      "selectTrigger": "選擇觸發條件以查看此事件的收件者。",
+      "languageHint": "每封郵件會使用收件者偏好的語言。",
+      "everyoneHint": "寄給組織中目前的所有使用者。",
+      "loading": "正在載入收件者…",
+      "loadError": "無法載入收件者。請再試一次。",
+      "unavailable": "這個收件者已無法選取，請改選其他收件者。",
+      "accountLinkRestriction": "帳號存取連結只能寄給與事件相關的使用者。若要選擇其他收件者，請使用不含這類連結的範本。",
+      "eventDescriptions": {
+        "welcome": "帳號新建立的使用者。",
+        "password_recovery": "要求重設密碼的使用者。",
+        "password_reminder": "尚未設定密碼的使用者。",
+        "user_invite": "受到邀請的使用者。",
+        "user_first_login": "首次登入的使用者。",
+        "user_assigned_to_group": "剛加入所選群組的使用者，其他群組成員不會收到。",
+        "user_assigned_to_course": "已指派這門課程的學員。",
+        "user_short_inactivity": "短期內沒有參與這門課程的學員。",
+        "user_long_inactivity": "長期沒有參與這門課程的學員。",
+        "user_finished_chapter": "完成這個章節的學員。",
+        "user_finished_course": "完成這門課程的學員。",
+        "certificate_expiration_warning": "證書即將到期的使用者。",
+        "certificate_expired": "證書已到期的使用者。",
+        "admin_new_user": "已開啟新使用者通知的管理員。",
+        "admin_finished_course": "已開啟課程完成通知的管理員。",
+        "admin_overdue_courses": "能管理課程報名，且已開啟課程逾期通知的使用者。",
+        "course_due_date_reminder": "課程期限即將到期的學員。",
+        "magic_link": "要求登入連結的使用者。",
+        "course_chat_mention": "課程討論訊息中提及的使用者。",
+        "announcement": "公告的發布對象。",
+        "live_training_started": "已報名與這場已開始直播培訓相關課程的學員。",
+        "live_training_reminder": "已報名與這場即將開始直播培訓相關課程的學員。",
+        "live_training_ended": "已報名與這場已結束直播培訓相關課程的學員。"
+      }
     },
     "mapping": {
+      "title": "電子郵件欄位",
+      "description": "用事件資料（例如使用者姓名）自訂郵件，或輸入你自己的文字。",
       "required": "必填",
-      "optional": "選填"
+      "optional": "選填",
+      "chooseValue": "選擇要代入的值…",
+      "fromTrigger": "取自觸發事件",
+      "customValue": "自行輸入的值",
+      "fixedValue": "使用固定值",
+      "unavailable": "已無法使用這個值。請選擇其他來源。",
+      "triggerHelp": "從啟動自動化流程的事件自動帶入。",
+      "example": "範例",
+      "fixedHelp": "此操作每次寄出電子郵件時都會使用相同的值。"
+    },
+    "creation": {
+      "selectStep": "在畫布上選擇步驟以編輯設定。儲存流程草稿時會一併儲存變更。",
+      "noResults": "找不到結果。",
+      "searchTriggers": "搜尋觸發條件…",
+      "noTriggers": "找不到符合的觸發條件。",
+      "chooseTrigger": "1. 選擇這個自動化流程的啟動時機。點選下方的觸發條件，或將其拖曳至畫布。",
+      "addEmail": "2. 點選「寄送電子郵件」新增動作，再選擇範本並設定代入標記。",
+      "configureEmail": "為每個郵件動作選擇範本並設定代入標記。",
+      "applyAndEnable": "3. 命名流程並進行模擬，接著套用變更並啟用流程。儲存為草稿時，流程會維持停用。",
+      "manageWorkflow": "點選步驟即可編輯。點選「寄送電子郵件」可在最後新增動作，或按「＋」插入步驟之間。",
+      "emptyDescription": "從側欄選擇觸發條件以開始。你可以直接點選，或將其拖曳到這裡。"
     },
     "header": {
+      "unsavedChanges": "尚未儲存的變更",
+      "saveOptions": "儲存選項",
+      "back": "返回自動化流程清單",
+      "automations": "自動化流程",
       "save": "儲存",
+      "simulate": "模擬",
       "active": "已啟用",
       "draft": "草稿",
+      "duplicate": "複製",
+      "exportJson": "匯出為 JSON",
+      "delete": "刪除自動化流程",
+      "savedJustNow": "剛剛已儲存",
+      "savedMinutesAgo": "已於 {{count}} 分鐘前儲存",
+      "simulationRequiredTooltip": "啟用前請先執行並通過模擬",
+      "invalidNodesTooltip": "啟用前請先修正所有無效的節點",
+      "unsavedChangesTooltip": "啟用流程前請先儲存變更",
       "leaveDialog": {
+        "title": "尚未儲存的變更",
+        "description": "你有尚未儲存的變更。要先儲存再離開嗎？",
+        "saveAndLeave": "儲存並離開",
         "leaveWithoutSaving": "不儲存並離開",
         "cancel": "取消"
       },
       "deleteDialog": {
+        "title": "刪除自動化流程",
+        "description": "確定要刪除此自動化流程嗎？此操作無法復原。",
         "confirm": "刪除",
         "cancel": "取消"
-      }
+      },
+      "archiveDescription": "要封存「{{name}}」嗎？該流程待寄送的郵件將停止寄出。"
     },
     "sidebar": {
-      "actions": "操作"
+      "title": "步驟",
+      "description": "將區塊拖曳到畫布以建立流程。",
+      "descriptionTrigger": "先為自動化流程選擇觸發條件。",
+      "descriptionActions": "新增符合觸發條件時要執行的動作。",
+      "triggerInstruction": "每個流程都由觸發條件開始。請先將一個觸發條件拖曳到畫布。",
+      "triggers": "觸發條件",
+      "actions": "操作",
+      "logic": "邏輯"
     },
     "blocks": {
       "courseDeadline": "課程截止日期",
       "overdue": "已逾期",
-      "sendEmail": "寄送電子郵件"
+      "notCompleted": "尚未完成",
+      "userEnrolled": "使用者已報名",
+      "certificateExpiringSoon": "證書即將到期",
+      "liveTransmissionStartingSoon": "直播即將開始",
+      "sendEmail": "寄送電子郵件",
+      "userInvited": "已邀請使用者",
+      "usersImportedInvite": "已匯入使用者（邀請）",
+      "userPasswordReminder": "密碼提醒",
+      "userPasswordChanged": "已變更密碼",
+      "userWelcome": "歡迎訊息",
+      "userFirstLogin": "首次登入",
+      "userAssignedToGroup": "已將使用者加入群組",
+      "usersAssignedToCourse": "已將課程指派給使用者",
+      "usersShortInactivity": "短期未使用",
+      "usersLongInactivity": "長期未使用",
+      "userChapterFinished": "章節已完成",
+      "userCourseFinished": "已完成課程",
+      "userRegistered": "使用者已註冊",
+      "userPasswordCreated": "密碼已設定",
+      "courseCompleted": "已完成課程",
+      "certificateExpirationWarning": "證書到期警告",
+      "certificateArchived": "證書已封存",
+      "announcementPublished": "公告已發布",
+      "courseChatUserMentioned": "在對話中提到使用者",
+      "courseDueDateReminder": "課程期限提醒"
     },
     "canvas": {
-      "deleteNodeDialogCancel": "取消"
+      "emptyTitle": "自動化流程畫布沒有內容",
+      "emptyDescription": "從側欄拖曳觸發條件或動作以開始。",
+      "emptyDescriptionTrigger": "從側欄拖曳觸發條件以開始建立自動化流程。",
+      "removeNode": "移除節點",
+      "simulationFailed": "模擬發現這個節點有錯誤",
+      "deleteNodeDialogTitle": "移除節點",
+      "deleteNodeDialogDescription": "確定要移除這個節點嗎？此操作無法復原。",
+      "deleteNodeDialogCancel": "取消",
+      "deleteNodeDialogConfirm": "移除",
+      "addChild": "新增子步驟",
+      "zoomIn": "放大",
+      "zoomOut": "縮小",
+      "zoomReset": "重設縮放"
     },
     "editPanel": {
+      "editTrigger": "編輯觸發條件",
+      "editAction": "編輯動作",
+      "nodeType": "節點類型",
+      "changeTriggerLabel": "將觸發條件變更為",
+      "changeTriggerDialogTitle": "變更觸發條件",
+      "changeTriggerDialogDescription": "變更觸發條件的類型會移除流程中的所有動作和條件，畫布上只會保留觸發條件。確定要繼續嗎？",
       "changeTriggerDialogCancel": "取消",
+      "changeTriggerDialogConfirm": "清除所有步驟並變更觸發條件",
       "triggerValue": "數值",
+      "triggerValuePlaceholder": "輸入值…",
+      "operator": "運算子",
+      "operatorEquals": "等於",
+      "operatorGreaterThan": "大於",
+      "operatorLessThan": "小於",
+      "operatorContains": "包含",
+      "emailSubject": "電子郵件主旨",
+      "emailSubjectPlaceholder": "輸入主旨…",
+      "emailTemplate": "電子郵件範本",
+      "emailTemplatePlaceholder": "選擇範本",
+      "emailBody": "電子郵件內文",
+      "emailBodyPlaceholder": "輸入電子郵件內文…",
+      "emailRecipient": "收件者",
+      "recipientEnrolledUser": "已報名的使用者",
+      "recipientAdmin": "管理員",
       "recipientManager": "主管",
-      "deleteNodeDialogCancel": "取消"
+      "removeNode": "移除此步驟",
+      "deleteNodeDialogTitle": "移除節點",
+      "deleteNodeDialogDescription": "確定要移除這個節點嗎？此操作無法復原。",
+      "deleteNodeDialogCancel": "取消",
+      "deleteNodeDialogConfirm": "移除"
     },
     "config": {
+      "daysBefore": "提前天數",
+      "daysBeforePlaceholder": "例如 7",
       "course": "課程",
-      "coursePlaceholder": "選擇課程"
+      "coursePlaceholder": "選擇課程",
+      "daysOverdue": "逾期天數",
+      "daysOverduePlaceholder": "例如 3",
+      "daysEnrolled": "報名後經過的天數",
+      "daysEnrolledPlaceholder": "例如 30",
+      "minutesBefore": "提前分鐘數",
+      "minutesBeforePlaceholder": "例如 60",
+      "daysInactive": "未使用天數",
+      "daysInactivePlaceholder": "例如 14"
     },
     "editAction": {
-      "language": "語言"
+      "title": "編輯動作",
+      "sendEmail": "寄送電子郵件",
+      "emailTemplate": "電子郵件範本",
+      "selectTemplate": "選擇範本…",
+      "language": "語言",
+      "userDefaultLanguage": "使用者的預設語言",
+      "placeholders": "範本的代入標記",
+      "selectTemplateFirst": "選擇電子郵件範本以查看可用的標記。",
+      "noPlaceholders": "這封郵件未使用代入標記。",
+      "placeholdersDescription": "為每個範本標記指定對應的觸發事件標記。",
+      "selectVariable": "選擇觸發事件標記…",
+      "noTriggerVariables": "這個動作尚未連接觸發條件。請先新增觸發條件，再設定標記對應。",
+      "defaultEmailNoMapping": "預設電子郵件範本無須設定標記對應。",
+      "systemTemplateNoMapping": "此系統範本會自動使用觸發事件的資料，無須手動設定對應。",
+      "defaultTemplatesGroup": "系統範本",
+      "customTemplatesGroup": "自訂範本",
+      "noCustomTemplates": "沒有已發布的自訂範本。",
+      "templates": {
+        "defaultEmail": "預設電子郵件",
+        "userInvite": "使用者邀請",
+        "welcome": "歡迎",
+        "userFirstLogin": "首次登入",
+        "userAssignedToCourse": "使用者獲派課程",
+        "userShortInactivity": "短期未使用",
+        "userLongInactivity": "長期未使用",
+        "userFinishedChapter": "已完成章節",
+        "userFinishedCourse": "已完成課程",
+        "createPasswordReminder": "設定密碼提醒",
+        "certificateExpirationWarning": "證書到期警告",
+        "certificateExpired": "證書已到期",
+        "announcement": "公告",
+        "courseDueDateReminder": "課程期限提醒",
+        "newUser": "新使用者",
+        "finishedCourse": "已完成課程"
+      },
+      "invalidStaticValue": "請為{{type}}輸入有效的值。",
+      "unavailableVariable": "此觸發條件無法使用"
     },
     "variables": {
+      "group_id": "群組 ID",
       "group_name": "群組名稱",
+      "userFirstName": "使用者名字",
+      "userLastName": "使用者姓氏",
       "userEmail": "電子郵件地址",
-      "dueDate": "期限"
+      "inviteLink": "啟用連結",
+      "inviteLinkRegistration": "註冊連結",
+      "resetPasswordLink": "密碼重設連結",
+      "platformUrl": "平台連結",
+      "loginDate": "首次登入日期",
+      "courseName": "課程名稱",
+      "courseUrl": "課程連結",
+      "dueDate": "期限",
+      "daysInactive": "未使用天數",
+      "chapterName": "章節名稱",
+      "finishedAt": "完成日期",
+      "certificateUrl": "證書連結",
+      "registrationDate": "註冊日期",
+      "createdAt": "建立日期",
+      "daysLeft": "剩餘天數",
+      "daysLeftExpiration": "距離到期的天數",
+      "certificateName": "證書名稱",
+      "expirationDate": "到期日期",
+      "archivedAt": "封存日期",
+      "recipientFirstName": "收件者名字",
+      "recipientLastName": "收件者姓氏",
+      "announcementTitle": "公告標題",
+      "announcementContent": "公告內容",
+      "announcementUrl": "公告連結",
+      "mentionedFirstName": "被提及使用者的名字",
+      "mentionedLastName": "被提及使用者的姓氏",
+      "authorFullName": "作者姓名",
+      "messageContent": "訊息內容",
+      "chatUrl": "訊息連結",
+      "invitedByUserName": "邀請人姓名",
+      "hasCertificate": "已有證書",
+      "archiveReason": "封存原因",
+      "profileLink": "使用者個人資料連結",
+      "progressLink": "課程進度連結",
+      "userName": "姓名",
+      "magicLink": "登入連結",
+      "overdueCoursesSummary": "逾期課程摘要",
+      "has_deadline": "已設定期限",
+      "has_course": "與課程相關",
+      "was_manually_reset": "由管理員重設",
+      "is_due_today": "今日到期",
+      "is_due_tomorrow": "明日到期",
+      "certificate_link": "證書連結",
+      "courses_link": "瀏覽課程連結",
+      "platform_link": "平台連結",
+      "live_training_title": "直播培訓名稱",
+      "live_training_content": "直播培訓訊息",
+      "live_training_link": "直播培訓連結",
+      "create_password_link": "密碼設定連結"
     },
     "simulation": {
+      "title": "模擬結果",
+      "statusSuccess": "成功",
       "statusFailed": "失敗",
+      "errorTitle": "模擬錯誤",
+      "retry": "重新模擬",
+      "errorsTitle": "發現的問題",
+      "readyToActivate": "自動化流程已可啟用。",
+      "tabPreview": "電子郵件預覽",
+      "emailAction": "電子郵件動作 {{number}}",
+      "emailActionDescription": "預覽此步驟會寄出的電子郵件。",
+      "tabEventData": "事件資料",
+      "tabMappings": "對應設定",
+      "from": "寄件者：",
+      "to": "收件者：",
+      "subject": "主旨：",
+      "noEventData": "沒有事件資料。請選擇觸發條件類型。",
+      "availableVariables": "可用的事件標記",
+      "variableName": "標記",
+      "variableLabel": "標籤",
       "variableType": "類型",
+      "placeholder": "標記",
+      "mappedTo": "對應至",
+      "sampleValue": "範例值",
+      "unmapped": "尚未設定對應",
       "errors": {
-        "actionNodeName": "寄送電子郵件"
+        "triggerNodeName": "啟動事件",
+        "selectTriggerType": "選擇啟動事件類型",
+        "addTriggerNode": "請至少新增一個觸發條件節點",
+        "actionNodeName": "寄送電子郵件",
+        "actionLabel": "操作",
+        "selectEmailTemplate": "請選擇已發布的電子郵件範本",
+        "selectLanguage": "請選擇電子郵件範本的語言",
+        "unmappedPlaceholder": "標記 {{placeholder}} 尚未對應，請指定事件標記",
+        "addActionNode": "請至少新增一個動作節點，例如寄送電子郵件"
       },
       "preview": {
+        "subject": "你已獲派課程：{{courseName}}",
+        "greeting": "{{name}}，你好！",
+        "assignedToCourse": "你已獲派新課程：<strong>{{courseName}}</strong>。",
         "goToCourse": "前往課程",
-        "label": "預覽"
+        "unavailable": "無法使用預覽",
+        "loadFailed": "無法載入範本預覽。",
+        "label": "預覽",
+        "systemTemplateNote": "系統範本 <strong>{{templateLabel}}</strong> 會在寄送時自動產生預設內容。",
+        "emailDescription": "郵件將依選取的觸發條件和標記對應填入資料後寄出。",
+        "platformName": "Mentingo 學習平台"
+      },
+      "sampleData": {
+        "firstName": "小明",
+        "lastName": "陳",
+        "fullName": "陳小明",
+        "email": "john.smith@example.com",
+        "courseName": "2025 年職業安全衛生培訓",
+        "chapterName": "第一章：入門",
+        "certificateName": "職業安全衛生證書",
+        "announcementTitle": "有新培訓可參加",
+        "announcementContent": "誠摯邀請你參加新的培訓課程…",
+        "authorFullName": "林小華",
+        "messageContent": "嗨，快來看看！",
+        "daysLeft": "30",
+        "daysInactive": "14",
+        "invitedByUserName": "林小華"
       }
     },
     "condition": {
+      "title": "檢查條件",
+      "field": "選擇條件",
+      "hint": "答案為「是」時，流程會沿「是」的分支執行，否則沿「否」的分支。若分支沒有設定步驟，流程會直接結束，不會寄送郵件。",
+      "noFields": "此事件沒有可供檢查的是／否欄位。",
       "group": "群組",
+      "groupIs": "是 {{group}}",
+      "groupHint": "使用者加入選取的群組時走「是」分支，其他情況走「否」分支。",
       "yes": "是",
       "no": "否",
-      "skipped": "已略過"
+      "end": "此分支結束",
+      "deleteDescription": "這會移除該條件及兩個分支中的所有步驟。",
+      "chooseBranch": "按「是」或「否」下方的「＋」，選擇要在哪個分支加入下一步。",
+      "skipped": "已略過",
+      "checked": "已檢查",
+      "noRecipients": "沒有收件者",
+      "wouldSend": "將會寄送",
+      "both": "各事件項目可能分別符合「是」或「否」",
+      "partiallySkipped": "已略過部分事件項目。",
+      "tryScenario": "試用此情境",
+      "noEmail": "這個分支會結束，且不寄送電子郵件。",
+      "issues": {
+        "missing_condition_field": "請從此事件選擇一個是／否欄位。",
+        "invalid_condition_field": "請從此事件選擇一個是／否欄位。",
+        "invalid_condition_value": "此條件需要使用事件中的一個是／否值。",
+        "invalid_condition_branches": "每個條件只能各有一個「是」與「否」分支。",
+        "field_unavailable_on_branch": "此變數需要相符的是／否分支。請先新增條件，再使用這個變數。",
+        "cross_automation_reference": "請檢查自動化流程的步驟及連線。",
+        "cycle": "請檢查自動化流程的步驟及連線。",
+        "disconnected_step": "請檢查自動化流程的步驟及連線。",
+        "duplicate_step_id": "請檢查自動化流程的步驟及連線。",
+        "invalid_position": "請檢查自動化流程的步驟及連線。",
+        "invalid_root": "請檢查自動化流程的步驟及連線。",
+        "invalid_step_id": "請檢查自動化流程的步驟及連線。",
+        "invalid_successor": "請檢查自動化流程的步驟及連線。",
+        "invalid_trigger_root": "請檢查自動化流程的步驟及連線。",
+        "missing_parent": "請檢查自動化流程的步驟及連線。",
+        "non_root_trigger": "請檢查自動化流程的步驟及連線。",
+        "self_parent": "請檢查自動化流程的步驟及連線。",
+        "unsupported_step_type": "請檢查自動化流程的步驟及連線。",
+        "missing_trigger": "請選擇啟動事件。",
+        "missing_group": "請選擇可用的群組。",
+        "missing_event": "請選擇啟動事件。",
+        "missing_template": "請選擇可用的電子郵件範本。",
+        "invalid_template": "請選擇可用的電子郵件範本。",
+        "missing_action": "請新增「寄送電子郵件」步驟。",
+        "missing_mapping": "設定郵件中每個標記要代入的資料。",
+        "unknown_event_field": "選擇符合此標記的事件資料。",
+        "mapping_type_mismatch": "選擇符合此標記的事件資料。",
+        "unknown_placeholder": "請檢查此步驟的郵件標記及對應資料。",
+        "reserved_mapping": "請檢查此步驟的郵件標記及對應資料。",
+        "missing_account_action": "請使用選取事件提供的帳號存取連結。",
+        "unavailable_recipients": "請選擇可用的收件者。",
+        "unsafe_account_action_recipients": "含有帳號存取連結的郵件必須寄給與事件相關的使用者。",
+        "unavailable_template": "請選擇可用的電子郵件範本。",
+        "invalid_sample": "請檢查此標記的範例值。",
+        "invalid_template_mapping": "請檢查此步驟的郵件標記及對應資料。"
+      }
+    },
+    "branchVariables": {
+      "available": "此分支可使用",
+      "unavailable": "此分支無法使用"
     }
   },
   "automationLogs": {
+    "title": "自動化執行紀錄",
+    "description": "查看所有自動化流程的執行紀錄。點選紀錄可查看完整資料。",
+    "backToAutomations": "返回自動化流程清單",
     "status": {
+      "success": "成功",
+      "sent": "已寄送",
       "skipped": "已略過",
       "failed": "失敗"
     },
     "filters": {
+      "searchPlaceholder": "依名稱、事件或收件者搜尋…",
       "all": "所有狀態",
+      "success": "成功",
+      "sent": "已寄送",
       "skipped": "已略過",
       "failed": "失敗"
     },
     "table": {
+      "automation": "自動化流程",
       "status": "狀態",
-      "details": "詳細資料"
+      "emails": "電子郵件",
+      "recipients": "位收件者",
+      "ranAt": "執行時間",
+      "duration": "耗時",
+      "details": "詳細資料",
+      "empty": "找不到紀錄。"
     },
     "detail": {
+      "stepsTitle": "步驟",
+      "eventReceived": "已收到事件",
+      "title": "紀錄詳細資料",
+      "description": "本次自動化執行的完整資料。",
+      "ranAt": "執行時間",
+      "triggerEvent": "觸發事件",
+      "automation": "自動化流程",
       "status": "狀態",
-      "language": "語言"
+      "error": "錯誤",
+      "noEmails": "沒有電子郵件收件者。",
+      "duration": "耗時",
+      "recipient": "收件者",
+      "template": "範本",
+      "language": "語言",
+      "skipReason": "略過原因",
+      "failReason": "失敗原因",
+      "emailsTitle": "電子郵件（{{count}}）",
+      "action": "動作 {{number}}"
+    },
+    "reasons": {
+      "automation_changed": "自動化流程有變更，已停止寄送。",
+      "live_definition_changed": "自動化流程有變更，已停止寄送。",
+      "step_unavailable": "無法再使用這個電子郵件步驟。",
+      "template_changed": "電子郵件範本有變更，已停止寄送。",
+      "builtin_template_changed": "電子郵件範本有變更，已停止寄送。",
+      "template_republished": "電子郵件範本有變更，已停止寄送。",
+      "attempts_exhausted": "多次嘗試後仍無法寄出電子郵件。",
+      "account_action_expired_or_revoked": "帳號存取連結已過期或遭撤銷。",
+      "email_action_failed": "無法寄出電子郵件。",
+      "interrupted_delivery": "寄送已中斷。",
+      "automation_apply": "自動化流程有變更，已停止寄送。",
+      "automation_enable": "自動化流程有變更，已停止寄送。",
+      "automation_disable": "自動化流程有變更，已停止寄送。",
+      "automation_archive": "自動化流程有變更，已停止寄送。",
+      "automation_deleted": "自動化流程有變更，已停止寄送。"
+    }
+  },
+  "automationSteps": {
+    "toast": {
+      "notFound": "找不到自動化流程步驟",
+      "idMismatch": "無法變更步驟的上層步驟或所屬流程",
+      "updateFailed": "無法更新自動化流程步驟",
+      "deleteFailed": "刪除自動化流程步驟時發生錯誤",
+      "nodeDeleteFailed": "尋找要刪除的節點時發生錯誤",
+      "noRootStep": "空白的自動化流程必須先新增起始步驟",
+      "hasRootAlready": "自動化流程已有起始步驟",
+      "cycleDetected": "自動化流程的步驟不能形成循環",
+      "stepTreeBuildFailed": "建立步驟結構時發生錯誤",
+      "wrongNumberOfRoots": "自動化流程只能有一個起始步驟",
+      "treeNotConnected": "部分步驟沒有連接",
+      "bulkInsertFailed": "無法更新自動化流程步驟"
     }
   },
   "contentMarketplace": {
+    "category": "類別／主題",
+    "allCategories": "所有類別",
+    "duration": "耗時",
+    "anyDuration": "不限時長",
+    "clearFilters": "清除篩選條件",
+    "durations": {
+      "short": "不到 1 小時",
+      "medium": "1 至 3 小時",
+      "long": "超過 3 小時"
+    },
+    "discover": "探索能提升組織各項能力的課程。",
+    "search": "搜尋課程、主題或技能…",
     "clearSearch": "清除搜尋",
+    "recentTitle": "最近更新",
+    "recentDescription": "瀏覽市集中最近更新的課程。",
+    "recentBadge": "最近更新",
+    "allCourses": "所有課程",
+    "results": "找到 {{count}} 門課程",
+    "sortBy": "排序方式",
+    "sortRecent": "最近更新",
+    "sortTitle": "名稱（A 到 Z）",
+    "noResults": "找不到符合條件的課程。請改用其他關鍵字。",
+    "addToCourses": "加入課程",
+    "title": "教材市集",
+    "browseAll": "瀏覽全部",
+    "description": "瀏覽精選課程並複製至你的組織。",
     "loading": "載入中…",
     "retry": "再試一次",
-    "openCourse": "開啟課程"
+    "unavailable": "此組織尚未啟用教材市集。請聯絡你的管理員。",
+    "serviceError": "教材市集目前無法使用。請再試一次。",
+    "empty": "市集目前沒有可用的課程。",
+    "updated": "更新於 {{date}}",
+    "copying": "正在複製課程…",
+    "copyNotice": "課程會以無法編輯的共用課程加入。同步會更新至最新版本，並保留學員進度。",
+    "copyComplete": "已將課程複製到你的組織。",
+    "copyUpdated": "已更新你的課程副本。",
+    "copyFailed": "無法複製課程。請再試一次。",
+    "openCourse": "開啟課程",
+    "sync": "同步",
+    "syncing": "同步中…",
+    "syncNotice": "將你的課程副本更新至最新版。",
+    "firstPage": "返回第一頁",
+    "error": {
+      "invalidQuery": "市集搜尋或分頁參數無效。",
+      "unavailable": "此組織無法使用教材市集。",
+      "listingNotFound": "找不到這門市集課程。",
+      "thumbnailNotFound": "這門市集課程沒有縮圖。",
+      "serviceError": "教材市集無法完成要求。請稍後再試。"
+    }
+  },
+  "aiJudgeConfiguration": {
+    "errors": {
+      "translationRequiresNonBaseLanguage": "請切換到非預設語言，以編輯課程翻譯。",
+      "criterionNotFound": "找不到完成條件的評量標準。",
+      "guidanceNotFound": "找不到評量指引。",
+      "blockingErrorNotFound": "找不到直接判定不通過的錯誤。",
+      "configurationNotFound": "找不到完成條件設定。",
+      "invalidLessonType": "只有 AI 導師單元可設定完成條件。"
+    }
+  },
+  "aiMentorConfiguration": {
+    "errors": {
+      "translationRequiresNonBaseLanguage": "請切換到非預設語言，以編輯課程翻譯。",
+      "configurationNotFound": "找不到 AI 導師設定。",
+      "invalidLessonType": "只有 AI 導師單元可以使用 AI 導師設定。",
+      "invalidGraph": "AI 導師設定無效。"
+    }
   },
   "assistant": {
+    "floating": {
+      "chat": "助理對話",
+      "open": "開啟助理對話",
+      "fullScreen": "開啟完整助理介面",
+      "minimize": "最小化對話",
+      "dismiss": "隱藏助理按鈕",
+      "dragHint": "拖曳可移動，拖至「×」可隱藏。也可以用方向鍵移動，按 Delete 隱藏。",
+      "dropToDismiss": "放開以隱藏"
+    },
+    "openSource": "在 Mentingo 開啟",
     "sourceTypes": {
       "course": "課程",
       "lesson": "單元",
+      "user": "人員",
       "group": "群組",
       "category": "分類",
       "article": "文章",
       "news": "最新消息",
-      "resource": "資源"
+      "qa": "問答",
+      "development_path": "學習路徑",
+      "resource": "資源",
+      "reference": "參考資料"
     },
     "title": "助理",
+    "eyebrow": "已連接你的工作區",
+    "welcome": "需要什麼協助？",
+    "intro": "在你有權存取的內容中，尋找學習資源、提出問題並查看資料來源。",
+    "newConversation": "新對話",
+    "untitled": "新對話",
+    "search": "搜尋對話",
+    "recent": "最近的對話",
+    "history": "對話紀錄",
     "active": "已啟用",
     "archived": "已封存",
+    "archivedThreads": "已封存的對話",
+    "showArchived": "顯示已封存的對話",
+    "showRecent": "顯示最近的對話",
+    "noThreads": "你的對話會顯示在這裡。",
+    "noMatches": "找不到符合搜尋條件的對話。",
+    "loading": "正在載入對話…",
+    "loadError": "無法載入你的對話。",
     "retry": "再試一次",
     "loadMore": "載入更多",
+    "composerLabel": "傳訊息給助理",
+    "placeholder": "詢問學習或工作區相關問題…",
+    "composerHint": "按 Enter 送出・按 Shift + Enter 換行",
+    "disclosure": "回答可能有誤，請查閱資料來源。獲授權的管理員可檢視這些對話。",
+    "send": "傳送訊息",
+    "stop": "停止回覆",
     "you": "你",
     "working": "正在處理你的要求…",
     "activity": {
-      "thinking": "正在處理你的要求…"
+      "starting": "正在開始…",
+      "thinking": "正在處理你的要求…",
+      "searching": "正在搜尋你的工作區…",
+      "reading": "正在閱讀內容…",
+      "writing": "正在撰寫給你的回覆…"
     },
+    "writing": "正在撰寫…",
     "sources": "來源",
+    "failed": "發生錯誤，回覆已中斷。上方文字可能不完整。",
+    "cancelled": "回覆已停止。上方文字可能不完整。",
     "copy": "複製",
+    "copied": "已複製",
+    "rename": "重新命名對話",
+    "archive": "封存對話",
+    "restore": "還原對話",
     "save": "儲存",
     "close": "關閉",
-    "loadEarlier": "載入較早的訊息"
+    "threadUnavailable": "無法開啟此對話。對話可能已不存在，或你沒有存取權限。",
+    "sendError": "無法傳送訊息。草稿已保留。",
+    "messageTooLong": "訊息最多 8,000 個字元。請縮短草稿後再送出。",
+    "unavailable": "助理尚未設定，請聯絡管理員。",
+    "archivedNotice": "這個對話已封存。請先還原再繼續。",
+    "openHistory": "開啟對話紀錄",
+    "hideHistory": "隱藏對話紀錄",
+    "renameDescription": "為這個對話取一個容易找到的名稱。",
+    "readOnly": "唯讀助理",
+    "loadEarlier": "載入較早的訊息",
+    "starters": {
+      "find": {
+        "label": "尋找學習資源",
+        "prompt": "找出我可以修習的到職培訓課程。"
+      },
+      "learn": {
+        "label": "探索我的學習資源",
+        "prompt": "我可以存取哪些學習資源？"
+      },
+      "understand": {
+        "label": "了解主題",
+        "prompt": "尋找提供建設性回饋的資源，並解釋其中的重點。"
+      }
+    },
+    "latestMessage": "前往最新訊息",
+    "errors": {
+      "unavailable": "助理暫時無法使用。請稍後再試。",
+      "messageConflict": "這則訊息與先前的要求衝突。請編輯後再試。",
+      "responseInProgress": "這個對話已有回覆正在產生。",
+      "responseInactive": "這則回覆已停止處理。",
+      "invalidToolInput": "助理無法處理這項要求。請再試一次。"
+    }
+  },
+  "tenant": {
+    "error": {
+      "notFound": "找不到組織。",
+      "inactive": "此組織已停用。請聯絡管理員。"
+    }
   },
   "competencies": {
+    "deleteCompetency": "刪除職能",
+    "deleteCompetencyConfirmation": "要刪除「{{name}}」嗎？這會將它從所有職務設定檔中永久移除，也會刪除認定紀錄和附件。此操作無法復原。",
+    "notifications": {
+      "categoryCreated": "已建立類別。",
+      "categoryUpdated": "已更新類別。",
+      "categoryDeleted": "已刪除類別。",
+      "competencyCreated": "已建立職能。",
+      "competencyUpdated": "已更新職能。",
+      "competencyDeleted": "已刪除職能。",
+      "profileCreated": "已建立職務設定檔。",
+      "profileUpdated": "已更新職務設定檔。",
+      "profileDeleted": "已刪除職務設定檔。",
+      "profileAssigned": "已指派職務設定檔。",
+      "profileRemoved": "已取消指派職務設定檔。",
+      "documentSubmitted": "已送出文件供審核。",
+      "observationConfirmed": "已通過實務觀察認定。",
+      "qualificationsRecognized": "已認定既有資格。",
+      "submissionApproved": "已核准送審資料。",
+      "submissionRejected": "已退回送審資料。",
+      "confirmationRevoked": "已撤銷認定。",
+      "manuallyConfirmed": "已手動認定符合要求。",
+      "evidenceEvaluationRestored": "已恢復依佐證資料認定。",
+      "expiryDisabled": "已停用到期提醒。",
+      "expiryUpdated": "已更新到期提醒。",
+      "categorySaveFailed": "無法儲存類別。請再試一次。",
+      "categoryDeleteFailed": "無法刪除類別。請再試一次。",
+      "competencySaveFailed": "無法儲存職能。請再試一次。",
+      "competencyDeleteFailed": "無法刪除職能。請再試一次。",
+      "profileSaveFailed": "無法儲存職務設定檔。請再試一次。",
+      "profileDeleteFailed": "無法刪除職務設定檔。請再試一次。",
+      "profileAssignmentFailed": "無法變更職務指派。請再試一次。",
+      "evidenceSubmitFailed": "無法送出認定結果。請再試一次。",
+      "reviewFailed": "無法儲存審核決定。請再試一次。",
+      "revocationFailed": "無法撤銷認定。請再試一次。",
+      "adjustmentFailed": "無法調整要求的認定。請再試一次。",
+      "settingsFailed": "無法更新到期提醒。請再試一次。",
+      "attachmentUploadFailed": "無法上傳文件。請再試一次。",
+      "attachmentDownloadFailed": "無法下載文件。請再試一次。"
+    },
+    "detailGuide": {
+      "automaticCourse": "課程完成",
+      "automaticDocument": "文件核准",
+      "automaticObservation": "實務觀察認定",
+      "noLevel": "尚未認定任何等級",
+      "nextLevel": "下一個等級：{{level}}",
+      "allConfirmed": "所有等級皆已認定",
+      "levelHelp": "要認定某個等級，須符合該等級及之前所有等級的要求。",
+      "levels": "等級和認定方式",
+      "requirementsProgress": "已認定 {{completed}}／{{total}} 項",
+      "confirmed": "已認定",
+      "toConfirm": "尚未認定",
+      "courseHelp": "完成連結的課程以符合這項要求。",
+      "documentHelp": "送交文件，由指定的審核人員審核。",
+      "observationHelp": "由指定的審核人員在實際工作中觀察並認定此技能。",
+      "noVerifier": "請管理員先在「設定」→「職能」指派審核人員，再認定此要求。",
+      "adminAction": "調整認定",
+      "history": "認定紀錄（{{count}}）",
+      "emptyHistory": "目前沒有認定或送審文件。",
+      "confirmation": {
+        "course": "課程完成",
+        "document": "文件審核",
+        "observation": "由審核人員認定"
+      },
+      "useEvidence": "依佐證資料認定",
+      "useEvidenceHelp": "使用課程成果和已核准的審核結果。",
+      "confirmManually": "手動認定",
+      "confirmManuallyHelp": "直接將此要求視為已達成，無須其他佐證資料。",
+      "reason": "變更原因",
+      "reasonPlaceholder": "為什麼需要這項調整？",
+      "saveChange": "儲存變更"
+    },
+    "searchCatalog": "搜尋職能…",
+    "searchProfiles": "搜尋職務設定檔…",
+    "noSearchResults": "找不到符合的結果。請改用其他關鍵字。",
+    "documents": "文件",
+    "requiredDocuments": "待繳交文件",
+    "noRequiredDocuments": "目前的職務要求沒有需要繳交的文件。",
+    "documentSubmissions": "已繳交的文件",
+    "noDocuments": "尚未繳交文件。",
+    "levelRequirements": "各等級的要求",
+    "numberedLevel": "等級 {{number}}：{{name}}",
+    "evidenceHistory": "佐證紀錄",
+    "occurrenceHelp": "留空以使用送出時間。",
+    "expiryHelp": "若此佐證資料沒有到期日，請留空。",
+    "clearDate": "清除日期",
+    "documentsDescription": "繳交必要文件並追蹤審核進度。",
+    "evidenceAction": {
+      "document": "繳交文件",
+      "observation": "確認實務觀察結果"
+    },
+    "title": "職能",
+    "own": "我的職能",
+    "team": "團隊職能",
+    "people": "員工",
+    "peopleDescription": "查看所指派的職務設定檔及目前的職能狀態。",
+    "review": "待核准",
+    "plans": "發展計畫",
+    "catalog": "職能",
+    "profiles": "職務設定檔",
+    "person": "人員",
+    "profile": "職務設定檔",
+    "compareProfile": "與設定檔比較",
+    "assignedProfile": "已指派的設定檔",
+    "noProfile": "尚未指派設定檔",
+    "loading": "正在載入職能…",
     "retry": "再試一次",
+    "serviceError": "無法載入或儲存職能。請再試一次。",
+    "unavailable": "此組織無法使用職能功能。",
     "name": "名字",
     "category": "分類",
     "description": "說明",
+    "levels": "等級",
     "actions": "操作",
+    "newCompetency": "新增職能",
+    "editCompetency": "編輯職能",
     "edit": "編輯",
     "archive": "封存",
     "archived": "已封存",
+    "notConfigured": "尚未設定",
+    "verifiers": "審核人員",
+    "expirySettings": "到期提醒",
+    "expiryDaysUnit": "天",
+    "warningDays": "提前幾天提醒到期",
+    "warningHelp": "留空以停用到期提醒。",
     "save": "儲存",
     "saving": "儲存中…",
     "cancel": "取消",
+    "levelNumber": "等級 {{number}}",
+    "maximumLevel": "最高等級 L{{number}}",
+    "levelName": "等級名稱",
+    "moveLeft": "左移",
+    "moveRight": "右移",
+    "remove": "移除",
+    "addLevel": "新增等級",
+    "addCondition": "新增條件",
+    "removeCondition": "移除條件",
+    "conditionKind": "條件類型",
+    "conditionDescription": "條件說明",
+    "learningResource": "學習資源",
+    "minimumScore": "最低分數（%）",
+    "conditionValidityHelp": "每個等級都必須符合本身及所有較低等級的條件。效期依佐證資料而定。",
+    "conditions": "條件",
+    "missing": "尚未認定",
+    "met": "已達成",
+    "attainedLevel": "曾達到：{{level}}",
+    "expiresOn": "有效至 {{date}}",
+    "expiring": "即將到期",
+    "noCompetencies": "尚未設定職能。",
     "openCourse": "開啟課程",
+    "submitEvidence": "提交佐證資料",
+    "recognize": "認定既有資格",
+    "downloadEvidence": "下載附件",
+    "history": "變更紀錄",
+    "unavailableLevel": "過往等級",
+    "archivedAccount": "已封存帳號",
     "coverageValue": "{{value}}%",
+    "coverage": "要求達成情況",
+    "notEvaluated": "尚未評估",
+    "searchPeople": "尋找人員",
+    "inspectCompetency": "查看職能",
+    "matrix": "矩陣",
+    "noPeople": "此範圍沒有人員。",
+    "targetLevel": "目標等級",
+    "note": "備註",
+    "occurredAt": "達成日期（選填）",
+    "optionalExpiry": "到期日期（選填）",
+    "optionalFile": "附件（選填）",
+    "fileHelp": "PDF、JPEG、PNG 或 WebP（上限 4 MB）。",
     "submit": "送出",
+    "noManualConditions": "沒有此類型的條件。",
+    "noEvidence": "目前沒有待你審核的佐證資料。",
     "reasonLabel": "原因",
+    "editProfile": "編輯職務設定檔",
+    "newProfile": "新增設定檔",
+    "requiredCompetencies": "必要職能",
+    "deleteProfile": "刪除設定檔",
+    "deleteProfileConfirmation": "要刪除設定檔「{{name}}」嗎？",
+    "profileInUse": "刪除之前請先取消對員工的指派。",
+    "noProfiles": "尚無職務設定檔。",
+    "requiredLevel": "要求等級",
+    "newAction": "新增發展行動",
+    "noActions": "尚未新增發展行動。",
+    "targetGap": "職能缺口",
+    "actionKind": "行動類型",
+    "owner": "負責人",
+    "objective": "目標",
+    "dueDate": "期限（選填）",
+    "selectCourse": "選擇課程",
+    "actionStatus": "行動狀態",
+    "assignCourse": "指派課程",
+    "retryAssignment": "重新指派",
+    "invalidSubject": "此組織無法選取這位人員。",
+    "invalidResource": "選取的學習資源無法使用。",
+    "conflict": "資料或存取權限已變更，請重新整理後再試。",
+    "notFound": "無法取得這筆紀錄。",
+    "saved": "已儲存",
     "kind": {
       "course": "課程",
-      "quiz": "測驗"
+      "quiz": "測驗",
+      "ai-mentor": "AI 導師評量",
+      "observation": "實務觀察",
+      "document": "文件",
+      "practice": "練習",
+      "instruction": "指導",
+      "mentoring": "導師輔導",
+      "renewal": "續期"
     },
     "status": {
+      "pending": "待審核",
       "approved": "已核准",
       "rejected": "已拒絕",
       "revoked": "已撤銷",
       "draft": "草稿",
       "published": "已啟用",
       "archived": "已封存",
+      "planned": "已排定",
       "in_progress": "進行中",
       "completed": "已完成",
       "cancelled": "已取消"
     },
     "reason": {
+      "missing": "缺少佐證資料",
+      "pending": "待審核",
       "revoked": "已撤銷",
-      "expired": "已到期"
+      "expired": "已到期",
+      "insufficient": "佐證資料或分數不足"
     },
+    "decision": {
+      "approved": "核准",
+      "rejected": "拒絕",
+      "revoked": "撤銷"
+    },
+    "assignment": {
+      "not_requested": "尚未指派課程",
+      "pending": "正在等待確認指派",
+      "confirmed": "已確認指派",
+      "failed": "指派失敗"
+    },
+    "recordKinds": {
+      "competency": "職能",
+      "recognition": "既有資格"
+    },
+    "confirmedFrom": "自 {{date}} 起認定",
+    "invalidRequest": "請檢查輸入資料及必要條件。",
+    "requirementsMet": "已達成 {{met}}／{{total}} 項",
+    "nextAction": "你的下一步",
     "viewDetails": "查看詳細資料",
+    "currentLevel": "目前等級",
+    "revokeConfirmation": "撤銷認定",
+    "needsAttention": "需要處理",
+    "confirmed": "已認定",
+    "requirements": "要求",
+    "revocationHelp": "選取的條件將需要新的佐證資料，先前的成果仍會保留在紀錄中。",
+    "myPlan": "我的發展計畫",
+    "catalogTitle": "職能目錄",
+    "matrixTitle": "團隊職能矩陣",
+    "requiresYourAttention": "需要你處理",
+    "viewEveryone": "查看全部",
     "plan": "時間",
+    "check": "審核",
+    "renew": "續期",
+    "missingConfirmation": "尚未認定：{{name}}",
+    "awaitingApproval": "{{name}} 待核准",
+    "allRequirementsMet": "已符合所有要求",
+    "peopleCount": "員工：{{count}} 人",
+    "expiresInDays": "將在 {{days}} 天內到期",
+    "waitingApproval": "等待核准",
+    "noAttention": "沒有需要你處理的項目。",
+    "descriptionByView": {
+      "myPlan": "依職務要求及你和主管的共識安排的行動。",
+      "own": "「{{profile}}」職務的要求。",
+      "team": "與你管理的人員有關的重要決策。",
+      "matrix": "快速查看誰已符合要求，以及哪些項目需要你決定。",
+      "review": "根據實務觀察、文件或 Mentingo 的學習結果作出決定。",
+      "plans": "利用課程、在職練習、導師輔導和重新認證來補足職能缺口。",
+      "people": "瀏覽員工及其已認定的職能。",
+      "catalog": "共用的職能、等級與認定方式目錄。",
+      "profiles": "設定員工安全且獨立履行職務所需的能力。",
+      "settings": "設定到期提醒。",
+      "overview": "查看誰已符合職務設定檔的要求，以及哪些人需要安排行動。",
+      "setup": "定義職能、組合成職務設定檔，並設定到期提醒。",
+      "ownWithoutProfile": "追蹤職務要求的職能，並提交可供認定的文件。"
+    },
+    "setup": "職能設定",
+    "levelComparison": "你的等級／要求等級",
+    "statusMeaning": "你的狀態代表什麼？",
+    "unplannedRenewals": "尚未安排續期：{{count}} 項",
+    "oldestEvidenceDays": "最早的佐證資料來自 {{count}} 天前",
+    "noPendingEvidence": "沒有待核准的佐證資料",
+    "wholeTeam": "整個團隊",
+    "selectPerson": "選擇人員",
+    "statusLegend": "狀態說明",
     "integrations": "整合",
+    "learningIntegration": "課程、成果、AI 導師及證書",
+    "connected": "已連線",
+    "chooseCsv": "選擇 CSV 檔案",
+    "csvFormat": "CSV 格式",
     "settings": "設定",
     "tableDueDate": "期限",
     "tableStatus": "狀態",
+    "workReadiness": "職務就緒程度",
     "noLevel": "無",
+    "createPlan": "建立計畫",
     "employee": {
+      "noNextStep": "尚未規劃下一步。",
+      "requiresConfirmation": "等待負責人確認。",
+      "noConfirmed": "目前沒有職能認定達到要求等級。",
+      "noExpiring": "目前沒有即將到期的職能認定。",
+      "latestEvidence": "最新佐證資料",
+      "whatsNext": "接下來要做什麼",
+      "gap": "缺口",
+      "observationProgress": "已完成 {{met}}／{{total}} 項實務觀察",
+      "validForDays": "效期還剩 {{days}} 天",
+      "statusMet": "你已符合目前職務的要求。請繼續留意即將到期的認定和發展計畫。",
+      "statusGaps": "有些要求仍有待認定。請查看職能缺口和發展計畫。",
+      "count_one": "{{count}} 項職能",
+      "count_other": "{{count}} 項職能",
+      "noProfileTitle": "尚未指派職務設定檔",
+      "noProfileSelf": "管理員指派職務設定檔後，你就能查看所需職能與接下來要做的事。",
+      "noProfileOther": "在「總覽」分頁指派職務設定檔，即可查看這位人員需要的職能。",
+      "requirementsTitle": "必要職能",
       "filters": {
-        "all": "全部"
-      }
+        "all": "全部",
+        "missing": "尚未認定",
+        "expiring": "即將到期",
+        "met": "已達成"
+      },
+      "noRequirementsInFilter": "沒有符合此狀態的職能。"
     },
+    "overrideCondition": "手動調整條件",
+    "overrideStatus": "評估",
+    "overrideAutomatic": "自動",
+    "overrideMet": "已達成",
+    "overrideComment": "備註",
+    "saveOverride": "儲存評估",
+    "overrideHistory": "評估紀錄",
+    "override": {
+      "automatic": "自動",
+      "met": "已達成"
+    },
+    "matrixStatus": {
+      "met": "已達等級",
+      "missing": "職能缺口",
+      "expiring": "認定即將到期"
+    },
+    "nextActionOther": "下一步",
+    "backTo": "返回{{tab}}",
     "tabs": {
-      "overview": "總覽"
+      "overview": "總覽",
+      "team": "我的團隊",
+      "approvals": "審核",
+      "setup": "設定"
+    },
+    "readiness": {
+      "ready": "符合要求",
+      "expiring": "即將到期",
+      "missing": "缺少的職能",
+      "noProfile": "沒有職務設定檔",
+      "missingCount_one": "缺少 {{count}} 項",
+      "missingCount_other": "缺少 {{count}} 項",
+      "gaps": "缺少的職能"
     },
     "overview": {
+      "ofPeople_one": "共 {{count}} 人",
+      "ofPeople_other": "共 {{count}} 人",
+      "missingNote": "至少有一項要求尚未認定",
+      "expiringOff": "到期提醒已停用",
+      "expiringNote_one": "有一項認定將在 {{count}} 天內到期",
+      "expiringNote_other": "有一項認定將在 {{count}} 天內到期",
+      "noProfileNote": "指派職務設定檔以追蹤職務就緒程度",
       "peopleTitle": "人員",
+      "peopleDescription": "指派職務設定檔並查看誰具備所有必要職能。",
+      "teamDescription": "查看團隊中誰具備所有必要職能。",
       "viewMode": "檢視",
+      "views": {
+        "list": "清單",
+        "matrix": "矩陣"
+      },
+      "allProfiles": "所有職務設定檔",
+      "clearFilters": "清除篩選條件",
+      "readiness": "就緒程度",
+      "noMatches": "沒有人員符合選取的篩選條件。",
+      "noMatrixPeople": "尚無人員被指派此職務設定檔。",
       "allPeople": "全部"
     },
     "gettingStarted": {
+      "title": "設定職能追蹤",
+      "description": "依照這些步驟查看哪些員工具備職務要求的職能。",
       "progress": "已完成 {{completed}} 項，共 {{total}} 項",
       "done": "已完成",
       "steps": {
         "categories": {
+          "title": "建立類別",
+          "description": "將相關職能歸為一類，方便整理目錄。",
           "action": "新增分類"
+        },
+        "competencies": {
+          "title": "建立職能",
+          "description": "說明技能、等級及各等級的認定方式，例如完成課程、繳交文件或實務觀察。",
+          "action": "新增職能"
+        },
+        "profiles": {
+          "title": "建立職務設定檔",
+          "description": "選擇該職務所需的職能及等級。",
+          "action": "建立職務設定檔"
+        },
+        "assignments": {
+          "title": "指派人員",
+          "description": "為每位員工指派職務設定檔，即可開始追蹤職務就緒程度。",
+          "action": "指派職務設定檔"
         }
       }
     },
+    "setupSection": {
+      "competenciesTitle": "職能",
+      "competenciesDescription": "含等級的技能。每個等級會列出認定條件，包括完成課程、文件經核准或通過實務觀察。",
+      "profilesTitle": "職務設定檔",
+      "profilesDescription": "組合一項職務所需的職能與等級，再到「總覽」分頁指派給人員。",
+      "settingsTitle": "到期提醒",
+      "settingsDescription": "選擇提前多久標示即將到期的認定。",
+      "emptyCompetenciesTitle": "尚未新增職能",
+      "emptyCompetencies": "先新增組織需要追蹤的技能，再將它們組成職務設定檔。",
+      "emptyProfilesTitle": "尚未建立職務設定檔",
+      "emptyProfiles": "建立職務設定檔以定義該職務所需的職能。",
+      "emptyProfilesNeedsCompetencies": "請至少新增一項含有等級的職能，再建立職務設定檔。",
+      "requiredCompetenciesCount": "必要職能",
+      "assignedPeople": "已指派人員",
+      "expiryOff": "關閉",
+      "expiryDays_one": "{{count}} 天",
+      "expiryDays_other": "{{count}} 天",
+      "progressTitle": "設定進度",
+      "competenciesNav_one": "{{count}} 項已可使用",
+      "competenciesNav_other": "{{count}} 項已可使用",
+      "profilesNav_one": "已指派 {{count}} 人",
+      "profilesNav_other": "已指派 {{count}} 人",
+      "expiryNav_one": "到期前 {{count}} 天提醒",
+      "expiryNav_other": "到期前 {{count}} 天提醒",
+      "expiryNavOff": "尚未設定"
+    },
+    "compareWithAssigned": "比較對象：已指派的設定檔",
+    "select": {
+      "search": "搜尋…",
+      "noResults": "找不到結果。"
+    },
+    "documentsGroup": {
+      "summary_one": "{{count}} 份文件，依職能分組。",
+      "summary_other": "{{count}} 份文件，依職能分組。",
+      "toSubmit_one": "{{count}} 份待繳交",
+      "toSubmit_other": "{{count}} 份待繳交",
+      "pending_one": "{{count}} 份處理中",
+      "pending_other": "{{count}} 份處理中",
+      "notSubmitted": "尚未繳交"
+    },
+    "profileEditor": {
+      "addCompetency": "新增職能…",
+      "requirementsHelp": "新增該職務所需的各項職能，並選擇要求的等級。",
+      "noRequirements": "尚未新增職能。請使用「新增職能」建立設定檔。"
+    },
+    "editor": {
+      "levelsHelp": "等級會逐級累積。選擇等級即可設定認定方式。",
+      "untitledLevel": "未命名等級",
+      "conditionCount_one": "{{count}} 個條件",
+      "conditionCount_other": "{{count}} 個條件",
+      "noLevels": "新增第一個等級，以設定此職能的認定方式。",
+      "levelNameNumbered": "等級 {{number}} 的名稱",
+      "moveUp": "上移等級",
+      "moveDown": "下移等級",
+      "metWhen": "符合以下所有條件即達成此等級",
+      "noConditions": "尚未新增條件。新增條件以設定此等級的認定方式。",
+      "reorder": "拖曳以調整順序"
+    },
     "expirySettingsForm": {
-      "custom": "自訂"
+      "toggleLabel": "認定到期前提醒",
+      "toggleHelp": "即將到期的職能認定會標為「即將到期」，員工、主管和管理員都能看到。",
+      "warnBefore": "在到期前幾天提醒",
+      "custom": "自訂",
+      "invalid": "請輸入大於或等於 0 的整數天數。",
+      "preview_one": "將在 {{count}} 天內到期的認定會標為「即將到期」。",
+      "preview_other": "將在 {{count}} 天內到期的認定會標為「即將到期」。"
+    },
+    "catalogTable": {
+      "allCategories": "所有類別",
+      "confirmedBy": "認定者",
+      "levelCount_one": "{{count}} 個等級",
+      "levelCount_other": "{{count}} 個等級"
+    },
+    "reviewCard": {
+      "confirms": "認定項目"
     },
     "reviewFilters": {
       "pending": "等待中",
       "approved": "已核准",
       "rejected": "已拒絕",
-      "revoked": "已撤銷"
+      "revoked": "已撤銷",
+      "empty": "沒有此狀態的佐證資料。"
     },
     "planStatus": {
+      "needsPlan": "需要安排計畫",
       "active": "進行中",
       "overdue": "已逾期",
       "completed": "已完成"
     },
     "teamPlans": {
+      "stepsDone": "{{completed}}／{{total}} 個步驟",
       "progress": "進度",
-      "noDueDate": "無截止日期"
+      "nextStep": "下一步",
+      "noDueDate": "無截止日期",
+      "gapsCount_one": "有 {{count}} 項職能尚未安排計畫",
+      "gapsCount_other": "有 {{count}} 項職能尚未安排計畫",
+      "uncoveredTitle_one": "有 {{count}} 項待補足的職能尚未安排步驟",
+      "uncoveredTitle_other": "有 {{count}} 項待補足的職能尚未安排步驟",
+      "planGaps": "為這些職能安排計畫",
+      "emptyPlan": "這份計畫尚未新增步驟。",
+      "emptyTitle": "尚未建立發展計畫",
+      "empty": "職務設定檔尚有職能缺口的人員，其計畫會顯示在這裡。請先到「總覽」分頁指派職務設定檔。"
+    },
+    "planBuilder": {
+      "title": "新增計畫步驟",
+      "description": "選擇人員後，新增可補足其職能缺口的步驟。系統會自動建議待補足的職能。",
+      "targetDate": "目標日期（選填）",
+      "stepsTitle": "步驟",
+      "stepsHelp": "每個步驟針對一項待達成的職能等級。計畫的負責人及目標日期適用於所有步驟。",
+      "choosePerson": "選擇人員以查看其待補足的職能。",
+      "noGaps": "這位人員已符合職務設定檔的所有要求。",
+      "addStep": "新增步驟",
+      "submit_one": "建立包含 {{count}} 個步驟的計畫",
+      "submit_other": "建立包含 {{count}} 個步驟的計畫",
+      "created_one": "已建立包含 {{count}} 個步驟的計畫。",
+      "created_other": "已建立包含 {{count}} 個步驟的計畫。",
+      "submitAdd_one": "新增 {{count}} 個步驟",
+      "submitAdd_other": "新增 {{count}} 個步驟"
     },
     "actionHistory": {
-      "created": "建立時間"
+      "created": "建立時間",
+      "updated": "已更新",
+      "version": "v{{number}}"
+    },
+    "stepEditor": {
+      "title": "編輯步驟"
+    },
+    "profilesTable": {
+      "allCompetencies": "所有職能"
+    },
+    "reviewTable": {
+      "submitted": "已送出"
+    },
+    "documentsSection": {
+      "toSubmit_one": "{{count}} 份待繳交",
+      "toSubmit_other": "{{count}} 份待繳交",
+      "submitted_one": "已送出 {{count}} 項",
+      "submitted_other": "已送出 {{count}} 項",
+      "reviewerReason": "審核理由"
     },
     "categories": {
       "title": "分類",
-      "delete": "刪除類別"
+      "nav_one": "{{count}} 項已可使用",
+      "nav_other": "{{count}} 項已可使用",
+      "description": "將職能分組，以便尋找及篩選。",
+      "none": "未分類",
+      "emptyTitle": "尚未建立類別",
+      "empty": "建立「安全」或「領導力」等類別，再將職能指派至這些類別。",
+      "search": "搜尋類別",
+      "new": "新增類別",
+      "edit": "編輯類別",
+      "competencyCount": "職能",
+      "delete": "刪除類別",
+      "deleteConfirmation": "要刪除類別「{{name}}」嗎？",
+      "inUse_one": "有 {{count}} 項職能使用「{{name}}」。請先將職能移至其他類別，再刪除此類別。",
+      "inUse_other": "有 {{count}} 項職能使用「{{name}}」。請先將職能移至其他類別，再刪除此類別。"
     }
   }
 }
