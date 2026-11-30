@@ -3,6 +3,11 @@ import { EmailContent } from "types";
 
 export const getUserFirstLoginEmailTranslations = (language: SupportedLanguages, name: string) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "歡迎加入",
+      paragraphs: ["很高興你來了！🙂", `${name}，你已成功登入。可以開始查看指派給你的課程。`],
+      buttonText: "我的課程",
+    },
     en: {
       heading: "Welcome",
       paragraphs: [

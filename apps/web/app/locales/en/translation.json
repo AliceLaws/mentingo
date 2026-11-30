@@ -726,7 +726,8 @@
       "lt": "Lithuanian",
       "cs": "Czech",
       "es": "Spanish",
-      "fr": "French"
+      "fr": "French",
+      "zh-TW": "繁體中文（台灣）"
     },
     "lessonTypes": {
       "content": "Content",
@@ -7025,6 +7026,7 @@
       "invalidOperations": "One or more proposed changes are invalid.",
       "invalidReorder": "The proposed order does not match the current course.",
       "invalidServiceResponse": "The authoring service returned an unsupported response.",
+      "unsupportedLanguage": "The AI authoring service does not support the selected course language.",
       "invalidSignatureType": "The proposed certificate signature type is not supported.",
       "lessonTypeChangeUnsupported": "Changing an existing lesson to another type is not supported.",
       "mentorJudgeRequired": "A new AI Mentor lesson requires an assessment configuration.",

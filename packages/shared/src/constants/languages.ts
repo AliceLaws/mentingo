@@ -6,6 +6,7 @@ export const SUPPORTED_LANGUAGES = {
   CS: "cs",
   ES: "es",
   FR: "fr",
+  ZH_TW: "zh-TW",
 } as const;
 
 export type SupportedLanguages = (typeof SUPPORTED_LANGUAGES)[keyof typeof SUPPORTED_LANGUAGES];

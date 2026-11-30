@@ -30,6 +30,7 @@ export { default as UploadImageIcon } from "./upload-image.svg?react";
 export {
   Bot,
   Building,
+  Languages,
   MailWarning,
   MessagesSquare,
   ShieldCheck,

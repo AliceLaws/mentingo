@@ -65,6 +65,15 @@ export const REPORT_HEADERS: Record<SupportedLanguages, ReportHeaders> = {
     progressPercentage: "Progreso (%)",
     quizResults: "Resultados del último intento de cuestionario (%)",
   },
+  "zh-TW": {
+    studentName: "姓名",
+    groupName: "群組",
+    courseName: "課程名稱",
+    lessonCount: "單元數",
+    completedLessons: "已完成的單元",
+    progressPercentage: "進度（%）",
+    quizResults: "最近一次測驗成績（%）",
+  },
   fr: {
     studentName: "Nom",
     groupName: "Groupes",

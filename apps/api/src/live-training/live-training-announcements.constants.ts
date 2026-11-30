@@ -12,6 +12,7 @@ export const LIVE_TRAINING_ANNOUNCEMENT_TITLES = {
     lt: "Tiesioginiai mokymai netrukus prasidės",
     cs: "Živé školení brzy začne",
     es: "La formación en vivo comenzará pronto",
+    "zh-TW": "直播培訓即將開始",
     fr: "La formation en direct commence bientôt",
   },
   [ANNOUNCEMENT_EMAIL_TEMPLATES.LIVE_TRAINING_STARTED]: {
@@ -21,6 +22,7 @@ export const LIVE_TRAINING_ANNOUNCEMENT_TITLES = {
     lt: "Tiesioginiai mokymai prasidėjo",
     cs: "Živé školení začalo",
     es: "La formación en vivo ha comenzado",
+    "zh-TW": "直播培訓已開始",
     fr: "La formation en direct a commencé",
   },
   [ANNOUNCEMENT_EMAIL_TEMPLATES.LIVE_TRAINING_ENDED]: {
@@ -30,6 +32,7 @@ export const LIVE_TRAINING_ANNOUNCEMENT_TITLES = {
     lt: "Tiesioginiai mokymai baigėsi",
     cs: "Živé školení skončilo",
     es: "La formación en vivo ha finalizado",
+    "zh-TW": "直播培訓已結束",
     fr: "La formation en direct est terminée",
   },
   [ANNOUNCEMENT_EMAIL_TEMPLATES.DEFAULT]: {
@@ -39,6 +42,7 @@ export const LIVE_TRAINING_ANNOUNCEMENT_TITLES = {
     lt: "Pranešimas",
     cs: "Oznámení",
     es: "Anuncio",
+    "zh-TW": "公告",
     fr: "Annonce",
   },
 } satisfies Record<AnnouncementEmailTemplate, Record<SupportedLanguages, string>>;

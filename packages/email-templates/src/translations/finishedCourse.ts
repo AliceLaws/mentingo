@@ -7,6 +7,11 @@ export const getFinishedCourseEmailTranslations = (
   courseName: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "學員已完成課程",
+      paragraphs: ["你好！🧑‍💻", `${userName} 已完成「${courseName}」。你可以查看學習進度。`],
+      buttonText: "查看進度",
+    },
     en: {
       heading: "User finished the course",
       paragraphs: ["Hello! 🧑‍💻", `${userName} completed ${courseName}. Review their progress.`],

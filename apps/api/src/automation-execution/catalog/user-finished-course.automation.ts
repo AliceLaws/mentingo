@@ -10,6 +10,7 @@ import type { BuiltInAutomationDefinition } from "../automation-execution.types"
 export const userFinishedCourseAutomation: BuiltInAutomationDefinition = {
   eventKind: AUTOMATION_EVENT_KINDS.USER_FINISHED_COURSE,
   name: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "課程完成通知",
     [SUPPORTED_LANGUAGES.EN]: "Course completion",
     [SUPPORTED_LANGUAGES.PL]: "Ukończenie kursu",
     [SUPPORTED_LANGUAGES.DE]: "Kursabschluss",
@@ -19,6 +20,7 @@ export const userFinishedCourseAutomation: BuiltInAutomationDefinition = {
     [SUPPORTED_LANGUAGES.LT]: "Kurso užbaigimas",
   },
   description: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "學員完成課程時寄送。",
     [SUPPORTED_LANGUAGES.EN]: "Sent when a learner completes a course.",
     [SUPPORTED_LANGUAGES.PL]: "Wysyłane, gdy uczestnik ukończy kurs.",
     [SUPPORTED_LANGUAGES.DE]: "Wird gesendet, wenn ein Lernender einen Kurs abschließt.",

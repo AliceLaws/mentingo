@@ -3,6 +3,11 @@ import { EmailContent } from "types";
 
 export const getMagicLinkEmailTranslations = (language: SupportedLanguages) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "登入連結",
+      paragraphs: ["你收到了一個帳號登入連結。按下下方按鈕即可登入。"],
+      buttonText: "開啟登入連結",
+    },
     en: {
       heading: "Login Link",
       paragraphs: [

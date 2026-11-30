@@ -7,6 +7,10 @@ import type { AuthoringOperation as WireOperation } from "@mentingo/luma-sdk";
 /** Preserve the operation discriminant when converting the grouped TypeBox union. */
 /** Maps validated Core operation payloads to the generated client wire contract. */
 export function toWireAuthoringOperation(operation: AuthoringOperation): WireOperation {
+  const { language } = operation;
+  if (language === "zh-TW")
+    throw new BadRequestException("courseAuthoring.errors.unsupportedLanguage");
+
   switch (operation.type) {
     case "lesson.create": {
       if (operation.payload.lessonType === "ai_mentor") {
@@ -14,6 +18,7 @@ export function toWireAuthoringOperation(operation: AuthoringOperation): WireOpe
           throw new BadRequestException("courseAuthoring.errors.mentorJudgeRequired");
         return {
           ...operation,
+          language,
           type: "lesson.create",
           payload: {
             ...operation.payload,
@@ -21,23 +26,23 @@ export function toWireAuthoringOperation(operation: AuthoringOperation): WireOpe
           },
         };
       }
-      return { ...operation, type: "lesson.create", payload: operation.payload };
+      return { ...operation, language, type: "lesson.create", payload: operation.payload };
     }
     case "lesson.update":
-      return { ...operation, type: "lesson.update" };
+      return { ...operation, language, type: "lesson.update" };
     case "chapter.create":
-      return { ...operation, type: "chapter.create" };
+      return { ...operation, language, type: "chapter.create" };
     case "chapter.update":
-      return { ...operation, type: "chapter.update" };
+      return { ...operation, language, type: "chapter.update" };
     case "chapter.delete":
-      return { ...operation, type: "chapter.delete" };
+      return { ...operation, language, type: "chapter.delete" };
     case "lesson.delete":
-      return { ...operation, type: "lesson.delete" };
+      return { ...operation, language, type: "lesson.delete" };
     case "chapter.reorder":
-      return { ...operation, type: "chapter.reorder" };
+      return { ...operation, language, type: "chapter.reorder" };
     case "lesson.reorder":
-      return { ...operation, type: "lesson.reorder" };
+      return { ...operation, language, type: "lesson.reorder" };
     default:
-      return operation;
+      return { ...operation, language };
   }
 }

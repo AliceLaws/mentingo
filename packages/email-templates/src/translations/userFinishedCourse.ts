@@ -7,6 +7,14 @@ export const getUserFinishedCourseEmailTranslations = (
   hasCertificate: boolean,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "已完成課程",
+      paragraphs: [
+        "恭喜！🏁",
+        `你已完成「${courseName}」。${hasCertificate ? "你可以下載證書，並查看建議的後續步驟。" : ""}`,
+      ],
+      buttonText: hasCertificate ? "下載證書" : "繼續學習",
+    },
     en: {
       heading: "Course completed",
       paragraphs: [

@@ -10,6 +10,7 @@ import type { BuiltInAutomationDefinition } from "../automation-execution.types"
 export const passwordReminderAutomation: BuiltInAutomationDefinition = {
   eventKind: AUTOMATION_EVENT_KINDS.PASSWORD_REMINDER,
   name: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "建立密碼提醒",
     [SUPPORTED_LANGUAGES.EN]: "Password creation reminder",
     [SUPPORTED_LANGUAGES.PL]: "Przypomnienie o utworzeniu hasła",
     [SUPPORTED_LANGUAGES.DE]: "Erinnerung an die Passworterstellung",
@@ -19,6 +20,7 @@ export const passwordReminderAutomation: BuiltInAutomationDefinition = {
     [SUPPORTED_LANGUAGES.LT]: "Priminimas sukurti slaptažodį",
   },
   description: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "使用者尚未建立密碼時寄送。",
     [SUPPORTED_LANGUAGES.EN]: "Sent when a user needs to finish creating a password.",
     [SUPPORTED_LANGUAGES.PL]: "Wysyłane, gdy użytkownik musi dokończyć tworzenie hasła.",
     [SUPPORTED_LANGUAGES.DE]:

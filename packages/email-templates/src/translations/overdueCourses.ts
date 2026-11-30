@@ -40,6 +40,15 @@ export const getOverdueCoursesEmailTranslations = (
   courses: OverdueCoursesEmailCourse[],
 ) => {
   const labels: Record<SupportedLanguages, OverdueCoursesEmailLabels> = {
+    "zh-TW": {
+      heading: "有逾期課程的學員",
+      intro: "下列學員未在期限內完成課程：",
+      buttonText: "查看課程",
+      courseLabel: "課程",
+      groupLabel: "群組",
+      dueDateLabel: "截止日期",
+      studentsLabel: "學員",
+    },
     en: {
       heading: "Students with overdue courses",
       intro: "Some students did not finish their courses on time:",

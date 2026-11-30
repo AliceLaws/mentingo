@@ -1,9 +1,9 @@
 import { SUPPORTED_LANGUAGES } from "@repo/shared";
-import { cs, de, enUS, es, fr, lt, pl } from "date-fns/locale";
+import { cs, de, enUS, es, fr, lt, pl, zhTW } from "date-fns/locale";
 import { match } from "ts-pattern";
 
 export function getDateLocale(language: string) {
-  const locale = language.split("-")[0];
+  const locale = language === SUPPORTED_LANGUAGES.ZH_TW ? language : language.split("-")[0];
 
   return match(locale)
     .with(SUPPORTED_LANGUAGES.PL, () => pl)
@@ -12,5 +12,6 @@ export function getDateLocale(language: string) {
     .with(SUPPORTED_LANGUAGES.LT, () => lt)
     .with(SUPPORTED_LANGUAGES.ES, () => es)
     .with(SUPPORTED_LANGUAGES.FR, () => fr)
+    .with(SUPPORTED_LANGUAGES.ZH_TW, () => zhTW)
     .otherwise(() => enUS);
 }

@@ -8,6 +8,7 @@ export const getAnnouncementEmailTranslations = (
   content: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": { heading: title, paragraphs: [content], buttonText: "查看通知" },
     en: {
       heading: title,
       paragraphs: [content],

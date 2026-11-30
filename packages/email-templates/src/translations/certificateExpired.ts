@@ -11,6 +11,16 @@ export const getCertificateExpiredEmailTranslations = (
   const isManualReset = reason === CERTIFICATE_ARCHIVE_REASONS.MANUAL_RESET;
 
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: isManualReset ? "證書已重設" : "證書已到期",
+      paragraphs: [
+        isManualReset
+          ? `管理員已重設你的「${courseName}」證書。`
+          : `你的「${courseName}」證書已到期。`,
+        "證書已封存，課程進度也已重設。重新完成課程即可取得新證書。",
+      ],
+      buttonText: "開啟課程",
+    },
     en: {
       heading: isManualReset ? "Certificate reset" : "Certificate expired",
       paragraphs: [

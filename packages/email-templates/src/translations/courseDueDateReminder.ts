@@ -6,6 +6,7 @@ const getDaysLabel = (language: SupportedLanguages, daysBeforeDueDate: number) =
 
   if (Number.isNaN(normalizedDaysBeforeDueDate)) {
     const labels: Record<SupportedLanguages, string> = {
+      "zh-TW": "近期",
       en: "soon",
       pl: "wkrótce",
       de: "bald",
@@ -20,6 +21,7 @@ const getDaysLabel = (language: SupportedLanguages, daysBeforeDueDate: number) =
 
   if (normalizedDaysBeforeDueDate === 1) {
     const labels: Record<SupportedLanguages, string> = {
+      "zh-TW": "明天",
       en: "tomorrow",
       pl: "jutro",
       de: "morgen",
@@ -34,6 +36,7 @@ const getDaysLabel = (language: SupportedLanguages, daysBeforeDueDate: number) =
 
   if (normalizedDaysBeforeDueDate === 0) {
     const labels: Record<SupportedLanguages, string> = {
+      "zh-TW": "今天",
       en: "today",
       pl: "dziś",
       de: "heute",
@@ -47,6 +50,7 @@ const getDaysLabel = (language: SupportedLanguages, daysBeforeDueDate: number) =
   }
 
   const labels: Record<SupportedLanguages, string> = {
+    "zh-TW": `${normalizedDaysBeforeDueDate} 天後`,
     en: `in ${normalizedDaysBeforeDueDate} days`,
     pl: `za ${normalizedDaysBeforeDueDate} ${normalizedDaysBeforeDueDate === 1 ? "dzień" : "dni"}`,
     de: `in ${daysBeforeDueDate} Tagen`,
@@ -68,6 +72,11 @@ export const getCourseDueDateReminderEmailTranslations = (
   const daysLabel = getDaysLabel(language, daysBeforeDueDate);
 
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "課程即將到期",
+      paragraphs: [`「${courseName}」將於${daysLabel}截止，請記得完成。`],
+      buttonText: "開啟課程",
+    },
     en: {
       heading: "Course deadline approaching",
       paragraphs: [`The deadline to complete course "${courseName}" is ${daysLabel}.`],

@@ -1201,6 +1201,10 @@
                 {
                   "const": "fr",
                   "type": "string"
+                },
+                {
+                  "const": "zh-TW",
+                  "type": "string"
                 }
               ]
             }
@@ -1620,6 +1624,10 @@
                 },
                 {
                   "const": "fr",
+                  "type": "string"
+                },
+                {
+                  "const": "zh-TW",
                   "type": "string"
                 }
               ]
@@ -2396,6 +2404,10 @@
               },
               {
                 "const": "fr",
+                "type": "string"
+              },
+              {
+                "const": "zh-TW",
                 "type": "string"
               }
             ]
@@ -3421,6 +3433,10 @@
               {
                 "const": "fr",
                 "type": "string"
+              },
+              {
+                "const": "zh-TW",
+                "type": "string"
               }
             ]
           }
@@ -3640,6 +3656,10 @@
                       {
                         "const": "fr",
                         "type": "string"
+                      },
+                      {
+                        "const": "zh-TW",
+                        "type": "string"
                       }
                     ]
                   }
@@ -3672,6 +3692,10 @@
                     },
                     {
                       "const": "fr",
+                      "type": "string"
+                    },
+                    {
+                      "const": "zh-TW",
                       "type": "string"
                     }
                   ]
@@ -4022,6 +4046,10 @@
                     {
                       "const": "fr",
                       "type": "string"
+                    },
+                    {
+                      "const": "zh-TW",
+                      "type": "string"
                     }
                   ]
                 },
@@ -4055,6 +4083,10 @@
                       },
                       {
                         "const": "fr",
+                        "type": "string"
+                      },
+                      {
+                        "const": "zh-TW",
                         "type": "string"
                       }
                     ]

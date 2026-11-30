@@ -8,6 +8,7 @@ export function getLocalizedUserMentionTitleAnnouncement(mentioningUserFullName:
     lt: `${mentioningUserFullName} paminėjo jus`,
     cs: `${mentioningUserFullName} vás zmínil`,
     es: `${mentioningUserFullName} te mencionó`,
+    "zh-TW": `${mentioningUserFullName} 提及了你`,
     fr: `${mentioningUserFullName} vous a mentionné(e)`,
   };
   return title;

@@ -126,6 +126,19 @@ const certificateTranslations = {
     expiryDate: "Caduca",
     signature: "Firma",
   },
+  "zh-TW": {
+    certificate: "證書",
+    courseCompletion: "完成培訓",
+    certifyThat: "茲證明",
+    successfulCompletion: {
+      [CERTIFICATE_KIND.COURSE]: "已完成課程",
+      [CERTIFICATE_KIND.LEARNING_PATH]: "已完成學習路徑",
+    },
+    confirmation: "特此證明已完成指定的培訓內容。",
+    date: "日期",
+    expiryDate: "有效期限",
+    signature: "簽名",
+  },
   fr: {
     certificate: "CERTIFICAT",
     courseCompletion: "DE RÉUSSITE DU COURS",

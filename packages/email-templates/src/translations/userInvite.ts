@@ -6,6 +6,14 @@ export const getUserInviteEmailTranslations = (
   invitedByUserName: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "你收到邀請了",
+      paragraphs: [
+        "你好！👋",
+        `${invitedByUserName} 邀請你加入學習平台。按下下方按鈕開始提升技能。`,
+      ],
+      buttonText: "立即加入",
+    },
     en: {
       heading: "You're invited",
       paragraphs: [

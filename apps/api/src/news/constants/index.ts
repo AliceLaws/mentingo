@@ -6,4 +6,5 @@ export const baseNewsTitle = {
   cs: "Nezařazené zprávy",
   es: "Noticia sin título",
   fr: "Actualité sans titre",
+  "zh-TW": "未命名消息",
 };

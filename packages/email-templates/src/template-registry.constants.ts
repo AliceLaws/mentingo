@@ -5,6 +5,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
   LocalizedEmailValue<string>
 > = {
   WELCOME: {
+    "zh-TW": "歡迎通知",
     en: "Welcome",
     pl: "Powitanie",
     de: "Willkommen",
@@ -14,6 +15,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Bienvenue",
   },
   PASSWORD_RECOVERY: {
+    "zh-TW": "重設密碼",
     en: "Password recovery",
     pl: "Odzyskiwanie hasła",
     de: "Passwortwiederherstellung",
@@ -23,6 +25,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Récupération du mot de passe",
   },
   PASSWORD_REMINDER: {
+    "zh-TW": "建立密碼提醒",
     en: "Password creation reminder",
     pl: "Przypomnienie o utworzeniu hasła",
     de: "Erinnerung zur Passworterstellung",
@@ -32,6 +35,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Rappel de création du mot de passe",
   },
   USER_INVITE: {
+    "zh-TW": "使用者邀請",
     en: "User invitation",
     pl: "Zaproszenie użytkownika",
     de: "Benutzereinladung",
@@ -41,6 +45,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Invitation d’un utilisateur",
   },
   USER_FIRST_LOGIN: {
+    "zh-TW": "首次登入",
     en: "First login",
     pl: "Pierwsze logowanie",
     de: "Erste Anmeldung",
@@ -50,6 +55,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Première connexion",
   },
   USER_ASSIGNED_TO_COURSE: {
+    "zh-TW": "課程指派",
     en: "Course assignment",
     pl: "Przypisanie do kursu",
     de: "Kurszuweisung",
@@ -59,6 +65,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Affectation à un cours",
   },
   USER_SHORT_INACTIVITY: {
+    "zh-TW": "近期未活動提醒",
     en: "Short inactivity reminder",
     pl: "Przypomnienie o krótkiej nieaktywności",
     de: "Erinnerung bei kurzer Inaktivität",
@@ -68,6 +75,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Rappel d’inactivité courte",
   },
   USER_LONG_INACTIVITY: {
+    "zh-TW": "長時間未活動提醒",
     en: "Long inactivity reminder",
     pl: "Przypomnienie o długiej nieaktywności",
     de: "Erinnerung bei längerer Inaktivität",
@@ -77,6 +85,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Rappel d’inactivité prolongée",
   },
   USER_FINISHED_CHAPTER: {
+    "zh-TW": "章節完成通知",
     en: "Chapter completion",
     pl: "Ukończenie rozdziału",
     de: "Kapitelabschluss",
@@ -86,6 +95,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Achèvement du chapitre",
   },
   USER_FINISHED_COURSE: {
+    "zh-TW": "課程完成通知",
     en: "Course completion",
     pl: "Ukończenie kursu",
     de: "Kursabschluss",
@@ -95,6 +105,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Achèvement du cours",
   },
   CERTIFICATE_EXPIRATION_WARNING: {
+    "zh-TW": "證書即將到期提醒",
     en: "Certificate expiration warning",
     pl: "Ostrzeżenie o wygaśnięciu certyfikatu",
     de: "Warnung vor Zertifikatsablauf",
@@ -104,6 +115,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Avertissement d’expiration du certificat",
   },
   CERTIFICATE_EXPIRED: {
+    "zh-TW": "證書已到期",
     en: "Certificate expired",
     pl: "Certyfikat wygasł",
     de: "Zertifikat abgelaufen",
@@ -113,6 +125,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Certificat expiré",
   },
   ADMIN_NEW_USER: {
+    "zh-TW": "新使用者通知",
     en: "New user notification",
     pl: "Powiadomienie o nowym użytkowniku",
     de: "Benachrichtigung über neuen Benutzer",
@@ -122,6 +135,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Notification de nouvel utilisateur",
   },
   ADMIN_FINISHED_COURSE: {
+    "zh-TW": "課程完成通知",
     en: "Admin course completion notification",
     pl: "Powiadomienie administratora o ukończeniu kursu",
     de: "Administratorbenachrichtigung zum Kursabschluss",
@@ -131,6 +145,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Notification à l’administrateur de l’achèvement du cours",
   },
   ADMIN_OVERDUE_COURSES: {
+    "zh-TW": "課程逾期通知",
     en: "Overdue courses notification",
     pl: "Powiadomienie o zaległych kursach",
     de: "Benachrichtigung über überfällige Kurse",
@@ -140,6 +155,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Notification de cours en retard",
   },
   COURSE_DUE_DATE_REMINDER: {
+    "zh-TW": "課程期限提醒",
     en: "Course due-date reminder",
     pl: "Przypomnienie o terminie kursu",
     de: "Erinnerung an den Kurstermin",
@@ -149,6 +165,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Rappel de l’échéance du cours",
   },
   MAGIC_LINK: {
+    "zh-TW": "免密碼登入連結",
     en: "Magic link",
     pl: "Link do logowania",
     de: "Anmeldelink",
@@ -158,6 +175,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Lien de connexion",
   },
   COURSE_CHAT_MENTION: {
+    "zh-TW": "課程聊天室提及通知",
     en: "Course chat mention",
     pl: "Wzmianka na czacie kursu",
     de: "Erwähnung im Kurschat",
@@ -167,6 +185,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Mention dans le chat du cours",
   },
   ANNOUNCEMENT: {
+    "zh-TW": "公告",
     en: "Announcement",
     pl: "Ogłoszenie",
     de: "Ankündigung",
@@ -176,6 +195,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Annonce",
   },
   LIVE_TRAINING_STARTED: {
+    "zh-TW": "直播培訓已開始",
     en: "Live training started",
     pl: "Szkolenie na żywo rozpoczęte",
     de: "Live-Schulung gestartet",
@@ -185,6 +205,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Formation en direct commencée",
   },
   LIVE_TRAINING_REMINDER: {
+    "zh-TW": "直播培訓提醒",
     en: "Live training reminder",
     pl: "Przypomnienie o szkoleniu na żywo",
     de: "Erinnerung an die Live-Schulung",
@@ -194,6 +215,7 @@ export const EMAIL_TEMPLATE_NAMES: Record<
     fr: "Rappel de formation en direct",
   },
   LIVE_TRAINING_ENDED: {
+    "zh-TW": "直播培訓已結束",
     en: "Live training ended",
     pl: "Szkolenie na żywo zakończone",
     de: "Live-Schulung beendet",

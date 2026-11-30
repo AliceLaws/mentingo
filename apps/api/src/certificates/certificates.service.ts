@@ -977,6 +977,11 @@ export class CertificatesService implements OnModuleDestroy {
         pageTitle: `Certificat de réussite du cours « ${context.certificate.courseTitle} »`,
         pageDescription: `${context.certificate.fullName} a terminé le cours « ${context.certificate.courseTitle} » et obtenu un certificat.`,
       },
+      "zh-TW": {
+        openLabel: "開啟平台",
+        pageTitle: `「${context.certificate.courseTitle}」課程完訓證書`,
+        pageDescription: `${context.certificate.fullName} 已完成「${context.certificate.courseTitle}」課程並取得證書。`,
+      },
     } as const satisfies Record<
       SupportedLanguages,
       { openLabel: string; pageTitle: string; pageDescription: string }

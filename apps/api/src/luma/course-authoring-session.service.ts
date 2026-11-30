@@ -52,6 +52,10 @@ export class CourseAuthoringSessionService {
 
   /** Prepares identities and native context before creating a durable authoring session. */
   async open(courseId: UUIDType, input: CreateAuthoringSessionBody, actor: CurrentUserType) {
+    const { language } = input;
+    if (language === "zh-TW")
+      throw new BadRequestException("courseAuthoring.errors.unsupportedLanguage");
+
     await this.context.prepareBlockIdentities(courseId, input.language, actor);
     const context = await this.context.getContext(courseId, { language: input.language }, actor);
     const client = await this.lumaService.getLumaClient();
@@ -61,7 +65,7 @@ export class CourseAuthoringSessionService {
           commandId: input.commandId,
           courseId,
           actorId: actor.userId,
-          language: input.language,
+          language,
           context,
         }),
       ),

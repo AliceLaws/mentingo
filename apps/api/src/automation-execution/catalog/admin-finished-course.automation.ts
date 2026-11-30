@@ -10,6 +10,7 @@ import type { BuiltInAutomationDefinition } from "../automation-execution.types"
 export const adminFinishedCourseAutomation: BuiltInAutomationDefinition = {
   eventKind: AUTOMATION_EVENT_KINDS.ADMIN_FINISHED_COURSE,
   name: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "課程完成通知",
     [SUPPORTED_LANGUAGES.EN]: "Admin course completion notification",
     [SUPPORTED_LANGUAGES.PL]: "Powiadomienie administratora o ukończeniu kursu",
     [SUPPORTED_LANGUAGES.DE]: "Benachrichtigung an Administratoren zum Kursabschluss",
@@ -19,6 +20,7 @@ export const adminFinishedCourseAutomation: BuiltInAutomationDefinition = {
     [SUPPORTED_LANGUAGES.LT]: "Pranešimas administratoriams apie kurso užbaigimą",
   },
   description: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "學員完成課程時通知管理員。",
     [SUPPORTED_LANGUAGES.EN]: "Sent to administrators when a learner completes a course.",
     [SUPPORTED_LANGUAGES.PL]: "Wysyłane do administratorów, gdy uczestnik ukończy kurs.",
     [SUPPORTED_LANGUAGES.DE]:

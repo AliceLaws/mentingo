@@ -9,6 +9,7 @@ export const getCourseChatMentionEmailHeading = (language: SupportedLanguages) =
       lt: "Buvote paminėti kurso pokalbyje",
       cs: "Byl(a) jste zmíněn(a) v chatu kurzu",
       es: "Te han mencionado en el chat del curso",
+      "zh-TW": "有人在課程聊天室提及你",
       fr: "Vous avez été mentionné(e) dans la discussion du cours",
     }) satisfies Record<SupportedLanguages, string>
   )[language];
@@ -22,6 +23,7 @@ export const getCourseChatMentionEmailButtonText = (language: SupportedLanguages
       lt: "Atidaryti kurso diskusiją",
       cs: "Otevřít diskuzi kurzu",
       es: "Abrir debate del curso",
+      "zh-TW": "開啟課程討論",
       fr: "Ouvrir la discussion du cours",
     }) satisfies Record<SupportedLanguages, string>
   )[language];
@@ -59,6 +61,10 @@ export const getCourseChatMentionEmailParagraphs = (
     es: [
       `Hola ${params.recipientName}, ${params.authorName} te ha mencionado en ${params.courseName}.`,
       `"${params.messageContent}"`,
+    ],
+    "zh-TW": [
+      `${params.recipientName}，你好！${params.authorName} 在「${params.courseName}」提及你。`,
+      `「${params.messageContent}」`,
     ],
     fr: [
       `Bonjour ${params.recipientName}, ${params.authorName} vous a mentionné(e) dans ${params.courseName}.`,
