@@ -1,4 +1,5 @@
 import { Loader2 } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import { match } from "ts-pattern";
 
 import { RichTextUploadQueue } from "~/components/RichText/RichTextUploadQueue";
@@ -17,11 +18,12 @@ import { TOAST_HANDLES } from "../../../e2e/data/common/handles";
 import { Icon } from "../Icon";
 
 export function Toaster() {
+  const { t } = useTranslation();
   const { toasts } = useToast();
   const { items, clearFinished, remove } = useRichTextUploadQueue();
 
   return (
-    <ToastProvider>
+    <ToastProvider label={t("navigationSideBar.notifications")}>
       {toasts.map(function ({ id, title, description, action, ...props }) {
         return (
           <Toast key={id} data-testid={TOAST_HANDLES.ROOT} {...props}>

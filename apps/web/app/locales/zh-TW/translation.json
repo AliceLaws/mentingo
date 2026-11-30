@@ -1061,6 +1061,7 @@
     "promotionCodes": "優惠代碼",
     "manage": "管理",
     "ariaLabels": {
+      "goToHomepage": "前往首頁",
       "goToAvailableCourses": "前往可用課程"
     },
     "qa": "問答",

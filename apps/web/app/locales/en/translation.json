@@ -1061,6 +1061,7 @@
     "promotionCodes": "Promotion Codes",
     "manage": "Manage",
     "ariaLabels": {
+      "goToHomepage": "Go to homepage",
       "goToAvailableCourses": "Go to available courses"
     },
     "qa": "Q&A",
