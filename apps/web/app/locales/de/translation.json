@@ -2786,6 +2786,12 @@
       "language": "Wählen Sie eine Sprache aus",
       "managedGroups": "Verwaltete Gruppen auswählen"
     },
+    "validation": {
+      "firstNameRequired": "Bitte geben Sie einen Vornamen ein.",
+      "lastNameRequired": "Bitte geben Sie einen Nachnamen ein.",
+      "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "roleRequired": "Bitte wählen Sie mindestens eine Rolle aus."
+    },
     "field": {
       "firstName": "Vorname",
       "lastName": "Nachname",

@@ -2788,6 +2788,12 @@
       "language": "Select a language",
       "managedGroups": "Select managed groups"
     },
+    "validation": {
+      "firstNameRequired": "Enter a first name.",
+      "lastNameRequired": "Enter a last name.",
+      "invalidEmail": "Enter a valid email address.",
+      "roleRequired": "Select at least one role."
+    },
     "field": {
       "firstName": "First name",
       "lastName": "Last name",

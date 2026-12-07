@@ -3367,6 +3367,12 @@
       "language": "選擇語言",
       "managedGroups": "選擇要管理的群組"
     },
+    "validation": {
+      "firstNameRequired": "請輸入名字。",
+      "lastNameRequired": "請輸入姓氏。",
+      "invalidEmail": "請輸入有效的電子郵件地址。",
+      "roleRequired": "請至少選擇一個角色。"
+    },
     "field": {
       "firstName": "名字",
       "lastName": "姓氏",

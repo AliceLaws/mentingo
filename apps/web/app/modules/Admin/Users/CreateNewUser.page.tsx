@@ -40,20 +40,22 @@ const createUserFormSchema = (t: TFunction) =>
   z.object({
     firstName: z
       .string()
-      .min(2, "First name must be at least 2 characters.")
+      .trim()
+      .min(1, t("adminUserView.validation.firstNameRequired"))
       .max(
         MAX_USER_NAME_LENGTH,
         t("common.validation.nameMaxLength", { max: MAX_USER_NAME_LENGTH }),
       ),
     lastName: z
       .string()
-      .min(2, "Last name must be at least 2 characters.")
+      .trim()
+      .min(1, t("adminUserView.validation.lastNameRequired"))
       .max(
         MAX_USER_NAME_LENGTH,
         t("common.validation.nameMaxLength", { max: MAX_USER_NAME_LENGTH }),
       ),
-    email: z.string().email("Please enter a valid email address."),
-    roleSlugs: z.array(z.string()).min(1, "Please select at least one role."),
+    email: z.string().email(t("adminUserView.validation.invalidEmail")),
+    roleSlugs: z.array(z.string()).min(1, t("adminUserView.validation.roleRequired")),
     language: z.nativeEnum(SUPPORTED_LANGUAGES),
     managedGroupIds: z.array(z.string()).optional(),
   });
@@ -72,6 +74,7 @@ export default function CreateNewUserPage() {
 
   const form = useForm<FormValues>({
     resolver: zodResolver(createUserFormSchema(t)),
+    mode: "onTouched",
     defaultValues: {
       firstName: "",
       lastName: "",

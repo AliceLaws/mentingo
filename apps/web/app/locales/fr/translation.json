@@ -2781,6 +2781,12 @@
       "language": "Sélectionnez une langue",
       "managedGroups": "Sélectionnez les groupes gérés"
     },
+    "validation": {
+      "firstNameRequired": "Saisissez un prénom.",
+      "lastNameRequired": "Saisissez un nom de famille.",
+      "invalidEmail": "Saisissez une adresse e-mail valide.",
+      "roleRequired": "Sélectionnez au moins un rôle."
+    },
     "field": {
       "firstName": "Prénom",
       "lastName": "Nom de famille",

@@ -3039,6 +3039,12 @@
       "language": "Wybierz język",
       "managedGroups": "Wybierz zarządzane grupy"
     },
+    "validation": {
+      "firstNameRequired": "Wpisz imię.",
+      "lastNameRequired": "Wpisz nazwisko.",
+      "invalidEmail": "Wpisz prawidłowy adres e-mail.",
+      "roleRequired": "Wybierz co najmniej jedną rolę."
+    },
     "field": {
       "firstName": "Imię",
       "lastName": "Nazwisko",

@@ -21,9 +21,10 @@ export function Toaster() {
   const { t } = useTranslation();
   const { toasts } = useToast();
   const { items, clearFinished, remove } = useRichTextUploadQueue();
+  const notificationsLabel = t("navigationSideBar.notifications");
 
   return (
-    <ToastProvider label={t("navigationSideBar.notifications")}>
+    <ToastProvider label={notificationsLabel}>
       {toasts.map(function ({ id, title, description, action, ...props }) {
         return (
           <Toast
@@ -60,6 +61,7 @@ export function Toaster() {
       })}
       <ToastViewport
         data-testid={TOAST_HANDLES.VIEWPORT}
+        label={`${notificationsLabel} ({hotkey})`}
         queueSlot={
           <RichTextUploadQueue
             items={items}

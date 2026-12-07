@@ -2786,6 +2786,12 @@
       "language": "Pasirinkite kalbą",
       "managedGroups": "Pasirinkite valdomas grupes"
     },
+    "validation": {
+      "firstNameRequired": "Įveskite vardą.",
+      "lastNameRequired": "Įveskite pavardę.",
+      "invalidEmail": "Įveskite galiojantį el. pašto adresą.",
+      "roleRequired": "Pasirinkite bent vieną vaidmenį."
+    },
     "field": {
       "firstName": "Vardas",
       "lastName": "Pavardė",

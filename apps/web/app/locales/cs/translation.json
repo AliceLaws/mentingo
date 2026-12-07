@@ -2792,6 +2792,12 @@
       "language": "Vyberte jazyk",
       "managedGroups": "Vyberte spravované skupiny"
     },
+    "validation": {
+      "firstNameRequired": "Zadejte jméno.",
+      "lastNameRequired": "Zadejte příjmení.",
+      "invalidEmail": "Zadejte platnou e-mailovou adresu.",
+      "roleRequired": "Vyberte alespoň jednu roli."
+    },
     "field": {
       "firstName": "Křestní jméno",
       "lastName": "Příjmení",
