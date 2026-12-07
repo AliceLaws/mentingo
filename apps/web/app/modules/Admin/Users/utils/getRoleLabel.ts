@@ -14,11 +14,10 @@ const SYSTEM_ROLE_TRANSLATION_KEYS = {
 
 export const getRoleLabel = (roleSlug: string, t: TFunction, roles?: RoleOption[]): string => {
   const role = roles?.find((item) => item.slug === roleSlug);
-  const translationKey =
-    SYSTEM_ROLE_TRANSLATION_KEYS[roleSlug as keyof typeof SYSTEM_ROLE_TRANSLATION_KEYS];
 
-  if (role?.isSystem && translationKey) {
-    return t(translationKey);
+  // A user's existing system roles can be absent from the list of assignable roles.
+  if (role?.isSystem !== false && Object.hasOwn(SYSTEM_ROLE_TRANSLATION_KEYS, roleSlug)) {
+    return t(SYSTEM_ROLE_TRANSLATION_KEYS[roleSlug as SystemRoleSlug]);
   }
 
   return role?.name || roleSlug;

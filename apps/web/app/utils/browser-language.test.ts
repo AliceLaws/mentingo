@@ -1,6 +1,8 @@
+import { SYSTEM_ROLE_SLUGS } from "@repo/shared";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import i18n from "i18n";
+import { getRoleLabel } from "~/modules/Admin/Users/utils/getRoleLabel";
 
 import { detectBrowserLanguage } from "./browser-language";
 import { getDateLocale } from "./getDateLocale";
@@ -46,5 +48,23 @@ describe("Traditional Chinese interface translations", () => {
     expect(translate("dashboardHome.title")).toBe("我的儀表板");
     expect(translate("learningPathsView.hero.coursesCount", { count: 1 })).toBe("1 門課程");
     expect(translate("learningPathsView.hero.coursesCount", { count: 4 })).toBe("4 門課程");
+  });
+
+  it("localizes an existing trainer role even when it cannot be assigned", () => {
+    const assignableRoles = [
+      { id: "student-id", slug: SYSTEM_ROLE_SLUGS.STUDENT, name: "Student", isSystem: true },
+    ];
+
+    expect(getRoleLabel(SYSTEM_ROLE_SLUGS.TRAINER, translate, assignableRoles)).toBe("講師");
+    expect(getRoleLabel(SYSTEM_ROLE_SLUGS.STUDENT, translate, assignableRoles)).toBe("學員");
+  });
+
+  it("preserves display names for custom roles and falls back to unknown role identifiers", () => {
+    const customRoles = [
+      { id: "custom-id", slug: SYSTEM_ROLE_SLUGS.TRAINER, name: "區域培訓人員", isSystem: false },
+    ];
+
+    expect(getRoleLabel(SYSTEM_ROLE_SLUGS.TRAINER, translate, customRoles)).toBe("區域培訓人員");
+    expect(getRoleLabel("constructor", translate, customRoles)).toBe("constructor");
   });
 });

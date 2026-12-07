@@ -10,6 +10,7 @@ type UserMultiSelectProps = {
   placeholder: string;
   testId?: string;
   getOptionTestId?: (option: Option) => string;
+  getSelectedLabel?: (value: string) => string;
   emptyIndicator?: ReactNode;
 };
 
@@ -20,6 +21,7 @@ export const UserMultiSelect = ({
   placeholder,
   testId,
   getOptionTestId,
+  getSelectedLabel,
   emptyIndicator,
 }: UserMultiSelectProps) => (
   <MultipleSelector
@@ -27,7 +29,12 @@ export const UserMultiSelect = ({
     getOptionTestId={getOptionTestId}
     value={value.map((selectedValue) => {
       const option = options.find(({ value: optionValue }) => optionValue === selectedValue);
-      return option ?? { value: selectedValue, label: selectedValue };
+      return (
+        option ?? {
+          value: selectedValue,
+          label: getSelectedLabel?.(selectedValue) ?? selectedValue,
+        }
+      );
     })}
     options={options}
     onChange={(selectedOptions) => onChange(selectedOptions.map(({ value }) => value))}

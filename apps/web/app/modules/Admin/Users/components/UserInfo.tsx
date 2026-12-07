@@ -69,7 +69,7 @@ export const UserInfo = ({ name, control, isEditing, user }: UserInfoType) => {
       case "managedGroupIds":
         return (user.managedGroups ?? []).map((group) => group.name).join(", ");
       case "roleSlugs":
-        return user.roleSlugs.join(", ");
+        return user.roleSlugs.map((roleSlug) => getRoleLabel(roleSlug, t, roles)).join(", ");
       case "firstName":
         return user.firstName;
       case "lastName":
@@ -117,6 +117,7 @@ export const UserInfo = ({ name, control, isEditing, user }: UserInfoType) => {
               <UserMultiSelect
                 testId={USER_PAGE_HANDLES.ROLE_SELECT}
                 getOptionTestId={(option) => USER_PAGE_HANDLES.roleOption(option.value)}
+                getSelectedLabel={(roleSlug) => getRoleLabel(roleSlug, t, roles)}
                 value={(field.value as string[] | undefined) ?? []}
                 options={roles.map((role) => ({
                   value: role.slug,
