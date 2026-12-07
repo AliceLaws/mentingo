@@ -32,6 +32,16 @@ describe("Traditional Chinese interface translations", () => {
     expect(i18n.getFixedT("en")("common.languages.zh-TW")).toBe("繁體中文（台灣）");
   });
 
+  it("localizes the new navigation, quiz grading, and discussion labels", () => {
+    expect(translate("navigationSideBar.skipToContent")).toBe("跳至主要內容");
+    expect(translate("quizGrading.title")).toBe("測驗批改");
+    expect(translate("quizGrading.status.pending")).toBe("待批改");
+    expect(translate("quizGrading.filters.allCourses")).toBe("所有課程");
+    expect(translate("quizGrading.points", { points: 8, max: 10 })).toBe("分數：8／10");
+    expect(translate("forum.courseDiscussions.messages", { count: 3 })).toBe("3 則訊息");
+    expect(translate("directorySync.form.scopeTypes.groups")).toBe("選取群組的成員");
+  });
+
   it("uses Taiwanese wording and interpolates counts", () => {
     expect(translate("dashboardHome.title")).toBe("我的儀表板");
     expect(translate("learningPathsView.hero.coursesCount", { count: 1 })).toBe("1 門課程");
