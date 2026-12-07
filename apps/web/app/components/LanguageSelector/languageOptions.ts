@@ -1,4 +1,5 @@
-import type { SupportedLanguages } from "@repo/shared";
+import { SUPPORTED_LANGUAGES, type SupportedLanguages } from "@repo/shared";
+
 import type { IconName } from "~/types/shared";
 
 export type LanguageOption = {
@@ -15,4 +16,9 @@ export const languageOptions: LanguageOption[] = [
   { key: "lt", iconName: "LT", translationKey: "changeUserLanguageView.options.lithuanian" },
   { key: "es", iconName: "ES", translationKey: "changeUserLanguageView.options.spanish" },
   { key: "fr", iconName: "FR", translationKey: "changeUserLanguageView.options.french" },
+  {
+    key: SUPPORTED_LANGUAGES.ZH_TW,
+    iconName: "Languages",
+    translationKey: "common.languages.zh-TW",
+  },
 ];

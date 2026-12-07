@@ -45,3 +45,33 @@ for (const role of [USER_ROLE.admin, USER_ROLE.student]) {
     });
   });
 }
+
+test("learner switches to Traditional Chinese and keeps it after reload", async ({
+  apiClient,
+  cleanup,
+  withWorkerPage,
+}) => {
+  await withWorkerPage(USER_ROLE.student, async ({ page }) => {
+    const originalLanguage = await getUserLanguage(apiClient);
+    const traditionalChinese = SUPPORTED_LANGUAGES.ZH_TW;
+
+    cleanup.add(async () => {
+      await apiClient.api.settingsControllerUpdateUserSettings({
+        language: originalLanguage ?? SUPPORTED_LANGUAGES.EN,
+      });
+    });
+
+    await openSettingsPageFlow(page);
+    await selectInterfaceLanguageFlow(page, traditionalChinese);
+    await expect.poll(() => getUserLanguage(apiClient)).toBe(traditionalChinese);
+
+    await page.reload();
+    await expect(page.locator("html")).toHaveAttribute("lang", traditionalChinese);
+    await expect(page.getByTestId(SETTINGS_PAGE_HANDLES.LANGUAGE_SELECT)).toHaveText(
+      "繁體中文（台灣）",
+    );
+
+    await prepareNavigationPageFlow(page);
+    await expect(page.getByTestId(NAVIGATION_HANDLES.COURSES_LINK)).toHaveText("課程");
+  });
+});

@@ -8,6 +8,7 @@ export const baseNewsTitle = {
   cs: "Nezařazené zprávy",
   es: "Noticia sin título",
   fr: "Actualité sans titre",
+  "zh-TW": "未命名消息",
 } satisfies Record<SupportedLanguages, string>;
 
 /** The news feed shows a larger first page, so later pages start after it. */

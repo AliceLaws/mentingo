@@ -3,6 +3,11 @@ import { EmailContent } from "types";
 
 export const getWelcomeEmailTranslations = (language: SupportedLanguages) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "歡迎加入",
+      paragraphs: ["很高興你來了！🙂", "你的帳號已建立完成。來看看有哪些課程可以學習。"],
+      buttonText: "查看課程",
+    },
     en: {
       heading: "Welcome",
       paragraphs: [

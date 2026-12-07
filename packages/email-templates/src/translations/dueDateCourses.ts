@@ -151,6 +151,25 @@ const DUE_DATE_COURSES_COPY: Record<SupportedLanguages, DueDateCoursesCopy> = {
     }),
     remainingCourses: (remainingCount) => `${remainingCount} autres`,
   },
+  "zh-TW": {
+    overdue: (courses) => ({
+      heading: "已有課程逾期",
+      paragraphs: [
+        `部分學員未在期限內完成以下課程：${courses}。`,
+        "開啟報表查看還有哪些學員尚未完成。",
+      ],
+      buttonText: "查看報表",
+    }),
+    atRisk: (courses, dueWithinDays) => ({
+      heading: "課程即將截止",
+      paragraphs: [
+        `以下課程將在 ${dueWithinDays} 天內截止，部分學員尚未完成：${courses}。`,
+        "開啟報表查看還有哪些學員尚未完成。",
+      ],
+      buttonText: "查看報表",
+    }),
+    remainingCourses: (remainingCount) => `其餘 ${remainingCount} 門課程`,
+  },
 };
 
 /** Names the courses with the most unfinished learners, counting the rest once at least two would be left over. */

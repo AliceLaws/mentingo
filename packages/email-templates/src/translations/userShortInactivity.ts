@@ -6,6 +6,7 @@ export const getUserShortInactivityEmailTranslations = (
   courseName?: string,
 ) => {
   const activityContext: Record<SupportedLanguages, string> = {
+    "zh-TW": courseName ? `課程「${courseName}」` : "平台",
     en: courseName ? `in ${courseName}` : "on platform",
     pl: courseName ? `w kursie ${courseName}` : "na platformie",
     de: courseName ? `im Kurs ${courseName}` : "auf der Plattform",
@@ -16,6 +17,14 @@ export const getUserShortInactivityEmailTranslations = (
   };
 
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "學習提醒",
+      paragraphs: [
+        "繼續學習。🔔",
+        `你已經 14 天沒有使用${activityContext["zh-TW"]}。現在就繼續學習吧。`,
+      ],
+      buttonText: courseName ? "繼續課程" : "開啟平台",
+    },
     en: {
       heading: "Reminder",
       paragraphs: [

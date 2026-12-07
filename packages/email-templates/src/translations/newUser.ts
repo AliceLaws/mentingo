@@ -3,6 +3,11 @@ import { EmailContent } from "types";
 
 export const getNewUserEmailTranslations = (language: SupportedLanguages, userName: string) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "新使用者資料",
+      paragraphs: ["你好！🧑‍💻", `${userName} 已加入平台。你可以查看個人資料並指派課程。`],
+      buttonText: "查看個人資料",
+    },
     en: {
       heading: "New user profile",
       paragraphs: ["Hello! 🧑‍💻", `${userName} has joined. Review the profile and assign courses.`],

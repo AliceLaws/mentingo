@@ -10,6 +10,7 @@ import type { BuiltInAutomationDefinition } from "../automation-execution.types"
 export const adminCourseDueDatesAtRiskAutomation: BuiltInAutomationDefinition = {
   eventKind: AUTOMATION_EVENT_KINDS.ADMIN_COURSE_DUE_DATES_AT_RISK,
   name: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "課程即將截止提醒",
     [SUPPORTED_LANGUAGES.EN]: "Course due dates at risk",
     [SUPPORTED_LANGUAGES.PL]: "Zagrożone terminy kursów",
     [SUPPORTED_LANGUAGES.DE]: "Gefährdete Kursfristen",
@@ -19,6 +20,8 @@ export const adminCourseDueDatesAtRiskAutomation: BuiltInAutomationDefinition = 
     [SUPPORTED_LANGUAGES.LT]: "Kursų terminams kyla grėsmė",
   },
   description: {
+    [SUPPORTED_LANGUAGES.ZH_TW]:
+      "有學員尚未完成課程時，在課程截止前五天通知管理員。每個截止日期只寄送一次。",
     [SUPPORTED_LANGUAGES.EN]:
       "Sent to administrators once per due date, five days before it, naming the courses that learners have not finished yet.",
     [SUPPORTED_LANGUAGES.PL]:

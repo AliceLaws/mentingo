@@ -3,6 +3,14 @@ import { EmailContent } from "types";
 
 export const getCreatePasswordReminderEmailTranslations = (language: SupportedLanguages) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "建立密碼提醒",
+      paragraphs: [
+        "你的帳號尚未設定完成。🔒",
+        "按下下方按鈕建立密碼，完成帳號設定。如果你已經建立密碼，可以略過這封信。",
+      ],
+      buttonText: "建立密碼",
+    },
     en: {
       heading: "Reminder",
       paragraphs: [

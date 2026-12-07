@@ -15,6 +15,10 @@ export const getTenantUserCapacityAlertTexts = (
 
   return match(alertLevel)
     .with(TENANT_USER_CAPACITY_ALERT_LEVELS.APPROACHING_LIMIT, () => ({
+      "zh-TW": {
+        title: "你的組織即將達到使用者上限",
+        message: `方案提供 ${maxUsers} 個名額，目前有 ${activeUsersCount} 位使用者啟用。請封存已不需存取平台的帳號，或聯絡支援以提高上限。`,
+      },
       en: {
         title: "Your organization is approaching its user limit",
         message: `${activeUsersCount} of the ${maxUsers} users in your plan are active. Archive users who no longer need access or contact support to raise the limit.`,
@@ -45,6 +49,10 @@ export const getTenantUserCapacityAlertTexts = (
       },
     }))
     .with(TENANT_USER_CAPACITY_ALERT_LEVELS.LIMIT_REACHED, () => ({
+      "zh-TW": {
+        title: "你的組織已達到使用者上限",
+        message: `目前有 ${activeUsersCount} 位使用者啟用，方案包含 ${maxUsers} 個名額。總人數最多可達 ${allowedUsersCount} 位，達到後將無法新增使用者。請聯絡支援以提高上限。`,
+      },
       en: {
         title: "Your organization has reached its user limit",
         message: `${activeUsersCount} users are active and your plan includes ${maxUsers}. You can have up to ${allowedUsersCount} users in total; after that, new users will be blocked. Contact support to raise the limit.`,
@@ -75,6 +83,10 @@ export const getTenantUserCapacityAlertTexts = (
       },
     }))
     .with(TENANT_USER_CAPACITY_ALERT_LEVELS.CAPACITY_FULL, () => ({
+      "zh-TW": {
+        title: "你的組織已無法新增使用者",
+        message: `${allowedUsersCount} 個名額已用完，無法新增使用者或解除封存。請封存已不需存取平台的帳號，或聯絡支援以提高上限。`,
+      },
       en: {
         title: "Your organization can't add more users",
         message: `All ${allowedUsersCount} user slots are in use, so users can't be added or unarchived. Archive users who no longer need access or contact support to raise the limit.`,
@@ -105,6 +117,10 @@ export const getTenantUserCapacityAlertTexts = (
       },
     }))
     .with(TENANT_USER_CAPACITY_ALERT_LEVELS.OVER_CAPACITY, () => ({
+      "zh-TW": {
+        title: "你的組織已超過使用者上限",
+        message: `目前有 ${activeUsersCount} 位使用者啟用，上限為 ${allowedUsersCount} 位。至少封存 ${excessUsersCount} 位使用者後，才能新增使用者或解除封存。若需要提高上限，請聯絡支援。`,
+      },
       en: {
         title: "Your organization has more users than its limit allows",
         message: `${activeUsersCount} users are active, but your limit is now ${allowedUsersCount}. Users can't be added or unarchived until at least ${excessUsersCount} users are archived. Contact support if you need a higher limit.`,

@@ -5,6 +5,7 @@ import type { SupportedLanguages } from "@repo/shared";
 export const QUIZ_GRADING_DIGEST_WINDOW_HOURS = 24;
 
 export const QUIZ_GRADED_ANNOUNCEMENT_TITLES: Record<SupportedLanguages, string> = {
+  "zh-TW": "你的測驗已批改",
   en: "Your quiz has been graded",
   pl: "Twój quiz został oceniony",
   de: "Dein Quiz wurde bewertet",
@@ -18,6 +19,8 @@ export const QUIZ_GRADED_ANNOUNCEMENT_CONTENTS: Record<
   SupportedLanguages,
   (lessonLink: string, courseName: string, score: number) => string
 > = {
+  "zh-TW": (lessonLink, courseName, score) =>
+    `批改人員已批改你在 ${lessonLink}（${courseName}）中的答案。你的分數是 ${score}%。`,
   en: (lessonLink, courseName, score) =>
     `A reviewer has graded your answers in ${lessonLink} (${courseName}). Your score: ${score}%.`,
   pl: (lessonLink, courseName, score) =>

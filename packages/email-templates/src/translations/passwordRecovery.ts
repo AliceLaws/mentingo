@@ -6,6 +6,11 @@ export const getPasswordRecoveryEmailTranslations = (
   name: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "重設密碼",
+      paragraphs: [`${name}，你好！你已要求重設密碼。🔑`, "按下下方按鈕即可重設密碼。"],
+      buttonText: "重設密碼",
+    },
     en: {
       heading: "Password Recovery",
       paragraphs: [

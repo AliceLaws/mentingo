@@ -6,6 +6,14 @@ export const getContentMarketplaceCourseUpdateEmailTranslations = (
   coursesWithNewVersion: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "課程市集有課程更新",
+      paragraphs: [
+        `以下課程已有新版本：${coursesWithNewVersion}。`,
+        "請開啟課程市集並同步課程，以取得最新版本。",
+      ],
+      buttonText: "開啟課程市集",
+    },
     en: {
       heading: "Course updates in the content marketplace",
       paragraphs: [

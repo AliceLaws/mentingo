@@ -8,6 +8,14 @@ export const getQuizAttemptGradedEmailTranslations = (
   score: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "你的測驗已批改",
+      paragraphs: [
+        `批改人員已批改你在 ${lessonName}（${courseName}）中的答案。`,
+        `你的分數是 ${score}%。`,
+      ],
+      buttonText: "查看結果",
+    },
     en: {
       heading: "Your quiz has been graded",
       paragraphs: [
@@ -75,6 +83,14 @@ export const getQuizGradingDigestEmailTranslations = (
   pendingAnswersCount: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "有答案待批改",
+      paragraphs: [
+        `過去 24 小時提交的新答案：${newAnswersCount} 筆。`,
+        `待批改的答案共 ${pendingAnswersCount} 筆。`,
+      ],
+      buttonText: "查看待批改答案",
+    },
     en: {
       heading: "Answers waiting for review",
       paragraphs: [

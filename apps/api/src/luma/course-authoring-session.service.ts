@@ -9,7 +9,12 @@ import {
   Injectable,
   Logger,
 } from "@nestjs/common";
-import { ALLOWED_LESSON_IMAGE_FILE_TYPES, PERMISSIONS, hasPermission } from "@repo/shared";
+import {
+  ALLOWED_LESSON_IMAGE_FILE_TYPES,
+  PERMISSIONS,
+  SUPPORTED_LANGUAGES,
+  hasPermission,
+} from "@repo/shared";
 import { Value } from "@sinclair/typebox/value";
 import { isAxiosError } from "axios";
 
@@ -100,6 +105,10 @@ export class CourseAuthoringSessionService {
 
   /** Prepares identities and native context before creating a durable authoring session. */
   async open(courseId: UUIDType, input: CreateAuthoringSessionBody, actor: CurrentUserType) {
+    const { language } = input;
+    if (language === SUPPORTED_LANGUAGES.ZH_TW)
+      throw new BadRequestException("courseAuthoring.errors.unsupportedLanguage");
+
     const handoff = await this.courseHandoff(input, actor);
     await this.context.prepareBlockIdentities(courseId, input.language, actor);
     const courseContext = await this.context.getContext(
@@ -116,7 +125,7 @@ export class CourseAuthoringSessionService {
           commandId: input.commandId,
           courseId,
           actorId: actor.userId,
-          language: input.language,
+          language,
           context,
         }),
       ),
@@ -137,6 +146,10 @@ export class CourseAuthoringSessionService {
 
   /** Allocates a private placeholder and binds it to one producer session. */
   async openDraft(input: CreateAuthoringSessionBody, actor: CurrentUserType) {
+    const { language } = input;
+    if (language === SUPPORTED_LANGUAGES.ZH_TW)
+      throw new BadRequestException("courseAuthoring.errors.unsupportedLanguage");
+
     const currentActor = await this.draftContext.authorize(actor);
     const handoff = await this.courseHandoff(input, currentActor);
     const draft = await this.drafts.open({
@@ -161,13 +174,17 @@ export class CourseAuthoringSessionService {
           commandId: input.commandId,
           courseId: draft.id,
           actorId: actor.userId,
-          language: input.language,
+          language,
           context: {
             draftCourse: true,
             ...(personRefs.length ? { personRefs } : {}),
             courseId: draft.id,
-            language: input.language,
-            categories,
+            language,
+            categories: categories.flatMap(({ language: categoryLanguage, ...category }) =>
+              categoryLanguage === SUPPORTED_LANGUAGES.ZH_TW
+                ? []
+                : [{ ...category, language: categoryLanguage }],
+            ),
             tenantPalette,
             canCreateCategory: hasPermission(currentActor.permissions, PERMISSIONS.CATEGORY_MANAGE),
           },

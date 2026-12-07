@@ -7,7 +7,6 @@ import {
 } from "@repo/shared";
 import { flexRender, getCoreRowModel, useReactTable } from "@tanstack/react-table";
 import { parseISO } from "date-fns";
-import { enUS, pl } from "date-fns/locale";
 import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -41,6 +40,7 @@ import {
 } from "~/modules/ActivityLogs/activityLogs.filters";
 import { ActivityLogAccordionRow } from "~/modules/ActivityLogs/components/ActivityLogAccordionRow";
 import { ActivityLogDateFilter } from "~/modules/ActivityLogs/components/ActivityLogDateFilter";
+import { getDateLocale } from "~/utils/getDateLocale";
 import { setPageTitle } from "~/utils/setPageTitle";
 
 import type { MetaFunction } from "@remix-run/react";
@@ -107,7 +107,7 @@ export default function ActivityLogsPage() {
   });
   const { search, filters, page, perPage } = tableState;
 
-  const calendarLocale = i18n.language.startsWith("pl") ? pl : enUS;
+  const calendarLocale = getDateLocale(i18n.language);
 
   const resourceType = isActivityLogResourceType(filters.resource) ? filters.resource : undefined;
   const actionTypes = useMemo(

@@ -1,3 +1,4 @@
+import zhTWLocale from "@fullcalendar/core/locales/zh-tw";
 import dayGridPlugin from "@fullcalendar/daygrid";
 import interactionPlugin from "@fullcalendar/interaction";
 import FullCalendar from "@fullcalendar/react";
@@ -385,6 +386,7 @@ function CalendarContent() {
             height="100%"
             expandRows
             firstDay={1}
+            locales={[zhTWLocale]}
             locale={language}
             timeZone="local"
             nowIndicator

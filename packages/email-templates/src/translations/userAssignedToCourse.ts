@@ -29,6 +29,17 @@ export const getUserAssignedToCourseEmailTranslations = (
     : undefined;
 
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "新課程",
+      paragraphs: [
+        "你已加入課程。🎓",
+        `你現在可以開始學習「${courseName}」，請在帳號中查看。`,
+        formatedCourseDueDate
+          ? `這門課是必修課程，請於 ${formatedCourseDueDate} 前完成。`
+          : undefined,
+      ].filter(Boolean) as string[],
+      buttonText: "我的課程",
+    },
     en: {
       heading: "New course",
       paragraphs: [

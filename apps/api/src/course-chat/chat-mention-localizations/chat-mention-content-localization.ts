@@ -10,6 +10,7 @@ export function getLocalizedUserMentionContentAnnouncement(
     lt: `Kurse "${courseNames.lt}"`,
     cs: `V kurzu "${courseNames.cs}"`,
     es: `En el curso "${courseNames.es}"`,
+    "zh-TW": `在課程「${courseNames["zh-TW"]}」中`,
     fr: `Dans le cours « ${courseNames.fr} »`,
   };
   return content;

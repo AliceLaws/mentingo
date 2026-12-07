@@ -7,6 +7,14 @@ export const getCertificateExpirationWarningEmailTranslations = (
   expiresAt: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "證書即將到期",
+      paragraphs: [
+        `你的「${courseName}」證書將於 ${expiresAt} 到期。`,
+        "證書到期後，課程進度會重設。重新完成課程即可取得新證書。",
+      ],
+      buttonText: "開啟課程",
+    },
     en: {
       heading: "Certificate expires soon",
       paragraphs: [

@@ -892,7 +892,8 @@
       "lt": "Lithuanian",
       "cs": "Czech",
       "es": "Spanish",
-      "fr": "French"
+      "fr": "French",
+      "zh-TW": "繁體中文（台灣）"
     },
     "lessonTypes": {
       "content": "Content",
@@ -7630,6 +7631,7 @@
       "invalidOperations": "Some suggested changes can't be applied. Ask the AI to update them.",
       "invalidReorder": "The suggested order doesn't match the current course. Ask the AI to update it.",
       "invalidServiceResponse": "The AI returned a result that can't be used. Try again.",
+      "unsupportedLanguage": "The AI authoring service does not support the selected course language.",
       "invalidSignatureType": "The proposed certificate signature type is not supported.",
       "lessonTypeChangeUnsupported": "Changing an existing lesson to another type is not supported.",
       "mentorJudgeRequired": "A new AI Mentor lesson needs grading criteria before it can be added.",

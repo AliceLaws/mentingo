@@ -8,6 +8,7 @@ export function getLocalizedForumMentionContentAnnouncement(
   const title = escape(topicTitle);
 
   return {
+    "zh-TW": `在討論區主題「${title}」中`,
     en: `In the forum topic "${title}"`,
     pl: `W temacie na forum "${title}"`,
     de: `Im Forenthema "${title}"`,

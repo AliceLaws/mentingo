@@ -31,6 +31,7 @@ export {
   LogIn,
   Bot,
   Building,
+  Languages,
   MailWarning,
   MessageSquareText,
   MessagesSquare,

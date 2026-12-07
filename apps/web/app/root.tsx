@@ -1,6 +1,8 @@
 import { Links, Meta, Outlet, Scripts, ScrollRestoration, useRouteError } from "@remix-run/react";
 import { Suspense } from "react";
+import { useTranslation } from "react-i18next";
 
+import i18n from "i18n";
 import { version } from "~/../version.json";
 
 import { PlatformFavicon } from "./components/PlatformFavicon";
@@ -27,6 +29,12 @@ export const links: LinksFunction = () => {
   ];
 };
 
+function LocalizedMeta() {
+  const { i18n: translation } = useTranslation(undefined, { i18n });
+
+  return <Meta key={translation.resolvedLanguage} />;
+}
+
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     // suppressHydrationWarning: the pre-paint script adds accessibility attributes before React hydrates.
@@ -37,7 +45,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: ACCESSIBILITY_SETTINGS_PRE_PAINT_SCRIPT }} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="generator" content={`Mentingo LMS ${version}`} />
-        <Meta />
+        <LocalizedMeta />
         <Links />
       </head>
       <body>

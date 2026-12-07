@@ -10,6 +10,7 @@ import type { BuiltInAutomationDefinition } from "../automation-execution.types"
 export const quizAttemptGradedAutomation: BuiltInAutomationDefinition = {
   eventKind: AUTOMATION_EVENT_KINDS.QUIZ_ATTEMPT_GRADED,
   name: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "測驗已批改",
     [SUPPORTED_LANGUAGES.EN]: "Quiz graded",
     [SUPPORTED_LANGUAGES.PL]: "Quiz oceniony",
     [SUPPORTED_LANGUAGES.DE]: "Quiz bewertet",
@@ -19,6 +20,7 @@ export const quizAttemptGradedAutomation: BuiltInAutomationDefinition = {
     [SUPPORTED_LANGUAGES.LT]: "Testas įvertintas",
   },
   description: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "批改人員完成學員的測驗批改後寄送。",
     [SUPPORTED_LANGUAGES.EN]: "Sent when a reviewer grades a learner's quiz answers.",
     [SUPPORTED_LANGUAGES.PL]:
       "Wysyłane, gdy osoba oceniająca oceni odpowiedzi uczestnika w quizie.",

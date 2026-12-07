@@ -4,6 +4,7 @@ import type { EmailSubjectKey } from "./email-subjects.types";
 
 export const EMAIL_SUBJECTS_TRANSLATIONS = {
   welcomeEmail: {
+    "zh-TW": "歡迎加入學習平台！",
     en: "Welcome to our platform!",
     pl: "Witamy na naszej platformie!",
     de: "Willkommen auf unserer Plattform!",
@@ -13,6 +14,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Bienvenue sur notre plateforme !",
   },
   passwordRecoveryEmail: {
+    "zh-TW": "重設密碼",
     en: "Password recovery",
     pl: "Odzyskiwanie hasła",
     de: "Passwort-Wiederherstellung",
@@ -22,6 +24,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Récupération du mot de passe",
   },
   passwordReminderEmail: {
+    "zh-TW": "建立帳號提醒",
     en: "Account creation reminder",
     pl: "Przypomnienie o utworzeniu konta",
     de: "Erinnerung zur Erstellung deines Kontos",
@@ -31,6 +34,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Rappel de création de compte",
   },
   userInviteEmail: {
+    "zh-TW": "你收到加入學習平台的邀請！",
     en: "You're invited to the platform!",
     pl: "Zapraszamy na platformę!",
     de: "Du bist auf die Plattform eingeladen!",
@@ -40,6 +44,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Vous êtes invité(e) à rejoindre la plateforme !",
   },
   userFirstLoginEmail: {
+    "zh-TW": "首次登入！",
     en: "First login!",
     pl: "Pierwsze logowanie!",
     de: "Erste Anmeldung!",
@@ -49,6 +54,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Première connexion !",
   },
   userCourseAssignmentEmail: {
+    "zh-TW": "新課程：{{courseName}}",
     en: "New course - {{courseName}}",
     pl: "Nowy kurs - {{courseName}}",
     de: "Neuer Kurs - {{courseName}}",
@@ -58,6 +64,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Nouveau cours - {{courseName}}",
   },
   userShortInactivityEmail: {
+    "zh-TW": "繼續學習：{{courseName}}",
     en: "Continue your course - {{courseName}}",
     pl: "Kontynuuj kurs - {{courseName}}",
     de: "Setze deinen Kurs fort - {{courseName}}",
@@ -67,6 +74,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Continuez votre cours - {{courseName}}",
   },
   userShortInactivityPlatformEmail: {
+    "zh-TW": "繼續在平台上學習",
     en: "Continue your journey on the platform",
     pl: "Kontynuuj naukę na platformie",
     de: "Setze deine Lernreise auf der Plattform fort",
@@ -76,6 +84,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Poursuivez votre parcours sur la plateforme",
   },
   userLongInactivityEmail: {
+    "zh-TW": "回到你的課程",
     en: "Come back to your courses",
     pl: "Wróć do swoich kursów",
     de: "Kehre zu deinen Kursen zurück",
@@ -85,6 +94,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Reprenez vos cours",
   },
   userChapterFinishedEmail: {
+    "zh-TW": "已完成單元：{{chapterName}}",
     en: "Module completed - {{chapterName}}",
     pl: "Ukończono moduł - {{chapterName}}",
     de: "Modul abgeschlossen - {{chapterName}}",
@@ -94,6 +104,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Module terminé - {{chapterName}}",
   },
   userCourseFinishedEmail: {
+    "zh-TW": "已完成課程：{{courseName}}",
     en: "Course completed - {{courseName}}",
     pl: "Ukończono kurs - {{courseName}}",
     de: "Kurs abgeschlossen - {{courseName}}",
@@ -103,6 +114,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Cours terminé - {{courseName}}",
   },
   certificateExpirationWarningEmail: {
+    "zh-TW": "證書即將到期：{{courseName}}",
     en: "Certificate expires soon - {{courseName}}",
     pl: "Certyfikat wkrótce wygaśnie - {{courseName}}",
     de: "Zertifikat läuft bald ab - {{courseName}}",
@@ -112,6 +124,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Le certificat expire bientôt - {{courseName}}",
   },
   certificateExpiredEmail: {
+    "zh-TW": "證書已重設：{{courseName}}",
     en: "Certificate reset - {{courseName}}",
     pl: "Certyfikat zresetowany - {{courseName}}",
     de: "Zertifikat zurückgesetzt - {{courseName}}",
@@ -121,6 +134,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Certificat réinitialisé - {{courseName}}",
   },
   adminNewUserEmail: {
+    "zh-TW": "有新使用者在平台註冊",
     en: "A new user has registered on your platform",
     pl: "Nowy użytkownik zarejestrował się na Twojej platformie",
     de: "Ein Benutzer hat sich auf deiner Plattform registriert",
@@ -130,6 +144,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Un nouvel utilisateur s'est inscrit sur votre plateforme",
   },
   adminCourseFinishedEmail: {
+    "zh-TW": "有學員在平台完成課程",
     en: "A user has completed a course on your platform",
     pl: "Użytkownik ukończył kurs na Twojej platformie",
     de: "Ein Benutzer hat einen Kurs auf deiner Plattform abgeschlossen",
@@ -139,6 +154,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Un utilisateur a terminé un cours sur votre plateforme",
   },
   adminOverdueCoursesEmail: {
+    "zh-TW": "課程逾期通知",
     en: "Overdue courses notification",
     pl: "Powiadomienie o zaległych kursach",
     de: "Benachrichtigung über überfällige Kurse",
@@ -148,6 +164,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Notification de cours en retard",
   },
   adminCourseDueDatesAtRiskEmail: {
+    "zh-TW": "課程即將截止",
     en: "Course due dates are approaching",
     pl: "Zbliżają się terminy kursów",
     de: "Kursfristen rücken näher",
@@ -157,6 +174,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Les dates limites des cours approchent",
   },
   courseDueDateReminderEmail: {
+    "zh-TW": "課程即將到期：{{courseName}}",
     en: "Course deadline approaching - {{courseName}}",
     pl: "Zbliża się termin kursu - {{courseName}}",
     de: "Kursfrist naht - {{courseName}}",
@@ -166,6 +184,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "L'échéance du cours approche - {{courseName}}",
   },
   magicLinkEmail: {
+    "zh-TW": "登入連結",
     en: "Login link",
     pl: "Link do logowania",
     de: "Anmeldelink",
@@ -175,6 +194,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Lien de connexion",
   },
   courseChatMentionEmail: {
+    "zh-TW": "有人在「{{courseName}}」提及你",
     en: "You were mentioned in {{courseName}}",
     pl: "Oznaczono Cię w kursie {{courseName}}",
     de: "Du wurdest in {{courseName}} erwähnt",
@@ -184,6 +204,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Vous avez été mentionné(e) dans {{courseName}}",
   },
   quizAttemptGradedEmail: {
+    "zh-TW": "測驗已批改：{{lessonName}}",
     en: "Your quiz has been graded - {{lessonName}}",
     pl: "Twój quiz został oceniony - {{lessonName}}",
     de: "Dein Quiz wurde bewertet - {{lessonName}}",
@@ -193,6 +214,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Votre quiz a été évalué - {{lessonName}}",
   },
   quizGradingDigestEmail: {
+    "zh-TW": "有新答案待批改",
     en: "New answers are waiting for review",
     pl: "Nowe odpowiedzi czekają na ocenę",
     de: "Neue Antworten warten auf Bewertung",
@@ -202,6 +224,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "De nouvelles réponses attendent une évaluation",
   },
   forumMentionEmail: {
+    "zh-TW": "有人在「{{topicTitle}}」提及你",
     en: "You were mentioned in {{topicTitle}}",
     pl: "Oznaczono Cię w temacie {{topicTitle}}",
     de: "Du wurdest in {{topicTitle}} erwähnt",
@@ -211,6 +234,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Vous avez été mentionné(e) dans {{topicTitle}}",
   },
   discussionReplyEmail: {
+    "zh-TW": "「{{discussionName}}」有新回覆",
     en: "New replies in {{discussionName}}",
     pl: "Nowe odpowiedzi w dyskusji {{discussionName}}",
     de: "Neue Antworten in {{discussionName}}",
@@ -220,6 +244,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "Nouvelles réponses dans {{discussionName}}",
   },
   tenantUserCapacityEmail: {
+    "zh-TW": "{{capacityTitle}}",
     en: "{{capacityTitle}}",
     pl: "{{capacityTitle}}",
     de: "{{capacityTitle}}",
@@ -229,6 +254,7 @@ export const EMAIL_SUBJECTS_TRANSLATIONS = {
     fr: "{{capacityTitle}}",
   },
   contentMarketplaceCourseUpdateEmail: {
+    "zh-TW": "課程市集有課程更新",
     en: "Course updates in the content marketplace",
     pl: "Aktualizacje kursów w katalogu kursów",
     de: "Kursaktualisierungen im Marketplace",

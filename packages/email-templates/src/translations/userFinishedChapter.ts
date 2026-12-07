@@ -7,6 +7,14 @@ export const getUserFinishedChapterEmailTranslations = (
   courseName: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "已完成章節",
+      paragraphs: [
+        "學習進度已更新。🧩",
+        `你已完成「${courseName}」的「${chapterName}」章節，可以繼續學習接下來的教材。`,
+      ],
+      buttonText: "下一章",
+    },
     en: {
       heading: "Chapter completed",
       paragraphs: [

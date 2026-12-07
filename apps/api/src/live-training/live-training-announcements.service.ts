@@ -156,6 +156,7 @@ export class LiveTrainingAnnouncementsService {
           cs: `Živé školení ${linkedTitle} začne ${formattedStart}.`,
           es: `La formación en vivo ${linkedTitle} comienza el ${formattedStart}.`,
           fr: `La formation en direct ${linkedTitle} commence le ${formattedStart}.`,
+          "zh-TW": `直播培訓 ${linkedTitle} 將於 ${formattedStart} 開始。`,
         });
       case ANNOUNCEMENT_EMAIL_TEMPLATES.LIVE_TRAINING_STARTED:
         return this.translate(language, {
@@ -166,6 +167,7 @@ export class LiveTrainingAnnouncementsService {
           cs: `Živé školení ${linkedTitle} nyní probíhá.`,
           es: `La formación en vivo ${linkedTitle} está activa ahora.`,
           fr: `La formation en direct ${linkedTitle} est en cours.`,
+          "zh-TW": `直播培訓 ${linkedTitle} 正在進行。`,
         });
       default:
         return this.translate(language, {
@@ -176,6 +178,7 @@ export class LiveTrainingAnnouncementsService {
           cs: `Živé školení ${linkedTitle} skončilo.`,
           es: `La formación en vivo ${linkedTitle} ha finalizado.`,
           fr: `La formation en direct ${linkedTitle} est terminée.`,
+          "zh-TW": `直播培訓 ${linkedTitle} 已結束。`,
         });
     }
   }

@@ -17,6 +17,17 @@ type CourseUpdateCopy = {
 };
 
 const COURSE_UPDATE_COPY: Record<SupportedLanguages, CourseUpdateCopy> = {
+  "zh-TW": {
+    singleCourse: (courseTitle) => ({
+      title: "課程市集有課程推出新版本",
+      message: `課程市集已發布「${courseTitle}」的新版本。請開啟課程市集並同步這門課程。`,
+    }),
+    severalCourses: (updatedCourses) => ({
+      title: "課程市集有多門課程推出新版本",
+      message: `以下課程已有新版本：${updatedCourses}。請開啟課程市集並同步這些課程。`,
+    }),
+    remainingCourses: (remainingCount) => `其餘 ${remainingCount} 門課程`,
+  },
   en: {
     singleCourse: (courseTitle) => ({
       title: "A marketplace course has a new version",

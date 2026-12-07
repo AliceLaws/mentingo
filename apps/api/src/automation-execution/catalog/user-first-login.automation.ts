@@ -10,6 +10,7 @@ import type { BuiltInAutomationDefinition } from "../automation-execution.types"
 export const userFirstLoginAutomation: BuiltInAutomationDefinition = {
   eventKind: AUTOMATION_EVENT_KINDS.USER_FIRST_LOGIN,
   name: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "首次登入",
     [SUPPORTED_LANGUAGES.EN]: "First login",
     [SUPPORTED_LANGUAGES.PL]: "Pierwsze logowanie",
     [SUPPORTED_LANGUAGES.DE]: "Erste Anmeldung",
@@ -19,6 +20,7 @@ export const userFirstLoginAutomation: BuiltInAutomationDefinition = {
     [SUPPORTED_LANGUAGES.LT]: "Pirmasis prisijungimas",
   },
   description: {
+    [SUPPORTED_LANGUAGES.ZH_TW]: "學員第一次成功登入後寄送。",
     [SUPPORTED_LANGUAGES.EN]: "Sent after a learner's first successful login.",
     [SUPPORTED_LANGUAGES.PL]: "Wysyłane po pierwszym udanym logowaniu uczestnika.",
     [SUPPORTED_LANGUAGES.DE]:

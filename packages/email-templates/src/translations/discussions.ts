@@ -5,6 +5,11 @@ const UNSUBSCRIBE_LINK_TEXTS: Record<
   SupportedLanguages,
   { mentions: string; replies: string; thread: string }
 > = {
+  "zh-TW": {
+    mentions: "關閉提及通知郵件",
+    replies: "關閉回覆通知郵件",
+    thread: "取消追蹤這個討論",
+  },
   en: {
     mentions: "Turn off emails about mentions",
     replies: "Turn off emails about replies",
@@ -63,6 +68,11 @@ export const getForumMentionEmailTranslations = (
   message: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "有人在討論區提及你",
+      paragraphs: [`${authorFullName} 在主題「${topicTitle}」中提及你：`, message],
+      buttonText: "開啟主題",
+    },
     en: {
       heading: "You were mentioned on the forum",
       paragraphs: [`${authorFullName} mentioned you in the topic "${topicTitle}":`, message],
@@ -114,6 +124,15 @@ export const getDiscussionReplyEmailTranslations = (
   latestReply: string,
 ) => {
   const emailContent: Record<SupportedLanguages, EmailContent> = {
+    "zh-TW": {
+      heading: "你參與的討論有新回覆",
+      paragraphs: [
+        `討論：${discussionName}。`,
+        `新回覆：${replyCount} 則。回覆者：${replyAuthors}。`,
+        `最新回覆：${latestReply}`,
+      ],
+      buttonText: "開啟討論",
+    },
     en: {
       heading: "New replies in a discussion you take part in",
       paragraphs: [

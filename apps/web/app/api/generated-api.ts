@@ -112,7 +112,7 @@ export interface RegisterBody {
    */
   lastName: string;
   password: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   formAnswers?: object;
 }
 
@@ -357,7 +357,7 @@ export interface CreatePasswordBody {
   password: string;
   /** @minLength 1 */
   createToken: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreatePasswordResponse {
@@ -544,8 +544,8 @@ export interface GetPublicRegistrationFormResponse {
       type: "checkbox";
       /** @minLength 1 */
       label: string;
-      baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-      availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+      baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+      availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
       required: boolean;
       displayOrder: number;
       archived: boolean;
@@ -558,7 +558,7 @@ export interface GetPublicRegistrationFormResponse {
 export interface GetUserSettingsResponse {
   data:
     | {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default false */
         isMFAEnabled: boolean;
         discussionReplyEmails?: boolean;
@@ -566,7 +566,7 @@ export interface GetUserSettingsResponse {
         mentionEmails?: boolean;
       }
     | {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default false */
         isMFAEnabled: boolean;
         discussionReplyEmails?: boolean;
@@ -579,7 +579,7 @@ export interface GetUserSettingsResponse {
 }
 
 export interface UpdateUserSettingsBody {
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   adminNewUserNotification?: boolean;
   adminFinishedCourseNotification?: boolean;
   configWarningDismissed?: boolean;
@@ -588,7 +588,7 @@ export interface UpdateUserSettingsBody {
 export interface UpdateUserSettingsResponse {
   data:
     | {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default false */
         isMFAEnabled: boolean;
         discussionReplyEmails?: boolean;
@@ -596,7 +596,7 @@ export interface UpdateUserSettingsResponse {
         mentionEmails?: boolean;
       }
     | {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default false */
         isMFAEnabled: boolean;
         discussionReplyEmails?: boolean;
@@ -617,7 +617,7 @@ export interface UpdateNotificationPreferencesBody {
 export interface UpdateNotificationPreferencesResponse {
   data:
     | {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default false */
         isMFAEnabled: boolean;
         discussionReplyEmails?: boolean;
@@ -625,7 +625,7 @@ export interface UpdateNotificationPreferencesResponse {
         mentionEmails?: boolean;
       }
     | {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default false */
         isMFAEnabled: boolean;
         discussionReplyEmails?: boolean;
@@ -790,7 +790,7 @@ export interface ResetDashboardSettingsResponse {
 
 export interface UpdateAdminNewUserNotificationResponse {
   data: {
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     /** @default false */
     isMFAEnabled: boolean;
     discussionReplyEmails?: boolean;
@@ -1394,7 +1394,7 @@ export interface UpdateGamificationEnabledResponse {
 
 export interface UpdateAdminFinishedCourseNotificationResponse {
   data: {
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     /** @default false */
     isMFAEnabled: boolean;
     discussionReplyEmails?: boolean;
@@ -1408,7 +1408,7 @@ export interface UpdateAdminFinishedCourseNotificationResponse {
 
 export interface UpdateAdminOverdueCourseNotificationResponse {
   data: {
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     /** @default false */
     isMFAEnabled: boolean;
     discussionReplyEmails?: boolean;
@@ -1498,9 +1498,11 @@ export interface GetAdminRegistrationFormResponse {
         es?: string;
         /** @minLength 1 */
         fr?: string;
+        /** @minLength 1 */
+        "zh-TW"?: string;
       };
-      baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-      availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+      baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+      availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
       required: boolean;
       displayOrder: number;
       archived: boolean;
@@ -1530,9 +1532,11 @@ export interface UpdateRegistrationFormBody {
       es?: string;
       /** @minLength 1 */
       fr?: string;
+      /** @minLength 1 */
+      "zh-TW"?: string;
     };
-    baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales?: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales?: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     required: boolean;
     displayOrder: number;
     archived: boolean;
@@ -1560,9 +1564,11 @@ export interface UpdateRegistrationFormResponse {
         es?: string;
         /** @minLength 1 */
         fr?: string;
+        /** @minLength 1 */
+        "zh-TW"?: string;
       };
-      baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-      availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+      baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+      availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
       required: boolean;
       displayOrder: number;
       archived: boolean;
@@ -1636,7 +1642,7 @@ export interface UpdateConfigWarningDismissedBody {
 
 export interface UpdateConfigWarningDismissedResponse {
   data: {
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     /** @default false */
     isMFAEnabled: boolean;
     discussionReplyEmails?: boolean;
@@ -2067,7 +2073,7 @@ export interface CreateUserBody {
   lastName: string;
   roleSlugs: string[];
   managedGroupIds?: string[];
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateUserResponse {
@@ -2127,8 +2133,8 @@ export interface GetAllGroupsResponse {
     id: string;
     name: string;
     characteristic: string | null;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     users?: {
       id: string;
       createdAt: string;
@@ -2158,8 +2164,8 @@ export interface GetGroupByIdResponse {
     id: string;
     name: string;
     characteristic: string | null;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     users?: {
       id: string;
       createdAt: string;
@@ -2183,8 +2189,8 @@ export interface GetUserGroupsResponse {
     id: string;
     name: string;
     characteristic: string | null;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     users?: {
       id: string;
       createdAt: string;
@@ -2211,7 +2217,7 @@ export interface GetUserGroupsResponse {
 export interface CreateGroupBody {
   name: string;
   characteristic?: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateGroupResponse {
@@ -2225,7 +2231,7 @@ export interface CreateGroupResponse {
 export interface UpdateGroupBody {
   name?: string;
   characteristic?: string;
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpdateGroupResponse {
@@ -2234,8 +2240,8 @@ export interface UpdateGroupResponse {
     id: string;
     name: string;
     characteristic?: string | null;
-    availableLocales?: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales?: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string;
     updatedAt: string;
     isMandatory?: boolean;
@@ -2261,8 +2267,8 @@ export interface CreateLanguageResponse {
     sequenceEnabled: boolean;
     /** @format uuid */
     authorId: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string;
     updatedAt: string;
   };
@@ -2273,14 +2279,14 @@ export interface DeleteLanguageResponse {
     /** @format uuid */
     id: string;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string | null;
   };
 }
 
 export interface UpdateBaseLanguageBody {
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpdateBaseLanguageResponse {
@@ -2288,8 +2294,8 @@ export interface UpdateBaseLanguageResponse {
     /** @format uuid */
     id: string;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string | null;
   };
 }
@@ -2322,8 +2328,8 @@ export interface GetGroupsByCourseResponse {
     id: string;
     name: string;
     characteristic?: string | null;
-    availableLocales?: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales?: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string;
     updatedAt: string;
     isMandatory?: boolean;
@@ -2566,8 +2572,8 @@ export interface GetAvailableCourseCategoriesResponse {
     /** @format uuid */
     id: string;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string | null;
   }[];
   pagination: {
@@ -2753,8 +2759,8 @@ export interface GetCourseResponse {
     slug: string;
     stripeProductId: string | null;
     stripePriceId: string | null;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     dueDate: string | null;
     isManagerPreview?: boolean;
   };
@@ -2823,11 +2829,11 @@ export interface GetBetaCourseByIdResponse {
             matchedWord?: string | null;
             scaleAnswer?: number | null;
             /** @default "en" */
-            language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             feedback?: string | null;
           }[];
           /** @default "en" */
-          language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+          language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
           scoringMode?: "all_or_nothing" | "partial";
           correctFeedback?: string | null;
           incorrectFeedback?: string | null;
@@ -2875,8 +2881,8 @@ export interface GetBetaCourseByIdResponse {
     thumbnailS3SingedUrl?: string | null;
     trailerUrl?: string | null;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     sourceCourseId?: string | null;
     sourceTenantId?: string | null;
   };
@@ -2908,7 +2914,7 @@ export type CreateCourseBody = {
   isScorm?: boolean;
   hasCertificate?: boolean;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 } & {
   chapters?: string[];
 };
@@ -2976,7 +2982,7 @@ export interface GetCourseDuplicationJobStatusResponse {
 
 export interface UpdateCourseMediaBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /**
    * @min 0
    * @max 100
@@ -3015,7 +3021,7 @@ export interface UpdateCourseBody {
   categoryId?: string;
   chapters?: string[];
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpdateCourseResponse {
@@ -3584,11 +3590,11 @@ export type BetaCreateChapterBody = {
         matchedWord?: string | null;
         scaleAnswer?: number | null;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         feedback?: string | null;
       }[];
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       scoringMode?: "all_or_nothing" | "partial";
       correctFeedback?: string | null;
       incorrectFeedback?: string | null;
@@ -3673,11 +3679,11 @@ export type UpdateChapterBody = ({
         matchedWord?: string | null;
         scaleAnswer?: number | null;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         feedback?: string | null;
       }[];
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       scoringMode?: "all_or_nothing" | "partial";
       correctFeedback?: string | null;
       incorrectFeedback?: string | null;
@@ -3708,7 +3714,7 @@ export type UpdateChapterBody = ({
   courseId?: string;
 }) & {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 };
 
 export interface UpdateChapterResponse {
@@ -3812,7 +3818,7 @@ export interface GetLessonByIdResponse {
           feedback?: string | null;
         }[];
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         scoringMode?: "all_or_nothing" | "partial";
         correctFeedback?: string | null;
         incorrectFeedback?: string | null;
@@ -3870,7 +3876,7 @@ export interface GetLessonByIdResponse {
     displayOrder: number;
     isExternal?: boolean;
     nextLessonId: string | null;
-    userLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    userLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     status?: "active" | "completed" | "archived";
     /** @format uuid */
     threadId?: string;
@@ -4056,11 +4062,11 @@ export type BetaCreateLessonBody = {
       matchedWord?: string | null;
       scaleAnswer?: number | null;
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       feedback?: string | null;
     }[];
     /** @default "en" */
-    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     scoringMode?: "all_or_nothing" | "partial";
     correctFeedback?: string | null;
     incorrectFeedback?: string | null;
@@ -4103,7 +4109,7 @@ export interface BetaCreateLiveTrainingLessonBody {
   /** @format uuid */
   chapterId: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   displayOrder?: number;
   contextId?: string;
   liveTraining?: {
@@ -4158,7 +4164,7 @@ export interface AttachLiveTrainingLessonBody {
    */
   title: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   liveTraining?: {
     /**
      * @minLength 1
@@ -4251,11 +4257,11 @@ export type BetaCreateAiMentorLessonBody = {
       matchedWord?: string | null;
       scaleAnswer?: number | null;
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       feedback?: string | null;
     }[];
     /** @default "en" */
-    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     scoringMode?: "all_or_nothing" | "partial";
     correctFeedback?: string | null;
     incorrectFeedback?: string | null;
@@ -4387,11 +4393,11 @@ export type BetaUpdateAiMentorLessonBody = ({
       matchedWord?: string | null;
       scaleAnswer?: number | null;
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       feedback?: string | null;
     }[];
     /** @default "en" */
-    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     scoringMode?: "all_or_nothing" | "partial";
     correctFeedback?: string | null;
     incorrectFeedback?: string | null;
@@ -4405,7 +4411,7 @@ export type BetaUpdateAiMentorLessonBody = ({
   customTtsReference?: string | null;
 }) & {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 };
 
 export interface BetaUpdateAiMentorLessonResponse {
@@ -4477,11 +4483,11 @@ export type BetaCreateQuizLessonBody = {
       matchedWord?: string | null;
       scaleAnswer?: number | null;
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       feedback?: string | null;
     }[];
     /** @default "en" */
-    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     scoringMode?: "all_or_nothing" | "partial";
     correctFeedback?: string | null;
     incorrectFeedback?: string | null;
@@ -4563,11 +4569,11 @@ export type BetaUpdateQuizLessonBody = ({
       matchedWord?: string | null;
       scaleAnswer?: number | null;
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       feedback?: string | null;
     }[];
     /** @default "en" */
-    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     scoringMode?: "all_or_nothing" | "partial";
     correctFeedback?: string | null;
     incorrectFeedback?: string | null;
@@ -4578,7 +4584,7 @@ export type BetaUpdateQuizLessonBody = ({
   displayOrder?: number;
 }) & {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 };
 
 export interface BetaUpdateQuizLessonResponse {
@@ -4628,11 +4634,11 @@ export type BetaUpdateLessonBody = ({
       matchedWord?: string | null;
       scaleAnswer?: number | null;
       /** @default "en" */
-      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       feedback?: string | null;
     }[];
     /** @default "en" */
-    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     scoringMode?: "all_or_nothing" | "partial";
     correctFeedback?: string | null;
     incorrectFeedback?: string | null;
@@ -4657,7 +4663,7 @@ export type BetaUpdateLessonBody = ({
   contextId?: string;
 }) & {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 };
 
 export interface BetaUpdateLessonResponse {
@@ -4693,7 +4699,7 @@ export interface EvaluationQuizBody {
         }
     )[];
   }[];
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface EvaluationQuizResponse {
@@ -4712,7 +4718,7 @@ export interface EvaluationQuizResponse {
 export interface StartQuizAttemptBody {
   /** @format uuid */
   lessonId: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface StartQuizAttemptResponse {
@@ -4816,7 +4822,7 @@ export interface UpdateEmbedLessonBody {
   /** @format uuid */
   lessonId: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpdateEmbedLessonResponse {
@@ -4876,9 +4882,9 @@ export interface GetConfigurationResponse {
       id: string;
       description: string;
     }[];
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
   } | null;
 }
 
@@ -4960,9 +4966,9 @@ export interface ReplaceConfigurationResponse {
       id: string;
       description: string;
     }[];
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
   };
 }
 
@@ -5031,9 +5037,9 @@ export interface UpdateTranslationsResponse {
       id: string;
       description: string;
     }[];
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
   };
 }
 
@@ -6575,10 +6581,10 @@ export interface GetAiMentorConfigurationResponse {
         needsConfiguration: boolean;
         hasMissingTranslations: boolean;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default "en" */
-        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         type: "teacher";
         taskGoal: string;
         expertise: string;
@@ -6596,10 +6602,10 @@ export interface GetAiMentorConfigurationResponse {
         needsConfiguration: boolean;
         hasMissingTranslations: boolean;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default "en" */
-        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         type: "roleplay";
         scenario: string;
         aiRole: string;
@@ -6652,10 +6658,10 @@ export interface ReplaceAiMentorConfigurationResponse {
         needsConfiguration: boolean;
         hasMissingTranslations: boolean;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default "en" */
-        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         type: "teacher";
         taskGoal: string;
         expertise: string;
@@ -6673,10 +6679,10 @@ export interface ReplaceAiMentorConfigurationResponse {
         needsConfiguration: boolean;
         hasMissingTranslations: boolean;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default "en" */
-        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         type: "roleplay";
         scenario: string;
         aiRole: string;
@@ -6727,10 +6733,10 @@ export interface UpdateAiMentorConfigurationTranslationsResponse {
         needsConfiguration: boolean;
         hasMissingTranslations: boolean;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default "en" */
-        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         type: "teacher";
         taskGoal: string;
         expertise: string;
@@ -6748,10 +6754,10 @@ export interface UpdateAiMentorConfigurationTranslationsResponse {
         needsConfiguration: boolean;
         hasMissingTranslations: boolean;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @default "en" */
-        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+        baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+        availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         type: "roleplay";
         scenario: string;
         aiRole: string;
@@ -8042,7 +8048,7 @@ export type GetCertificateResponse = {
 export interface DownloadCertificateBody {
   /** @format uuid */
   certificateId: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateCertificateShareLinkBody {
@@ -8122,7 +8128,7 @@ export interface GetTodayPracticeResponse {
     /** @format uuid */
     id: string;
     practiceDate: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     title: string | null;
     aiMentorName: string | null;
     threadId: string | null;
@@ -8155,7 +8161,7 @@ export interface GetTodayPracticeResponse {
 }
 
 export interface CreatePracticeBody {
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /**
    * @minLength 1
    * @maxLength 3000
@@ -8168,7 +8174,7 @@ export interface CreatePracticeResponse {
     /** @format uuid */
     id: string;
     practiceDate: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     title: string | null;
     aiMentorName: string | null;
     threadId: string | null;
@@ -8205,7 +8211,7 @@ export interface GetPracticeResponse {
     /** @format uuid */
     id: string;
     practiceDate: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     title: string | null;
     aiMentorName: string | null;
     threadId: string | null;
@@ -8242,7 +8248,7 @@ export interface RetryPracticeResponse {
     /** @format uuid */
     id: string;
     practiceDate: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     title: string | null;
     aiMentorName: string | null;
     threadId: string | null;
@@ -8279,7 +8285,7 @@ export interface ReplayPracticeResponse {
     /** @format uuid */
     id: string;
     practiceDate: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     title: string | null;
     aiMentorName: string | null;
     threadId: string | null;
@@ -8317,7 +8323,7 @@ export interface GetThreadResponse {
     id: string;
     title: string;
     /** @default "en" */
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     archived: boolean;
     createdAt: string;
     updatedAt: string;
@@ -8606,7 +8612,7 @@ export interface UploadAssetBody {
   /** @format uuid */
   contextId?: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   title: string;
   description: string;
   visibility?: "public" | "private";
@@ -8755,7 +8761,7 @@ export interface GetLiveTrainingResponse {
 
 export interface CreateLiveTrainingBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /**
    * @minLength 1
    * @maxLength 120
@@ -8807,7 +8813,7 @@ export interface GetHostCandidatesResponse {
 
 export type UpdateLiveTrainingBody = {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 } & {
   /**
    * @minLength 1
@@ -9136,8 +9142,8 @@ export interface GetAllAnnouncementsResponse {
     linkPath: string | null;
     title: string;
     content: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     deletedAt: string | null;
     isRead: boolean | null;
   }[];
@@ -9172,8 +9178,8 @@ export interface GetAnnouncementsForUserResponse {
     linkPath: string | null;
     title: string;
     content: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     deletedAt: string | null;
     isRead: boolean;
   }[];
@@ -9188,10 +9194,10 @@ export interface GetAnnouncementsForUserResponse {
 export interface CreateAnnouncementBody {
   /** @default null */
   groupId: string | null;
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @minItems 1 */
   translations: {
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     /**
      * @minLength 1
      * @maxLength 120
@@ -9222,8 +9228,8 @@ export interface CreateAnnouncementResponse {
     linkPath: string | null;
     title: string;
     content: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     deletedAt: string | null;
   };
 }
@@ -9399,7 +9405,7 @@ export interface UpsertProgressBody {
    */
   activeWatchSecondsDelta?: number;
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpsertProgressResponse {
@@ -9438,7 +9444,7 @@ export interface UpsertLessonAudioProgressBody {
    */
   activeListenSecondsDelta?: number;
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpsertLessonAudioProgressResponse {
@@ -9472,7 +9478,7 @@ export interface CreateCheckoutSessionBody {
   productDescription?: string;
   courseId: string;
   customerId: string;
-  locale: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  locale: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   priceId: string;
 }
 
@@ -9883,7 +9889,7 @@ export interface ReplaceDirectorySyncRoleMappingsResponse {
 }
 
 export interface ReplaceDirectorySyncGroupMappingsBody {
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   groupMappings: {
     /** @minLength 1 */
     externalGroupId: string;
@@ -10003,7 +10009,7 @@ export interface HelpdeskSearchRequest {
    * @pattern ^[^\u0000]*$
    */
   query: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** Keyword uses FTS only; hybrid combines semantic and keyword retrieval. */
   mode?: "keyword" | "hybrid";
   /** @pattern ^[a-z0-9][a-z0-9._-]{0,127}$ */
@@ -10253,9 +10259,9 @@ export interface EnqueueEmailTemplateTestBody {
     description?: string;
   }[];
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @default "en" */
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   subject: {
     en?: string;
     pl?: string;
@@ -10264,6 +10270,7 @@ export interface EnqueueEmailTemplateTestBody {
     cs?: string;
     es?: string;
     fr?: string;
+    "zh-TW"?: string;
   };
   content: {
     en?: {
@@ -11059,6 +11066,138 @@ export interface EnqueueEmailTemplateTestBody {
       )[];
     };
     fr?: {
+      type: "doc";
+      version: 1;
+      content: (
+        | {
+            type: "header";
+            attrs: {
+              source: "tenant_branding";
+            };
+          }
+        | {
+            type: "heading";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "text";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "button";
+            attrs: {
+              /** @minLength 1 */
+              label: string;
+              /** @minLength 1 */
+              url: string;
+            };
+          }
+        | {
+            type: "image";
+            attrs: {
+              /** @minLength 1 */
+              src: string;
+              alt: string;
+              /**
+               * @min 1
+               * @max 1200
+               */
+              width?: number;
+            };
+          }
+        | {
+            type: "divider";
+            attrs?: {
+              /**
+               * @min 1
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "spacer";
+            attrs: {
+              /**
+               * @min 0
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "footer";
+            attrs: {
+              text: string;
+            };
+            content?: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+      )[];
+    };
+    "zh-TW"?: {
       type: "doc";
       version: 1;
       content: (
@@ -11315,6 +11454,7 @@ export interface DuplicateEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -11324,6 +11464,7 @@ export interface DuplicateEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -12250,12 +12391,144 @@ export interface DuplicateEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -12370,6 +12643,7 @@ export interface ListEmailTemplatesResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -12379,6 +12653,7 @@ export interface ListEmailTemplatesResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -13305,12 +13580,144 @@ export interface ListEmailTemplatesResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -13431,6 +13838,7 @@ export interface GetBuiltInEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -13440,6 +13848,7 @@ export interface GetBuiltInEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -14366,12 +14775,144 @@ export interface GetBuiltInEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -14486,6 +15027,7 @@ export interface CreateDraftFromBuiltInEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -14495,6 +15037,7 @@ export interface CreateDraftFromBuiltInEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -15421,12 +15964,144 @@ export interface CreateDraftFromBuiltInEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -15541,6 +16216,7 @@ export interface GetEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -15550,6 +16226,7 @@ export interface GetEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -16476,12 +17153,144 @@ export interface GetEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -16540,6 +17349,7 @@ export interface CreateEmailTemplateBody {
     cs?: string;
     es?: string;
     fr?: string;
+    "zh-TW"?: string;
   };
   subject: {
     en?: string;
@@ -16549,6 +17359,7 @@ export interface CreateEmailTemplateBody {
     cs?: string;
     es?: string;
     fr?: string;
+    "zh-TW"?: string;
   };
   content: {
     en?: {
@@ -17475,9 +18286,141 @@ export interface CreateEmailTemplateBody {
           }
       )[];
     };
+    "zh-TW"?: {
+      type: "doc";
+      version: 1;
+      content: (
+        | {
+            type: "header";
+            attrs: {
+              source: "tenant_branding";
+            };
+          }
+        | {
+            type: "heading";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "text";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "button";
+            attrs: {
+              /** @minLength 1 */
+              label: string;
+              /** @minLength 1 */
+              url: string;
+            };
+          }
+        | {
+            type: "image";
+            attrs: {
+              /** @minLength 1 */
+              src: string;
+              alt: string;
+              /**
+               * @min 1
+               * @max 1200
+               */
+              width?: number;
+            };
+          }
+        | {
+            type: "divider";
+            attrs?: {
+              /**
+               * @min 1
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "spacer";
+            attrs: {
+              /**
+               * @min 0
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "footer";
+            attrs: {
+              text: string;
+            };
+            content?: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+      )[];
+    };
   };
   /** @default "en" */
-  baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateEmailTemplateResponse {
@@ -17587,6 +18530,7 @@ export interface CreateEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -17596,6 +18540,7 @@ export interface CreateEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -18522,12 +19467,144 @@ export interface CreateEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -18578,6 +19655,7 @@ export interface UpdateEmailTemplateBody {
     cs?: string;
     es?: string;
     fr?: string;
+    "zh-TW"?: string;
   };
   subject?: {
     en?: string;
@@ -18587,6 +19665,7 @@ export interface UpdateEmailTemplateBody {
     cs?: string;
     es?: string;
     fr?: string;
+    "zh-TW"?: string;
   };
   content?: {
     en?: {
@@ -19513,6 +20592,138 @@ export interface UpdateEmailTemplateBody {
           }
       )[];
     };
+    "zh-TW"?: {
+      type: "doc";
+      version: 1;
+      content: (
+        | {
+            type: "header";
+            attrs: {
+              source: "tenant_branding";
+            };
+          }
+        | {
+            type: "heading";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "text";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "button";
+            attrs: {
+              /** @minLength 1 */
+              label: string;
+              /** @minLength 1 */
+              url: string;
+            };
+          }
+        | {
+            type: "image";
+            attrs: {
+              /** @minLength 1 */
+              src: string;
+              alt: string;
+              /**
+               * @min 1
+               * @max 1200
+               */
+              width?: number;
+            };
+          }
+        | {
+            type: "divider";
+            attrs?: {
+              /**
+               * @min 1
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "spacer";
+            attrs: {
+              /**
+               * @min 0
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "footer";
+            attrs: {
+              text: string;
+            };
+            content?: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+      )[];
+    };
   };
   /** @maxItems 100 */
   placeholders?: {
@@ -19633,6 +20844,7 @@ export interface UpdateEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -19642,6 +20854,7 @@ export interface UpdateEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -20568,12 +21781,144 @@ export interface UpdateEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -20583,7 +21928,7 @@ export interface UpdateEmailTemplateResponse {
 
 export interface UpdateEmailTemplateBaseLanguageBody {
   /** @default "en" */
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpdateEmailTemplateBaseLanguageResponse {
@@ -20693,6 +22038,7 @@ export interface UpdateEmailTemplateBaseLanguageResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -20702,6 +22048,7 @@ export interface UpdateEmailTemplateBaseLanguageResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -21628,12 +22975,144 @@ export interface UpdateEmailTemplateBaseLanguageResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -21645,7 +23124,7 @@ export interface PublishEmailTemplateBody {
   /** @uniqueItems true */
   confirmedAutomationIds?: string[];
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface PublishEmailTemplateResponse {
@@ -21755,6 +23234,7 @@ export interface PublishEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -21764,6 +23244,7 @@ export interface PublishEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -22690,12 +24171,144 @@ export interface PublishEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -22810,6 +24423,7 @@ export interface ArchiveEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -22819,6 +24433,7 @@ export interface ArchiveEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -23745,12 +25360,144 @@ export interface ArchiveEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -23869,6 +25616,7 @@ export interface RemoveEmailTemplateLanguageResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -23878,6 +25626,7 @@ export interface RemoveEmailTemplateLanguageResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -24804,12 +26553,144 @@ export interface RemoveEmailTemplateLanguageResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -24924,6 +26805,7 @@ export interface RestoreEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     subject: {
       en?: string;
@@ -24933,6 +26815,7 @@ export interface RestoreEmailTemplateResponse {
       cs?: string;
       es?: string;
       fr?: string;
+      "zh-TW"?: string;
     };
     content: {
       en?: {
@@ -25859,12 +27742,144 @@ export interface RestoreEmailTemplateResponse {
             }
         )[];
       };
+      "zh-TW"?: {
+        type: "doc";
+        version: 1;
+        content: (
+          | {
+              type: "header";
+              attrs: {
+                source: "tenant_branding";
+              };
+            }
+          | {
+              type: "heading";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "text";
+              content: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+          | {
+              type: "button";
+              attrs: {
+                /** @minLength 1 */
+                label: string;
+                /** @minLength 1 */
+                url: string;
+              };
+            }
+          | {
+              type: "image";
+              attrs: {
+                /** @minLength 1 */
+                src: string;
+                alt: string;
+                /**
+                 * @min 1
+                 * @max 1200
+                 */
+                width?: number;
+              };
+            }
+          | {
+              type: "divider";
+              attrs?: {
+                /**
+                 * @min 1
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "spacer";
+              attrs: {
+                /**
+                 * @min 0
+                 * @max 200
+                 */
+                height: number;
+              };
+            }
+          | {
+              type: "footer";
+              attrs: {
+                text: string;
+              };
+              content?: {
+                type: "paragraph";
+                content?: {
+                  type: "text";
+                  text: string;
+                  marks?: (
+                    | {
+                        type: "bold";
+                      }
+                    | {
+                        type: "italic";
+                      }
+                    | {
+                        type: "link";
+                        attrs: {
+                          /** @minLength 1 */
+                          href: string;
+                        };
+                      }
+                  )[];
+                }[];
+              }[];
+            }
+        )[];
+      };
     };
     status: ("draft" | "published" | "archived") | null;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    completeLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string | null;
     updatedAt: string | null;
     publishedAt: string | null;
@@ -25884,9 +27899,9 @@ export interface PreviewEmailTemplateBody {
     description?: string;
   }[];
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @default "en" */
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   subject: {
     en?: string;
     pl?: string;
@@ -25895,6 +27910,7 @@ export interface PreviewEmailTemplateBody {
     cs?: string;
     es?: string;
     fr?: string;
+    "zh-TW"?: string;
   };
   content: {
     en?: {
@@ -26821,6 +28837,138 @@ export interface PreviewEmailTemplateBody {
           }
       )[];
     };
+    "zh-TW"?: {
+      type: "doc";
+      version: 1;
+      content: (
+        | {
+            type: "header";
+            attrs: {
+              source: "tenant_branding";
+            };
+          }
+        | {
+            type: "heading";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "text";
+            content: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+        | {
+            type: "button";
+            attrs: {
+              /** @minLength 1 */
+              label: string;
+              /** @minLength 1 */
+              url: string;
+            };
+          }
+        | {
+            type: "image";
+            attrs: {
+              /** @minLength 1 */
+              src: string;
+              alt: string;
+              /**
+               * @min 1
+               * @max 1200
+               */
+              width?: number;
+            };
+          }
+        | {
+            type: "divider";
+            attrs?: {
+              /**
+               * @min 1
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "spacer";
+            attrs: {
+              /**
+               * @min 0
+               * @max 200
+               */
+              height: number;
+            };
+          }
+        | {
+            type: "footer";
+            attrs: {
+              text: string;
+            };
+            content?: {
+              type: "paragraph";
+              content?: {
+                type: "text";
+                text: string;
+                marks?: (
+                  | {
+                      type: "bold";
+                    }
+                  | {
+                      type: "italic";
+                    }
+                  | {
+                      type: "link";
+                      attrs: {
+                        /** @minLength 1 */
+                        href: string;
+                      };
+                    }
+                )[];
+              }[];
+            }[];
+          }
+      )[];
+    };
   };
 }
 
@@ -26860,7 +29008,7 @@ export interface PreviewEmailTemplateResponse {
         )
       | null;
     /** @default "en" */
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     subject: string;
     html: string;
     text: string;
@@ -27350,7 +29498,7 @@ export interface ListAvailableEmailTemplatesResponse {
         };
     name: string;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     placeholders: {
       name: string;
       label: string;
@@ -27736,7 +29884,7 @@ export interface SimulateAutomationBody {
   };
   sampleValues?: object;
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface SimulateAutomationResponse {
@@ -27857,7 +30005,7 @@ export interface SimulateAutomationResponse {
       subject: string;
       html: string;
       /** @default "en" */
-      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     }[];
   };
 }
@@ -31692,7 +33840,7 @@ export interface GetAutomationRunResponse {
         | "failed"
         | "cancelled";
       attemptCount: number;
-      language: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr") | null;
+      language: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW") | null;
       createdAt: string;
       completedAt: string | null;
       reasonCode: string | null;
@@ -31706,7 +33854,7 @@ export interface PrepareAiMentorStatisticsProgressBody {
   /** @format uuid */
   studentId: string;
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface GetAllCategoriesResponse {
@@ -31714,8 +33862,8 @@ export interface GetAllCategoriesResponse {
     /** @format uuid */
     id: string;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string | null;
   }[];
   pagination: {
@@ -31731,15 +33879,15 @@ export interface GetCategoryByIdResponse {
     /** @format uuid */
     id: string;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string | null;
   };
 }
 
 export interface CreateCategoryBody {
   title: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateCategoryResponse {
@@ -31754,7 +33902,7 @@ export interface UpdateCategoryBody {
   /** @format uuid */
   id?: string;
   title?: string;
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface UpdateCategoryResponse {
@@ -31762,8 +33910,8 @@ export interface UpdateCategoryResponse {
     /** @format uuid */
     id: string;
     title: string;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     createdAt: string | null;
   };
 }
@@ -32371,8 +34519,8 @@ export interface GetLearningPathsResponse {
     sequenceEnabled: boolean;
     /** @format uuid */
     authorId: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string;
     updatedAt: string;
   } & {
@@ -32426,8 +34574,8 @@ export interface GetLearningPathByIdResponse {
     sequenceEnabled: boolean;
     /** @format uuid */
     authorId: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string;
     updatedAt: string;
   } & {
@@ -32467,7 +34615,7 @@ export interface GetLearningPathByIdResponse {
 }
 
 export interface CreateLearningPathBody {
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   title: string;
   description: string;
   thumbnailReference?: string | null;
@@ -32502,15 +34650,15 @@ export interface CreateLearningPathResponse {
     sequenceEnabled: boolean;
     /** @format uuid */
     authorId: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string;
     updatedAt: string;
   };
 }
 
 export interface UpdateLearningPathBody {
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   title?: string;
   description?: string;
   thumbnailReference?: string | null;
@@ -32545,8 +34693,8 @@ export interface UpdateLearningPathResponse {
     sequenceEnabled: boolean;
     /** @format uuid */
     authorId: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     createdAt: string;
     updatedAt: string;
   };
@@ -33010,7 +35158,7 @@ export interface RunReportBody {
     | "attempts"
     | "lastActivity";
   sortDirection?: "asc" | "desc";
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /**
    * @min 1
    * @default 1
@@ -33767,7 +35915,7 @@ export interface UpdateReportConfigurationResponse {
 
 export interface CreateReportExportBody {
   format: "xlsx" | "pdf";
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   query: {
     view: "organisation" | "developmentPaths" | "course" | "learner";
     /**
@@ -33874,7 +36022,7 @@ export interface CreateReportExportBody {
       | "attempts"
       | "lastActivity";
     sortDirection?: "asc" | "desc";
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     /**
      * @min 1
      * @default 1
@@ -33925,7 +36073,7 @@ export interface ListThreadsResponse {
       id: string;
       title: string;
       /** @default "en" */
-      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       archived: boolean;
       createdAt: string;
       updatedAt: string;
@@ -33956,7 +36104,7 @@ export interface CreateThreadBody {
    */
   title?: string;
   /** @default "en" */
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateThreadResponse {
@@ -33965,7 +36113,7 @@ export interface CreateThreadResponse {
     id: string;
     title: string;
     /** @default "en" */
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     archived: boolean;
     createdAt: string;
     updatedAt: string;
@@ -34000,7 +36148,7 @@ export interface UpdateThreadResponse {
     id: string;
     title: string;
     /** @default "en" */
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     archived: boolean;
     createdAt: string;
     updatedAt: string;
@@ -34044,6 +36192,10 @@ export interface OpenCourseHandoffResponse {
 export interface ListMessagesResponse {
   data: {
     items: {
+      mentions?: {
+        ref: string;
+        displayName: string;
+      }[];
       /** @format uuid */
       id: string;
       clientMessageId?: string | null;
@@ -34112,12 +36264,16 @@ export interface SendMessageBody {
    */
   text: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface SendMessageResponse {
   data: {
     userMessage: {
+      mentions?: {
+        ref: string;
+        displayName: string;
+      }[];
       /** @format uuid */
       id: string;
       clientMessageId?: string | null;
@@ -34157,6 +36313,10 @@ export interface SendMessageResponse {
       updatedAt: string;
     };
     assistantMessage: {
+      mentions?: {
+        ref: string;
+        displayName: string;
+      }[];
       /** @format uuid */
       id: string;
       clientMessageId?: string | null;
@@ -35038,7 +37198,7 @@ export interface AppendBody {
   threadKey: string;
   /** @maxLength 200 */
   title?: string;
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /**
    * @maxItems 100
    * @minItems 1
@@ -35076,7 +37236,7 @@ export interface AppendResponse {
 
 export interface CreateArticleSectionBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateArticleSectionResponse {
@@ -35092,8 +37252,8 @@ export interface GetArticleSectionResponse {
     id: string;
     title: string;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     assignedArticlesCount: number;
   };
 }
@@ -35101,7 +37261,7 @@ export interface GetArticleSectionResponse {
 export interface UpdateArticleSectionBody {
   translations: {
     /** @default "en" */
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     title?: string;
   }[];
 }
@@ -35115,7 +37275,7 @@ export interface UpdateArticleSectionResponse {
 
 export interface AddNewLanguageToSectionBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface AddNewLanguageToSectionResponse {
@@ -35208,8 +37368,8 @@ export interface GetArticleResponse {
     status: string;
     isPublic: boolean;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     publishedAt: string | null;
     authorName: string;
     authorDeleted: boolean;
@@ -35324,7 +37484,7 @@ export type GetArticlesResponse = {
 
 export interface CreateArticleBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @format uuid */
   sectionId: string;
 }
@@ -35345,7 +37505,7 @@ export interface UpdateArticleResponse {
 
 export interface AddNewLanguageBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface AddNewLanguageResponse {
@@ -35362,7 +37522,7 @@ export interface UploadFileToArticleBody {
    */
   file?: File;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   title: string;
   description: string;
   visibility?: "public" | "private";
@@ -35379,7 +37539,7 @@ export interface GenerateArticlePreviewBody {
   /** @format uuid */
   articleId: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   content: string;
 }
 
@@ -35398,8 +37558,8 @@ export interface GetDraftNewsListResponse {
     status: string;
     isPublic: boolean;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     publishedAt: string | null;
     authorName: string;
     authorDeleted: boolean;
@@ -35460,7 +37620,7 @@ export interface GenerateNewsPreviewBody {
   /** @format uuid */
   newsId: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   content: string;
 }
 
@@ -35480,8 +37640,8 @@ export interface GetNewsResponse {
     status: string;
     isPublic: boolean;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     publishedAt: string | null;
     authorName: string;
     authorDeleted: boolean;
@@ -35541,8 +37701,8 @@ export interface GetNewsListResponse {
     status: string;
     isPublic: boolean;
     /** @default "en" */
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     publishedAt: string | null;
     authorName: string;
     authorDeleted: boolean;
@@ -35601,7 +37761,7 @@ export interface GetNewsListResponse {
 
 export interface CreateNewsBody {
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateNewsResponse {
@@ -35640,7 +37800,7 @@ export interface UploadFileToNewsBody {
    */
   file?: File;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   title: string;
   description: string;
   visibility?: "public" | "private";
@@ -35658,8 +37818,8 @@ export interface GetQAResponse {
   id: string;
   title: string | null;
   description: string | null;
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-  availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+  availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
 }
 
 export type GetAllQAResponse = {
@@ -35667,14 +37827,14 @@ export type GetAllQAResponse = {
   id: string;
   title: string | null;
   description: string | null;
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-  availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+  availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
 }[];
 
 export interface CreateQABody {
   title: string;
   description: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateQAResponse {
@@ -35704,7 +37864,7 @@ export type InitScormImportBody =
         /** @format uuid */
         categoryId: string;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         status?: "draft" | "published" | "private";
         thumbnailS3Key?: string;
         priceInCents?: number;
@@ -35725,7 +37885,7 @@ export type InitScormImportBody =
         chapterId: string;
         title: string;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       };
     }
   | {
@@ -35741,7 +37901,7 @@ export type InitScormImportBody =
       metadata: {
         title: string;
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       };
     };
 
@@ -35864,7 +38024,7 @@ export interface CommitScormAttemptBody {
   /** @format uuid */
   courseId: string;
   values: object;
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CommitScormAttemptResponse {
@@ -35889,7 +38049,7 @@ export interface FinishScormAttemptBody {
   /** @format uuid */
   courseId: string;
   values: object;
-  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface FinishScormAttemptResponse {
@@ -36096,7 +38256,7 @@ export interface CreateTenantBody {
   adminFirstName: string;
   /** @minLength 1 */
   adminLastName: string;
-  adminLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  adminLanguage?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
 }
 
 export interface CreateTenantResponse {
@@ -36378,8 +38538,8 @@ export interface GetGroupsResponse {
     id: string;
     name: string;
     characteristic: string | null;
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     users?: {
       id: string;
       createdAt: string;
@@ -36458,8 +38618,8 @@ export interface GetTenantCoursesResponse {
     id: string;
     title: string;
     description: string;
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+    availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
     thumbnailUrl: string | null;
     status: "draft" | "published" | "private";
     originType: "regular" | "master" | "exported";
@@ -37191,6 +39351,8 @@ export interface GetAdminAchievementResponse {
       es?: string;
       /** @maxLength 500 */
       fr?: string;
+      /** @maxLength 500 */
+      "zh-TW"?: string;
     };
     description: {
       /** @maxLength 500 */
@@ -37207,8 +39369,10 @@ export interface GetAdminAchievementResponse {
       es?: string;
       /** @maxLength 500 */
       fr?: string;
+      /** @maxLength 500 */
+      "zh-TW"?: string;
     };
-    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   };
 }
 
@@ -37228,6 +39392,8 @@ export interface CreateAchievementBody {
     es?: string;
     /** @maxLength 500 */
     fr?: string;
+    /** @maxLength 500 */
+    "zh-TW"?: string;
   };
   description: {
     /** @maxLength 500 */
@@ -37244,8 +39410,10 @@ export interface CreateAchievementBody {
     es?: string;
     /** @maxLength 500 */
     fr?: string;
+    /** @maxLength 500 */
+    "zh-TW"?: string;
   };
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   eventType: "login" | "lesson_completed" | "course_completed" | "quiz_completed";
   requirementType: "first_time" | "count" | "streak" | "time_window";
   windowDays: number | null;
@@ -37376,6 +39544,8 @@ export interface UpdateAchievementBody {
     es?: string;
     /** @maxLength 500 */
     fr?: string;
+    /** @maxLength 500 */
+    "zh-TW"?: string;
   };
   description: {
     /** @maxLength 500 */
@@ -37392,8 +39562,10 @@ export interface UpdateAchievementBody {
     es?: string;
     /** @maxLength 500 */
     fr?: string;
+    /** @maxLength 500 */
+    "zh-TW"?: string;
   };
-  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   eventType: "login" | "lesson_completed" | "course_completed" | "quiz_completed";
   requirementType: "first_time" | "count" | "streak" | "time_window";
   windowDays: number | null;
@@ -37725,7 +39897,7 @@ export interface GetActivityLogsResponse {
 export interface OpenAuthoringSessionBody {
   /** @format uuid */
   commandId: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @format uuid */
   personScopeId?: string;
   /** @format uuid */
@@ -37746,7 +39918,7 @@ export interface OpenAuthoringSessionResponse {
     sessionId: string;
     /** @format uuid */
     courseId: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     status: "active" | "paused" | "stopped" | "discarded";
     snapshotSequence: number;
     workspaceRevision: number;
@@ -37863,7 +40035,7 @@ export interface ListAuthoringSessionsResponse {
     sessionId: string;
     /** @format uuid */
     courseId: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     status: "active" | "paused" | "stopped" | "discarded";
     /**
      * @minLength 1
@@ -37895,7 +40067,7 @@ export interface GetAuthoringSessionResponse {
     sessionId: string;
     /** @format uuid */
     courseId: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     status: "active" | "paused" | "stopped" | "discarded";
     snapshotSequence: number;
     workspaceRevision: number;
@@ -38092,7 +40264,7 @@ export type SendAuthoringCommandBody =
           /** @format uuid */
           targetId: string;
           kind: "course" | "chapter" | "lesson" | "block" | "question";
-          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
           baselineHash: string | null;
           blockIds: string[];
           questionIds?: string[];
@@ -38139,7 +40311,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38369,7 +40541,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38385,7 +40557,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38402,7 +40574,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38435,7 +40607,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38451,7 +40623,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38467,7 +40639,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38478,7 +40650,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38521,7 +40693,7 @@ export type SendAuthoringCommandBody =
           /** @format uuid */
           targetId: string;
           kind: "course" | "chapter" | "lesson" | "block" | "question";
-          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
           baselineHash: string | null;
           blockIds: string[];
           questionIds?: string[];
@@ -38568,7 +40740,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38798,7 +40970,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38814,7 +40986,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38831,7 +41003,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38864,7 +41036,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38880,7 +41052,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38896,7 +41068,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38907,7 +41079,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -38949,7 +41121,7 @@ export type SendAuthoringCommandBody =
           /** @format uuid */
           targetId: string;
           kind: "course" | "chapter" | "lesson" | "block" | "question";
-          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
           baselineHash: string | null;
           blockIds: string[];
           questionIds?: string[];
@@ -38996,7 +41168,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39226,7 +41398,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39242,7 +41414,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39259,7 +41431,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39292,7 +41464,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39308,7 +41480,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39324,7 +41496,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39335,7 +41507,7 @@ export type SendAuthoringCommandBody =
             operationId: string;
             /** @format uuid */
             targetId: string;
-            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+            language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
             baselineHash: string | null;
             dependencies: string[];
             fieldBaselines?: object;
@@ -39516,7 +41688,7 @@ export interface GetAuthoringCourseContextResponse {
   data: {
     /** @format uuid */
     courseId: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     course: {
       /** @format uuid */
       id: string;
@@ -39677,10 +41849,10 @@ export interface GetAuthoringCourseContextResponse {
               needsConfiguration: boolean;
               hasMissingTranslations: boolean;
               /** @default "en" */
-              language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+              language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
               /** @default "en" */
-              baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-              availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+              baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+              availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
               type: "teacher";
               taskGoal: string;
               expertise: string;
@@ -39698,10 +41870,10 @@ export interface GetAuthoringCourseContextResponse {
               needsConfiguration: boolean;
               hasMissingTranslations: boolean;
               /** @default "en" */
-              language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+              language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
               /** @default "en" */
-              baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-              availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+              baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+              availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
               type: "roleplay";
               scenario: string;
               aiRole: string;
@@ -39750,9 +41922,9 @@ export interface GetAuthoringCourseContextResponse {
             id: string;
             description: string;
           }[];
-          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-          baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
-          availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr")[];
+          language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+          baseLanguage: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
+          availableLocales: ("en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW")[];
         } | null;
         blocks?: {
           /** @format uuid */
@@ -39768,7 +41940,7 @@ export interface GetAuthoringCourseContextResponse {
 export interface OpenAuthoringDraftBody {
   /** @format uuid */
   commandId: string;
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @format uuid */
   personScopeId?: string;
   /** @format uuid */
@@ -39789,7 +41961,7 @@ export interface OpenAuthoringDraftResponse {
     sessionId: string;
     /** @format uuid */
     courseId: string;
-    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+    language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
     status: "active" | "paused" | "stopped" | "discarded";
     snapshotSequence: number;
     workspaceRevision: number;
@@ -40524,7 +42696,7 @@ export interface OpenCreatorSessionBody {
   /** @format uuid */
   personScopeId?: string;
   /** @default "en" */
-  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+  language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
   /** @maxLength 32000 */
   brief: string;
   /** @format uuid */
@@ -40572,6 +42744,10 @@ export interface OpenCreatorSessionResponse {
       sourceRefs?: string[];
     }[];
     turns: {
+      mentions?: {
+        ref: string;
+        displayName: string;
+      }[];
       /** @format uuid */
       id: string;
       role: "user" | "assistant";
@@ -40625,6 +42801,10 @@ export interface GetCreatorSessionResponse {
       sourceRefs?: string[];
     }[];
     turns: {
+      mentions?: {
+        ref: string;
+        displayName: string;
+      }[];
       /** @format uuid */
       id: string;
       role: "user" | "assistant";
@@ -40767,6 +42947,10 @@ export interface SendCreatorCommandResponse {
       sourceRefs?: string[];
     }[];
     turns: {
+      mentions?: {
+        ref: string;
+        displayName: string;
+      }[];
       /** @format uuid */
       id: string;
       role: "user" | "assistant";
@@ -41608,7 +43792,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     settingsControllerGetPublicRegistrationForm: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -42417,7 +44601,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     statisticsControllerGetUserStatistics: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -42438,7 +44622,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     statisticsControllerGetStats: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -42487,7 +44671,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     statisticsControllerGetDashboardIncompleteCourses: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -42508,7 +44692,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     statisticsControllerGetDashboardDeadlineRisks: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         type?: "overdue" | "dueSoon";
         /**
          * @min 1
@@ -42541,7 +44725,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     statisticsControllerGetDashboardDeadlineRiskCourseSummaries: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         urgencyOrder?: "mostUrgent" | "leastUrgent";
         /** @min 1 */
         page?: number;
@@ -42571,7 +44755,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         sortBy?: "name" | "dueDate" | "urgency" | "studentCount";
         sortDirection?: "asc" | "desc";
         urgency?: "overdue" | "dueSoon";
@@ -42657,7 +44841,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43019,7 +45203,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         page?: number;
         perPage?: number;
         sort?: string;
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43040,7 +45224,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     groupControllerGetGroupById: (
       groupId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43100,7 +45284,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         page?: number;
         perPage?: number;
         sort?: string;
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43153,7 +45337,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     groupControllerCreateLanguage: (
       groupId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43174,7 +45358,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     groupControllerDeleteLanguage: (
       groupId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43239,7 +45423,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     groupControllerGetGroupsByCourse: (
       courseId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43282,7 +45466,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         page?: number;
         perPage?: number;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         isArchived?: "true" | "false" | "all";
       },
       params: RequestParams = {},
@@ -43307,7 +45491,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         page?: number;
         perPage?: number;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43350,7 +45534,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
           | "-chapterCount"
           | "-enrolledParticipantsCount";
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43371,7 +45555,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     courseControllerGetStudentDashboardSummary: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43440,7 +45624,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
           | "-isEnrolledByGroup";
         groups?: string[];
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         perPage?: number;
@@ -43488,7 +45672,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         excludeCourseId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43533,7 +45717,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         excludeCourseId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43556,7 +45740,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         limit?: number;
         days?: number;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43584,7 +45768,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         title?: string;
         description?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43606,7 +45790,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       query: {
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43644,7 +45828,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       query: {
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43667,7 +45851,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -43690,7 +45874,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44119,7 +46303,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44143,7 +46327,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         groupId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44181,7 +46365,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
           | "-lastActivity"
           | "-lastCompletedLessonName";
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44220,7 +46404,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
           | "-attempts"
           | "-lastAttempt";
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44259,7 +46443,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
           | "-lastSession"
           | "-lastCompletedLessonName";
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44281,7 +46465,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44302,7 +46486,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44323,7 +46507,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44344,7 +46528,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44669,7 +46853,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44797,7 +46981,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         description?: string;
         lessonCompleted?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -44819,7 +47003,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @format uuid */
         studentId?: string;
       },
@@ -45096,7 +47280,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         lessonId?: string;
         /** @format binary */
         file: File;
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         title: string;
         description: string;
         contextId?: string;
@@ -45271,7 +47455,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     aiJudgeConfigurationControllerGetConfiguration: (
       lessonId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45311,7 +47495,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     aiJudgeConfigurationControllerUpdateTranslations: (
       lessonId: string,
-      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr",
+      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW",
       data: UpdateTranslationsBody,
       params: RequestParams = {},
     ) =>
@@ -45423,7 +47607,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       lessonId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45463,7 +47647,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     aiMentorConfigurationControllerUpdateAiMentorConfigurationTranslations: (
       lessonId: string,
-      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr",
+      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW",
       data: UpdateAiMentorConfigurationTranslationsBody,
       params: RequestParams = {},
     ) =>
@@ -45576,7 +47760,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         id: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45598,7 +47782,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @format uuid */
         groupId?: string;
         search?: string;
@@ -45628,7 +47812,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         userId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         perPage?: number;
@@ -45653,7 +47837,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     certificatesControllerGetDashboardSummary: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45674,7 +47858,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     certificatesControllerGetDashboardCertificates: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         /** @min 1 */
@@ -45703,7 +47887,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         courseId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45782,7 +47966,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45809,7 +47993,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         perPage?: number;
         search?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45852,7 +48036,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         token: string;
         /** @default "en" */
-        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -45874,7 +48058,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         token: string;
         /** @default "en" */
-        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46067,7 +48251,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         from?: string;
         /** @format date-time */
         to?: string;
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         type?: "practice" | "ai-mentor" | "assistant";
         status?: "active" | "completed" | "archived";
       },
@@ -46090,7 +48274,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     adminAiThreadsControllerGetAdminAiThreadDetails: (
       threadId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46199,7 +48383,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         search?: string;
         type?: "image" | "video" | "pdf" | "presentation" | "document" | "other";
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46221,7 +48405,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46363,7 +48547,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         courseId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46403,7 +48587,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46488,7 +48672,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format binary */
         file: File;
         relationshipType: "live_training_before" | "live_training_after";
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46512,7 +48696,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       resourceId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46535,7 +48719,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       resourceId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46556,7 +48740,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     liveTrainingSessionsControllerGetSessions: (
       liveTrainingId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46577,7 +48761,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     liveTrainingSessionsControllerStartSession: (
       liveTrainingId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46598,7 +48782,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     liveTrainingSessionsControllerJoinCurrentSession: (
       liveTrainingId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46619,7 +48803,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     liveTrainingSessionsControllerGetParticipantProfilePictures: (
       liveTrainingId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46641,7 +48825,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       liveTrainingId: string,
       sessionId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46663,7 +48847,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       liveTrainingId: string,
       sessionId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -46696,7 +48880,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     announcementsControllerGetAllAnnouncements: (
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         feed?: "all" | "admin_announcements" | "system";
         status?: "scheduled" | "published";
         /** @min 1 */
@@ -46759,7 +48943,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         content?: string;
         search?: string;
         isRead?: string;
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         /** @min 1 */
@@ -47513,7 +49697,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     getHelpdeskTutorial: (
       key: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -47534,7 +49718,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     getHelpdeskDomains: (
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -47555,7 +49739,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     emailTemplateManagementControllerListEmailTemplateEvents: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -47660,7 +49844,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @maxLength 200 */
         search?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -47913,7 +50097,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     emailTemplateManagementControllerRemoveEmailTemplateLanguage: (
       id: string,
-      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr",
+      language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW",
       params: RequestParams = {},
     ) =>
       this.request<RemoveEmailTemplateLanguageResponse, any>({
@@ -47978,7 +50162,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         search?: string;
         status?: "draft" | "enabled" | "disabled" | "archived";
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48000,7 +50184,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       data: CreateAutomationBody,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48028,7 +50212,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         id?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         /**
@@ -48056,7 +50240,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     automationManagementControllerListAutomationEvents: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48077,7 +50261,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     automationManagementControllerListAvailableEmailTemplates: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48098,7 +50282,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     automationManagementControllerListBuiltInAutomationTemplates: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48175,7 +50359,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         | "content_marketplace_course_update",
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48197,7 +50381,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48220,7 +50404,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       data: UpdateAutomationBody,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48258,7 +50442,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48281,7 +50465,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       data: ApplyAutomationBody,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48305,7 +50489,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48327,7 +50511,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48349,7 +50533,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48463,7 +50647,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         page?: number;
         perPage?: number;
         sort?: "title" | "creationDate" | "-title" | "-creationDate";
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48500,7 +50684,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     categoryControllerGetCategoryById: (
       id: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48541,7 +50725,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     categoryControllerCreateLanguage: (
       id: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48562,7 +50746,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     categoryControllerDeleteLanguage: (
       id: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -48827,7 +51011,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     forumControllerGetCourseDiscussions: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         /**
@@ -48858,7 +51042,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -49037,7 +51221,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @min 1 */
         page?: number;
         perPage?: number;
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         searchQuery?: string;
       },
       params: RequestParams = {},
@@ -49078,7 +51262,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     learningPathControllerGetLearningPathById: (
       learningPathId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -49136,7 +51320,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     learningPathControllerCreateLanguage: (
       learningPathId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -49429,7 +51613,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         learningPathId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -49489,7 +51673,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         token: string;
         /** @default "en" */
-        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -49511,7 +51695,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         token: string;
         /** @default "en" */
-        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        lang?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -49533,7 +51717,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @maxLength 500 */
         searchQuery?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         mode?: "keyword" | "hybrid";
       },
       params: RequestParams = {},
@@ -49649,7 +51833,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     reportControllerGetReportOptions: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @maxLength 200 */
         search?: string;
       },
@@ -49784,7 +51968,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     reportControllerDownloadSummaryReport: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @format uuid */
         courseId?: string;
       },
@@ -50244,7 +52428,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     competenciesControllerGetCompetencyOptions: (
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50428,7 +52612,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50504,7 +52688,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50524,7 +52708,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     articlesControllerGetDraftArticles: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50545,7 +52729,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     articlesControllerGetArticleToc: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         isDraftMode?: boolean | "true" | "false";
       },
       params: RequestParams = {},
@@ -50588,7 +52772,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         isDraftMode?: boolean | "true" | "false";
       },
       params: RequestParams = {},
@@ -50646,7 +52830,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     articlesControllerGetArticles: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50705,7 +52889,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50764,7 +52948,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     newsControllerGetDraftNewsList: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
       },
@@ -50827,7 +53011,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50907,7 +53091,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     newsControllerGetNewsList: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
       },
@@ -50947,7 +53131,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -50989,7 +53173,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       qaId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -51012,7 +53196,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       data: UpdateQABody,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -51047,7 +53231,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     qaControllerGetAllQa: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -51085,7 +53269,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       qaId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -51106,7 +53290,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       qaId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -51308,7 +53492,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         lessonId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @format uuid */
         scoId?: string;
       },
@@ -51333,7 +53517,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @format uuid */
         lessonId?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @format uuid */
         scoId?: string;
       },
@@ -51963,7 +54147,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         page?: number;
         perPage?: number;
         sort?: "name" | "characteristic" | "createdAt";
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -52098,7 +54282,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @maxLength 200 */
         keyword?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page?: number;
         /**
@@ -52129,7 +54313,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       courseId: string,
       query: {
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -52503,7 +54687,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       userId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -52524,7 +54708,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     achievementAdminControllerGetAdminAchievements: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -52565,7 +54749,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       id: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -52626,7 +54810,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     leaderboardControllerGetLeaderboardScopes: (
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -52763,7 +54947,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       listingId: string,
       query: {
         /** @default "en" */
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -53186,7 +55370,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     courseAuthoringControllerGetAuthoringCourseContext: (
       courseId: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         lessonIds?: string[];
       },
       params: RequestParams = {},
@@ -53278,7 +55462,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     phishingControllerGetPhishingOptions: (
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -53298,7 +55482,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
      */
     phishingControllerSearchPhishingOptions: (
       query: {
-        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @min 1 */
         page: number;
         /** @maxLength 200 */
@@ -53390,7 +55574,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
     phishingControllerGetPhishingReport: (
       id: string,
       query?: {
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>
@@ -53488,7 +55672,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @minLength 1 */
         end?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @minLength 1 */
         timezone?: string;
       },
@@ -53515,7 +55699,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
         /** @minLength 1 */
         end?: string;
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
         /** @minLength 1 */
         timezone?: string;
         view?: "all" | "upcoming";
@@ -53542,7 +55726,7 @@ export class API<SecurityDataType extends unknown> extends HttpClient<SecurityDa
       eventId: string,
       query?: {
         /** @default "en" */
-        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr";
+        language?: "en" | "pl" | "de" | "lt" | "cs" | "es" | "fr" | "zh-TW";
       },
       params: RequestParams = {},
     ) =>

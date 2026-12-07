@@ -407,6 +407,11 @@ export class LearningPathCertificateService {
         pageTitle: `Certificat de réussite du parcours de développement « ${title} »`,
         pageDescription: `${context.certificate.fullName} a terminé le parcours de développement « ${title} » et obtenu un certificat.`,
       },
+      "zh-TW": {
+        openLabel: "開啟平台",
+        pageTitle: `「${title}」學習路徑完訓證書`,
+        pageDescription: `${context.certificate.fullName} 已完成「${title}」學習路徑並取得證書。`,
+      },
     } as const satisfies Record<
       SupportedLanguages,
       { openLabel: string; pageTitle: string; pageDescription: string }

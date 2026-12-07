@@ -22,6 +22,7 @@ import type { PublishedEmailTemplate, EmailTemplateVariant } from "./publication
 
 const suffixes = {
   withDeadline: {
+    "zh-TW": "有截止期限",
     en: "with deadline",
     pl: "z terminem",
     de: "mit Frist",
@@ -31,6 +32,7 @@ const suffixes = {
     lt: "su terminu",
   },
   withoutDeadline: {
+    "zh-TW": "無截止期限",
     en: "without deadline",
     pl: "bez terminu",
     de: "ohne Frist",
@@ -40,6 +42,7 @@ const suffixes = {
     lt: "be termino",
   },
   withCertificate: {
+    "zh-TW": "有證書",
     en: "with certificate",
     pl: "z certyfikatem",
     de: "mit Zertifikat",
@@ -49,6 +52,7 @@ const suffixes = {
     lt: "su pažymėjimu",
   },
   withoutCertificate: {
+    "zh-TW": "無證書",
     en: "without certificate",
     pl: "bez certyfikatu",
     de: "ohne Zertifikat",
@@ -58,6 +62,7 @@ const suffixes = {
     lt: "be pažymėjimo",
   },
   reset: {
+    "zh-TW": "由管理員重設",
     en: "reset by administrator",
     pl: "reset przez administratora",
     de: "vom Administrator zurückgesetzt",
@@ -67,6 +72,7 @@ const suffixes = {
     lt: "nustatyta iš naujo administratoriaus",
   },
   expired: {
+    "zh-TW": "已到期",
     en: "validity ended",
     pl: "koniec ważności",
     de: "Gültigkeit abgelaufen",
@@ -76,6 +82,7 @@ const suffixes = {
     lt: "galiojimas baigėsi",
   },
   course: {
+    "zh-TW": "課程",
     en: "course",
     pl: "kurs",
     de: "Kurs",
@@ -85,6 +92,7 @@ const suffixes = {
     lt: "kursas",
   },
   platform: {
+    "zh-TW": "平台",
     en: "platform",
     pl: "platforma",
     de: "Plattform",
@@ -94,6 +102,7 @@ const suffixes = {
     lt: "platforma",
   },
   today: {
+    "zh-TW": "今天截止",
     en: "due today",
     pl: "termin dzisiaj",
     de: "heute fällig",
@@ -103,6 +112,7 @@ const suffixes = {
     lt: "terminas šiandien",
   },
   tomorrow: {
+    "zh-TW": "明天截止",
     en: "due tomorrow",
     pl: "termin jutro",
     de: "morgen fällig",
@@ -112,6 +122,7 @@ const suffixes = {
     lt: "terminas rytoj",
   },
   upcoming: {
+    "zh-TW": "即將截止",
     en: "upcoming deadline",
     pl: "nadchodzący termin",
     de: "bevorstehende Frist",
