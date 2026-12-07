@@ -9,11 +9,10 @@ import {
 import {
   AUTOMATION_EVENT_KINDS,
   PERMISSIONS,
-  SUPPORTED_LANGUAGES,
+  DEFAULT_PLATFORM_LANGUAGE,
   SYSTEM_ROLE_SLUGS,
 } from "@repo/shared";
 import { eq } from "drizzle-orm";
-import { match } from "ts-pattern";
 
 import { CORS_ORIGIN } from "src/auth/consts";
 import { NotificationEvent } from "src/automation-execution/events/notification-event";
@@ -51,7 +50,6 @@ import {
 import type { NotificationRecipient } from "src/automation-execution/automation-execution.types";
 import type { CurrentUserType } from "src/common/types/current-user.type";
 import type { ImportUserResponse, SkippedUserImport } from "src/user/schemas/createUser.schema";
-import type { CreateUserSettingsResolution } from "src/user/types/create-user-settings-resolution.type";
 
 @Injectable()
 export class UserImportService {
@@ -402,7 +400,12 @@ export class UserImportService {
   ): Promise<CreateUsersCoreBulkResult[]> {
     if (!userImportRows.length) return [];
 
-    const createdUserImportRows = await this.createUsersAndMapToImportRows(userImportRows, trx);
+    const createdUserImportRows = (
+      await this.createUsersAndMapToImportRows(userImportRows, trx)
+    ).map((row) => ({
+      ...row,
+      newUsersLanguage: row.importRow.language ?? DEFAULT_PLATFORM_LANGUAGE,
+    }));
 
     await this.userLimitService.enforceTenantUserLimit(context.creator.tenantId, trx);
 
@@ -414,13 +417,14 @@ export class UserImportService {
       trx,
     );
 
-    const createUserSettings = await this.prepareCreateUserSettingsBulk(
-      userImportRows,
-      createdUserImportRows,
-      context,
+    await this.settingsService.createSettingsForUsers(
+      createdUserImportRows.map(({ importRow, createdUser, newUsersLanguage }) => ({
+        userId: createdUser.id,
+        roleSlugs: importRow.roleSlugs,
+        customSettings: { language: newUsersLanguage },
+      })),
       trx,
     );
-    await this.settingsService.createSettingsForUsers(createUserSettings.userSettings, trx);
 
     const userDetailsToInsert = await this.prepareUserDetailsToInsert(createdUserImportRows, trx);
     await this.userImportRepository.insertUserDetails(userDetailsToInsert, trx);
@@ -435,11 +439,9 @@ export class UserImportService {
       });
     }
 
-    return createdUserImportRows.map(({ importRow, createdUser }) => ({
+    return createdUserImportRows.map(({ importRow, createdUser, newUsersLanguage }) => ({
       createdUser,
-      newUsersLanguage:
-        createUserSettings.settingsByEmail.get(importRow.email)?.newUsersLanguage ??
-        SUPPORTED_LANGUAGES.EN,
+      newUsersLanguage,
       groupIds: importRow.groupIds ?? [],
     }));
   }
@@ -538,58 +540,5 @@ export class UserImportService {
         userId: createdUser.id,
         contactEmail: createdUser.email,
       }));
-  }
-
-  private async resolveCreateUsersSettingsBulk(
-    userImportRows: CreateUsersCoreBulkItem[],
-    context: Exclude<CreateUserContext, { flowType: typeof USER_CREATION_FLOW_TYPE.REGISTRATION }>,
-    trx: DatabasePg,
-  ): Promise<Map<string, CreateUserSettingsResolution>> {
-    const adminCreatorLanguage = await match(context)
-      .with({ flowType: USER_CREATION_FLOW_TYPE.ADMIN }, async ({ creator }) => {
-        const creatorSettings = await this.settingsService.getUserSettings(creator.userId, trx);
-
-        return creatorSettings.language;
-      })
-      .otherwise(() => undefined);
-
-    return new Map(
-      userImportRows.map((importRow) => {
-        const newUsersLanguage =
-          importRow.language ?? adminCreatorLanguage ?? SUPPORTED_LANGUAGES.EN;
-
-        const settingsOverride = match(context)
-          .with({ flowType: USER_CREATION_FLOW_TYPE.ADMIN }, () => ({
-            language: newUsersLanguage,
-          }))
-          .otherwise(() => undefined);
-
-        return [
-          importRow.email,
-          {
-            newUsersLanguage,
-            settingsOverride,
-          },
-        ];
-      }),
-    );
-  }
-
-  private async prepareCreateUserSettingsBulk(
-    userImportRows: CreateUsersCoreBulkItem[],
-    createdUserImportRows: CreateUsersCoreBulkCreatedRow[],
-    context: Exclude<CreateUserContext, { flowType: typeof USER_CREATION_FLOW_TYPE.REGISTRATION }>,
-    trx: DatabasePg,
-  ) {
-    const settingsByEmail = await this.resolveCreateUsersSettingsBulk(userImportRows, context, trx);
-
-    return {
-      settingsByEmail,
-      userSettings: createdUserImportRows.map(({ importRow, createdUser }) => ({
-        userId: createdUser.id,
-        roleSlugs: importRow.roleSlugs,
-        customSettings: settingsByEmail.get(importRow.email)?.settingsOverride,
-      })),
-    };
   }
 }

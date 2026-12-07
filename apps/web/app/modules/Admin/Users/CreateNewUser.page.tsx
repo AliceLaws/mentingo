@@ -1,6 +1,11 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useNavigate } from "@remix-run/react";
-import { MAX_USER_NAME_LENGTH, SUPPORTED_LANGUAGES, SYSTEM_ROLE_SLUGS } from "@repo/shared";
+import {
+  DEFAULT_PLATFORM_LANGUAGE,
+  MAX_USER_NAME_LENGTH,
+  SUPPORTED_LANGUAGES,
+  SYSTEM_ROLE_SLUGS,
+} from "@repo/shared";
 import { Info, UserPlus } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { useTranslation } from "react-i18next";
@@ -81,7 +86,7 @@ export default function CreateNewUserPage() {
       email: "",
       roleSlugs: [],
       managedGroupIds: [],
-      language: adminsSettings?.language,
+      language: DEFAULT_PLATFORM_LANGUAGE,
     },
   });
 

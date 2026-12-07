@@ -1,4 +1,4 @@
-import { LEADERBOARD_VISIBILITY, SUPPORTED_LANGUAGES } from "@repo/shared";
+import { DEFAULT_PLATFORM_LANGUAGE, LEADERBOARD_VISIBILITY } from "@repo/shared";
 
 const DEFAULT_COMPANY_INFORMATION = {
   companyName: "",
@@ -47,7 +47,7 @@ export const DEFAULT_GLOBAL_SETTINGS = {
 };
 
 export const DEFAULT_STUDENT_SETTINGS = {
-  language: SUPPORTED_LANGUAGES.EN,
+  language: DEFAULT_PLATFORM_LANGUAGE,
   isMFAEnabled: false,
   MFASecret: null,
 };

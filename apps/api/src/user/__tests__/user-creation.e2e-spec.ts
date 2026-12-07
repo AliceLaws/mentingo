@@ -1,6 +1,6 @@
 import { faker } from "@faker-js/faker";
-import { AUTOMATION_EVENT_KINDS, SYSTEM_ROLE_SLUGS } from "@repo/shared";
-import { eq } from "drizzle-orm";
+import { AUTOMATION_EVENT_KINDS, SUPPORTED_LANGUAGES, SYSTEM_ROLE_SLUGS } from "@repo/shared";
+import { eq, inArray } from "drizzle-orm";
 import request from "supertest";
 
 import { NotificationEvent } from "src/automation-execution/events/notification-event";
@@ -12,6 +12,7 @@ import { createGroupFactory } from "../../../test/factory/group.factory";
 import { deliverPendingAutomationEmails } from "../../../test/helpers/automation-emails";
 import {
   arrangeSignedInUserWithRole,
+  arrangeUserWithRole,
   createUserManagementTestContext,
   findOutboxPayloads,
   resetUserManagementTenant,
@@ -27,6 +28,10 @@ import {
 
 import type { SignedInUser } from "../../../test/helpers/tenant-user-limit";
 import type { EmailTestingAdapter } from "../../../test/helpers/test-email.adapter";
+
+jest.mock("src/file/validation/detectFileType", () =>
+  jest.requireActual("../../../test/helpers/file-type-detection-double"),
+);
 
 describe("User creation (e2e)", () => {
   let context: UserManagementTestContext;
@@ -170,6 +175,7 @@ describe("User creation (e2e)", () => {
               expect.objectContaining({
                 itemId: response.body.data.id,
                 email: details.email,
+                language: SUPPORTED_LANGUAGES.ZH_TW,
                 accountActionIntentId: expect.any(String),
                 eventFields: expect.objectContaining({ invitedByUserName }),
               }),
@@ -179,13 +185,89 @@ describe("User creation (e2e)", () => {
       ]);
     });
 
-    it("emails the invitation to the new user", async () => {
+    it("emails the invitation in Traditional Chinese by default", async () => {
       const details = newUserDetails();
 
       await createUser({ ...details, roleSlugs: [SYSTEM_ROLE_SLUGS.STUDENT] }).expect(201);
       await deliverPendingAutomationEmails(context.app, context.tenantId);
 
-      expect(emailAdapter.getAllEmails().map(({ to }) => to)).toEqual([details.email]);
+      expect(emailAdapter.getAllEmails()).toEqual([
+        expect.objectContaining({ to: details.email, subject: "你收到加入學習平台的邀請！" }),
+      ]);
+    });
+
+    it("stores and emails the default or explicitly specified language for each imported user", async () => {
+      await updateUserSetting(context, admin.user.id, "language", SUPPORTED_LANGUAGES.EN);
+      const defaultEmail = "imported-default@example.com";
+      const explicitEmail = "imported-english@example.com";
+      const csv = [
+        "email,firstName,lastName,role,language",
+        `${defaultEmail},Default,Learner,student,`,
+        `${explicitEmail},English,Learner,student,en`,
+      ].join("\n");
+
+      const response = await request(context.app.getHttpServer())
+        .post("/api/user/import")
+        .set("Cookie", admin.cookie)
+        .attach("usersFile", Buffer.from(csv), { filename: "users.csv", contentType: "text/csv" });
+
+      expect({ status: response.status, body: response.body }).toMatchObject({
+        status: 201,
+        body: { data: { importedUsersAmount: 2, skippedUsersAmount: 0 } },
+      });
+
+      const importedSettings = await context.dbAdmin
+        .select({ email: users.email, settings: settings.settings })
+        .from(users)
+        .innerJoin(settings, eq(settings.userId, users.id))
+        .where(inArray(users.email, [defaultEmail, explicitEmail]));
+
+      expect(importedSettings).toEqual(
+        expect.arrayContaining([
+          {
+            email: defaultEmail,
+            settings: expect.objectContaining({ language: SUPPORTED_LANGUAGES.ZH_TW }),
+          },
+          {
+            email: explicitEmail,
+            settings: expect.objectContaining({ language: SUPPORTED_LANGUAGES.EN }),
+          },
+        ]),
+      );
+
+      await deliverPendingAutomationEmails(context.app, context.tenantId);
+      expect(emailAdapter.getAllEmails()).toEqual(
+        expect.arrayContaining([
+          expect.objectContaining({ to: defaultEmail, subject: "你收到加入學習平台的邀請！" }),
+          expect.objectContaining({
+            to: explicitEmail,
+            subject: "You're invited to the platform!",
+          }),
+        ]),
+      );
+    });
+
+    it("uses Traditional Chinese for password email when a language is missing and preserves English when chosen", async () => {
+      const [defaultUser, englishUser] = await Promise.all([
+        arrangeUserWithRole(context, SYSTEM_ROLE_SLUGS.STUDENT),
+        arrangeUserWithRole(context, SYSTEM_ROLE_SLUGS.STUDENT),
+      ]);
+      await context.dbAdmin.delete(settings).where(eq(settings.userId, defaultUser.id));
+      await updateUserSetting(context, englishUser.id, "language", SUPPORTED_LANGUAGES.EN);
+
+      await request(context.app.getHttpServer())
+        .post("/api/user/bulk/password-reset-email")
+        .set("Cookie", admin.cookie)
+        .send({ userIds: [defaultUser.id, englishUser.id] })
+        .expect(201);
+
+      await deliverPendingAutomationEmails(context.app, context.tenantId);
+      expect(emailAdapter.getAllEmails()).toEqual(
+        expect.arrayContaining([
+          expect.objectContaining({ to: defaultUser.email, subject: "重設密碼" }),
+          expect.objectContaining({ to: englishUser.email, subject: "Password recovery" }),
+        ]),
+      );
     });
 
     it("assigns the groups a new group manager manages", async () => {

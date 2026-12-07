@@ -1,4 +1,5 @@
 import { Links, Meta, Outlet, Scripts, ScrollRestoration, useRouteError } from "@remix-run/react";
+import { DEFAULT_PLATFORM_LANGUAGE } from "@repo/shared";
 import { Suspense } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -38,7 +39,7 @@ function LocalizedMeta() {
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     // suppressHydrationWarning: the pre-paint script adds accessibility attributes before React hydrates.
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+    <html lang={DEFAULT_PLATFORM_LANGUAGE} className="scroll-smooth" suppressHydrationWarning>
       <head>
         <meta charSet="utf-8" />
         {/* Applies saved accessibility settings before first paint, so a reload does not flash defaults. */}

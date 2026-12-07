@@ -1,5 +1,5 @@
 import { Inject, Injectable } from "@nestjs/common";
-import { SUPPORTED_LANGUAGES } from "@repo/shared";
+import { DEFAULT_PLATFORM_LANGUAGE } from "@repo/shared";
 import { and, eq, inArray, isNotNull, isNull, sql } from "drizzle-orm";
 import { alias } from "drizzle-orm/pg-core";
 
@@ -49,7 +49,7 @@ export class UserPasswordEmailRepository {
         defaultEmailSettings: sql<UserPasswordEmailRecipient["defaultEmailSettings"]>`
           jsonb_build_object(
             'language',
-            COALESCE(NULLIF(${userSettings.settings}->>'language', ''), ${SUPPORTED_LANGUAGES.EN}),
+            COALESCE(NULLIF(${userSettings.settings}->>'language', ''), ${DEFAULT_PLATFORM_LANGUAGE}),
             'primaryColor',
             COALESCE(NULLIF(${globalSettings.settings}->>'primaryColor', ''), '#4796FD'),
             'companyName',
@@ -103,7 +103,7 @@ export class UserPasswordEmailRepository {
         defaultEmailSettings: sql<UserPasswordEmailRecipient["defaultEmailSettings"]>`
           jsonb_build_object(
             'language',
-            COALESCE(NULLIF(${userSettings.settings}->>'language', ''), ${SUPPORTED_LANGUAGES.EN}),
+            COALESCE(NULLIF(${userSettings.settings}->>'language', ''), ${DEFAULT_PLATFORM_LANGUAGE}),
             'primaryColor',
             COALESCE(NULLIF(${globalSettings.settings}->>'primaryColor', ''), '#4796FD'),
             'companyName',

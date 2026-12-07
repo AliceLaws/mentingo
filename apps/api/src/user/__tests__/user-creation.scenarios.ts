@@ -14,10 +14,10 @@ export const CREATED_USER_LANGUAGE_CASES = [
     expectedLanguage: SUPPORTED_LANGUAGES.PL,
   },
   {
-    description: "the creating admin's language when none is chosen",
+    description: "Traditional Chinese when no language is chosen",
     requestedLanguage: undefined,
     creatorLanguage: SUPPORTED_LANGUAGES.DE,
-    expectedLanguage: SUPPORTED_LANGUAGES.DE,
+    expectedLanguage: SUPPORTED_LANGUAGES.ZH_TW,
   },
 ];
 

@@ -11,6 +11,7 @@ import {
 } from "@nestjs/common";
 import {
   AUTOMATION_EVENT_KINDS,
+  DEFAULT_PLATFORM_LANGUAGE,
   DIRECTORY_SYNC_CHANGE_SOURCE,
   DIRECTORY_SYNC_ERROR_KEYS,
   OnboardingPages,
@@ -19,7 +20,6 @@ import {
   SYSTEM_ROLE_SLUGS,
   type PermissionKey,
   type SupportedLanguages,
-  SUPPORTED_LANGUAGES,
 } from "@repo/shared";
 import * as bcrypt from "bcryptjs";
 import { isEqual } from "lodash";
@@ -82,7 +82,6 @@ import type { users } from "src/storage/schema";
 import type { ChangePasswordBody } from "src/user/schemas/changePassword.schema";
 import type { CreateUserBody } from "src/user/schemas/createUser.schema";
 import type { AdminOverdueCourseNotificationRecipient } from "src/user/types/admin-overdue-course-notification-recipient.type";
-import type { CreateUserSettingsResolution } from "src/user/types/create-user-settings-resolution.type";
 
 @Injectable()
 export class UserService {
@@ -875,16 +874,12 @@ export class UserService {
 
     await this.userAccountRepository.insertOnboarding(createdUser.id, trx);
 
-    const { newUsersLanguage, settingsOverride } = await this.resolveCreateUserSettings(
-      data,
-      context,
-      trx,
-    );
+    const newUsersLanguage = data.language ?? DEFAULT_PLATFORM_LANGUAGE;
 
     await this.settingsService.createSettingsIfNotExists(
       createdUser.id,
       roleSlugs,
-      settingsOverride,
+      { language: newUsersLanguage },
       trx,
     );
 
@@ -911,35 +906,6 @@ export class UserService {
     }
 
     return { createdUser, newUsersLanguage };
-  }
-
-  private async resolveCreateUserSettings(
-    data: CreateUserBody,
-    context: CreateUserContext,
-    trx: DatabasePg,
-  ): Promise<CreateUserSettingsResolution> {
-    const newUsersLanguage = await match(context)
-      .with({ flowType: USER_CREATION_FLOW_TYPE.ADMIN }, async (adminContext) => {
-        if (data.language) return data.language;
-
-        const creatorSettings = await this.settingsService.getUserSettings(
-          adminContext.creator.userId,
-          trx,
-        );
-
-        return creatorSettings.language;
-      })
-      .otherwise(() => data.language ?? SUPPORTED_LANGUAGES.EN);
-
-    const settingsOverride = match(context)
-      .with(
-        { flowType: USER_CREATION_FLOW_TYPE.ADMIN },
-        { flowType: USER_CREATION_FLOW_TYPE.REGISTRATION },
-        () => ({ language: newUsersLanguage }),
-      )
-      .otherwise(() => undefined);
-
-    return { newUsersLanguage, settingsOverride };
   }
 
   private async buildUserActivitySnapshot(

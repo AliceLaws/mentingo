@@ -1,8 +1,9 @@
-import { SYSTEM_ROLE_SLUGS } from "@repo/shared";
+import { SUPPORTED_LANGUAGES, SYSTEM_ROLE_SLUGS } from "@repo/shared";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 import i18n from "i18n";
 import { getRoleLabel } from "~/modules/Admin/Users/utils/getRoleLabel";
+import { useLanguageStore } from "~/modules/Dashboard/Settings/Language/LanguageStore";
 
 import { detectBrowserLanguage } from "./browser-language";
 import { getDateLocale } from "./getDateLocale";
@@ -66,5 +67,21 @@ describe("Traditional Chinese interface translations", () => {
 
     expect(getRoleLabel(SYSTEM_ROLE_SLUGS.TRAINER, translate, customRoles)).toBe("區域培訓人員");
     expect(getRoleLabel("constructor", translate, customRoles)).toBe("constructor");
+  });
+});
+
+describe("platform interface language", () => {
+  afterEach(() => useLanguageStore.setState(useLanguageStore.getInitialState()));
+
+  it("starts with Traditional Chinese for a fresh visitor", () => {
+    expect(useLanguageStore.getInitialState().language).toBe(SUPPORTED_LANGUAGES.ZH_TW);
+    expect(useLanguageStore.getState().initializeLanguage()).toBe(SUPPORTED_LANGUAGES.ZH_TW);
+  });
+
+  it("preserves a browser preference and gives priority to the signed-in user's language", () => {
+    const { initializeLanguage, setLanguage } = useLanguageStore.getState();
+    setLanguage(SUPPORTED_LANGUAGES.EN);
+    expect(initializeLanguage()).toBe(SUPPORTED_LANGUAGES.EN);
+    expect(initializeLanguage(SUPPORTED_LANGUAGES.PL)).toBe(SUPPORTED_LANGUAGES.PL);
   });
 });

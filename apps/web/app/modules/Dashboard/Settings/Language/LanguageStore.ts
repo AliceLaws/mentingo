@@ -1,7 +1,6 @@
+import { DEFAULT_PLATFORM_LANGUAGE, isSupportedLanguage } from "@repo/shared";
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-
-import { detectBrowserLanguage, isSupportedLanguage } from "../../../../utils/browser-language";
 
 import type { SupportedLanguages } from "@repo/shared";
 
@@ -11,14 +10,10 @@ type LanguageStore = {
   initializeLanguage: (applicationLang?: string | null) => SupportedLanguages;
 };
 
-function getDefaultLanguage(): SupportedLanguages {
-  return detectBrowserLanguage();
-}
-
 export const useLanguageStore = create<LanguageStore>()(
   persist(
     (set, get) => ({
-      language: getDefaultLanguage(),
+      language: DEFAULT_PLATFORM_LANGUAGE,
       setLanguage: (lang) => set({ language: lang }),
       initializeLanguage: (applicationLang) => {
         const currentState = get();
@@ -32,9 +27,8 @@ export const useLanguageStore = create<LanguageStore>()(
           return currentState.language;
         }
 
-        const browserLang = detectBrowserLanguage();
-        set({ language: browserLang });
-        return browserLang;
+        set({ language: DEFAULT_PLATFORM_LANGUAGE });
+        return DEFAULT_PLATFORM_LANGUAGE;
       },
     }),
     {

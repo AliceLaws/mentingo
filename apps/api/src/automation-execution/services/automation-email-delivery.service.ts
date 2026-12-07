@@ -4,7 +4,8 @@ import {
   AUTOMATION_MAX_EMAIL_DELIVERY_ATTEMPTS,
   AUTOMATION_EMAIL_DELIVERY_STATUSES,
   AUTOMATION_MAPPING_TYPES,
-  SUPPORTED_LANGUAGES,
+  DEFAULT_PLATFORM_LANGUAGE,
+  isSupportedLanguage,
   type AutomationPlaceholderValue,
 } from "@repo/shared";
 
@@ -157,7 +158,10 @@ export class AutomationEmailDeliveryService {
     fields: Record<string, AutomationPlaceholderValue>,
     tenantId: UUIDType,
   ) {
-    const requestedLanguage = delivery.language ?? SUPPORTED_LANGUAGES.EN;
+    const requestedLanguage =
+      delivery.language && isSupportedLanguage(delivery.language)
+        ? delivery.language
+        : DEFAULT_PLATFORM_LANGUAGE;
 
     const language = this.emailTemplateValidationService.resolveEmailTemplateLanguage(
       publication.subject,

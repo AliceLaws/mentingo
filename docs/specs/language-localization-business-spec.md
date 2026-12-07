@@ -11,7 +11,7 @@ The main workflow is simple for learners: choose a preferred interface language 
 ## Who Uses It
 
 - Learners choose a familiar interface language so navigation and learning flows are easier to use.
-- Public visitors see localized login, registration, and public content based on stored or browser language.
+- Public visitors see login, registration, and public content in their saved interface language or the site default.
 - Content creators add and maintain translations for courses, lessons, articles, Q&A, news, and learning paths.
 - Administrators localize operational content such as groups, categories, registration labels, and live training details.
 
@@ -20,7 +20,7 @@ The main workflow is simple for learners: choose a preferred interface language 
 - Switch and persist the user interface language.
 - Apply the selected language to navigation, page text, and the browser document language.
 - Support English, Polish, German, Lithuanian, Czech, Spanish, French, and Traditional Chinese (Taiwan).
-- Use browser or stored language for unauthenticated visitor experiences.
+- Start new accounts and visitors in Traditional Chinese when they have no selected language.
 - Add and remove translated versions of authored content.
 - Resolve localized content with fallback behavior when the requested language is unavailable.
 - Lock structural curriculum edits to the base language while allowing translation edits in other languages.
@@ -36,7 +36,9 @@ Content teams can reuse the same course, article, or learning path across langua
 
 ## How It Works
 
-Signed-in users change their interface language from settings. Mentingo saves the choice to the user's settings, updates the interface language, and applies the language to the page document. Visitors use the stored browser-side language choice or browser detection until they sign in.
+Signed-in users change their interface language from settings. Mentingo saves the choice to the user's settings, updates the interface language, and applies the language to the page document. A saved preference takes priority when the user signs in. Visitors start in Traditional Chinese unless they have a language saved in their browser.
+
+Accounts created by administrators, invited users, and learners imported from a file start in Traditional Chinese unless a language is specified for their account. Account emails such as invitations and password notifications follow the recipient's saved language and use Traditional Chinese when no preference is available.
 
 Authored content uses base-language and available-language rules. Editors create the primary content in a base language, add translations for supported languages, and edit localized fields for each language. When a requested translation is missing, Mentingo can fall back to the base language so users still see usable content.
 
@@ -44,8 +46,8 @@ Curriculum has an extra safeguard: chapter and lesson structure is controlled fr
 
 ## Key Technical Context
 
-- Supported languages are defined in `packages/shared/src/constants/languages.ts`.
-- UI language state is managed by `LanguageProvider`, `LanguageStore`, browser-language detection, and settings mutations.
+- The supported languages and the common site default are defined in `packages/shared/src/constants/languages.ts`.
+- `LanguageProvider` and `LanguageStore` apply the saved account or browser preference to the interface.
 - Backend localized-field behavior is centralized in `apps/api/src/localization/localization.service.ts`.
 - User language persistence uses the settings API and `PERMISSIONS.SETTINGS_UPDATE_SELF`.
 - Many content endpoints require an explicit `language` parameter to return localized fields.
@@ -61,4 +63,5 @@ Curriculum has an extra safeguard: chapter and lesson structure is controlled fr
 - Curriculum E2E coverage verifies that non-base-language curriculum structure is locked while translations can still be edited.
 - Web unit coverage verifies the video player follows the interface language and that translated accessible names render in Polish.
 - API E2E coverage verifies user settings language updates and invalid language-setting rejection.
+- API E2E coverage verifies the default and explicit languages for created and imported users, invitation text, and password email preferences.
 - API E2E coverage verifies category and group list localization by requested language; web query coverage verifies category requests include the selected language.

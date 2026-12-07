@@ -1,6 +1,10 @@
-import { Inject, Injectable } from "@nestjs/common";
+import { Inject, Injectable, NotFoundException } from "@nestjs/common";
 import { ConfigService } from "@nestjs/config";
-import { DEFAULT_EMAIL_PRIMARY_COLOR, SUPPORTED_LANGUAGES } from "@repo/shared";
+import {
+  DEFAULT_EMAIL_PRIMARY_COLOR,
+  DEFAULT_PLATFORM_LANGUAGE,
+  isSupportedLanguage,
+} from "@repo/shared";
 import { sql } from "drizzle-orm";
 import sharp from "sharp";
 
@@ -107,7 +111,7 @@ export class EmailService {
         primaryColor: globalSettings.primaryColor || DEFAULT_EMAIL_PRIMARY_COLOR,
         companyName,
         language:
-          language ?? (userId ? await this.getFinalLanguage(userId) : SUPPORTED_LANGUAGES.EN),
+          language ?? (userId ? await this.getFinalLanguage(userId) : DEFAULT_PLATFORM_LANGUAGE),
       };
     });
   }
@@ -116,7 +120,7 @@ export class EmailService {
     return sql<DefaultEmailSettings>`
       jsonb_build_object(
         'language',
-        ${userSettingsColumn}->>'language',
+        COALESCE(NULLIF(${userSettingsColumn}->>'language', ''), ${DEFAULT_PLATFORM_LANGUAGE}),
         'primaryColor',
         COALESCE(NULLIF(${globalSettingsColumn}->>'primaryColor', ''), ${DEFAULT_EMAIL_PRIMARY_COLOR}),
         'companyName',
@@ -126,14 +130,15 @@ export class EmailService {
   }
 
   async getFinalLanguage(userId: UUIDType, dbInstance?: DatabasePg): Promise<SupportedLanguages> {
-    const userSettings = await this.settingsService.getUserSettings(
-      userId,
-      dbInstance ?? this.dbAdmin,
-    );
-    const language = userSettings.language as SupportedLanguages;
-
-    return Object.values(SUPPORTED_LANGUAGES).includes(language)
-      ? language
-      : SUPPORTED_LANGUAGES.EN;
+    try {
+      const { language } = await this.settingsService.getUserSettings(
+        userId,
+        dbInstance ?? this.dbAdmin,
+      );
+      return isSupportedLanguage(language) ? language : DEFAULT_PLATFORM_LANGUAGE;
+    } catch (error) {
+      if (error instanceof NotFoundException) return DEFAULT_PLATFORM_LANGUAGE;
+      throw error;
+    }
   }
 }

@@ -6,7 +6,7 @@ import {
   AUTOMATION_EVENT_KINDS,
   AUTOMATION_RECIPIENT_AUDIENCES,
   AUTOMATION_RECIPIENT_TYPES,
-  SUPPORTED_LANGUAGES,
+  DEFAULT_PLATFORM_LANGUAGE,
   isSupportedLanguage,
   type AutomationRecipientAudience,
   type AutomationSendEmailStep,
@@ -81,7 +81,7 @@ export class AutomationRecipientResolverService {
         language:
           user.language && isSupportedLanguage(user.language)
             ? user.language
-            : SUPPORTED_LANGUAGES.EN,
+            : DEFAULT_PLATFORM_LANGUAGE,
         // These fields describe the source event, including its learner, rather than its destination.
         eventFields: {
           ...Object.fromEntries(

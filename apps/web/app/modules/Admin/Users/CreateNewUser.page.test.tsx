@@ -99,7 +99,7 @@ it.each([
           lastName,
           email: "created@example.com",
           roleSlugs: [SYSTEM_ROLE_SLUGS.STUDENT],
-          language: SUPPORTED_LANGUAGES.EN,
+          language: SUPPORTED_LANGUAGES.ZH_TW,
           managedGroupIds: [],
         },
       }),
